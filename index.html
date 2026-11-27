@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legislação PGE-AM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Hanken+Grotesk:wght@400;600;800&display=swap">
+<style>
+/* VOICE: portal institucional sóbrio, como o SILT e o Legisla
+   IDEA: um sistema de legislação compilada da PGE-AM
+   PICTURE: busca + lista de normas na entrada; texto compilado na página da norma
+   COLOUR and TYPE: verde institucional, branco, vermelho de alteração; Hanken na interface, Source Serif no texto legal
+   LAYOUT: faixa de cabeçalho, menu lateral à esquerda, conteúdo à direita; empilha no celular */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141615);--ink:light-dark(#1b1d1c,#e8e8e4);--mute:light-dark(#5d625f,#a3a8a4);--line:light-dark(#dcdcd6,#333735);--acc:light-dark(#0b6b3a,#5fc48c);--head:#0b5530;--head2:#0f6b3d;--panel:light-dark(#f4f5f1,#1c1f1d);--alt:light-dark(#a3141c,#ff8a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.top{background:var(--head);color:#fff;font-size:13px;padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between}
+.top a{color:#fff;text-decoration:none}
+.brand{background:var(--head2);color:#fff;padding:14px max(5vw,16px)}
+.brand a{color:#fff;text-decoration:none}
+.brand b{font:800 36px/1 "Hanken Grotesk",sans-serif;display:block}
+.brand span{font-size:16px;opacity:.9}
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(3vw,16px);display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px}
+aside .card{border:1px solid var(--line);border-radius:8px;margin-bottom:16px;overflow:hidden}
+aside h3{margin:0;font-size:14px;padding:8px 12px;background:var(--panel);color:var(--mute)}
+aside ul{list-style:none;margin:0;padding:6px 12px 10px}
+aside li a{display:block;padding:5px 0;text-decoration:none}
+aside li a:hover{text-decoration:underline}
+aside .ct{color:var(--mute);font-size:13px}
+form.busca{display:grid;gap:10px;margin-bottom:20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select{font:16px "Hanken Grotesk",sans-serif;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 260px}
+button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:6px;background:var(--acc);color:#fff;cursor:pointer}
+button.sec{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.box{border:1px solid var(--line);border-radius:8px}
+.box h2{margin:0;font-size:15px;padding:10px 14px;background:var(--panel);color:var(--mute);border-bottom:1px solid var(--line)}
+.item{padding:12px 14px;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.item a.t{font-weight:700}
+.item .em{color:var(--mute);font-weight:600}
+.item small{color:var(--mute);white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin-left:6px}
+.tag.c{border-color:var(--acc);color:var(--acc)}
+.aviso{font-size:14px;border-left:3px solid var(--alt);background:var(--panel);padding:10px 14px;margin:0 0 18px}
+/* página da norma */
+.nhead h1{font:700 clamp(24px,3.4vw,36px)/1.12 "Source Serif 4",Georgia,serif;margin:4px 0 6px;text-wrap:balance}
+.ementa{font-family:"Source Serif 4",serif;font-style:italic;color:var(--mute);margin:0 0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:20px}
+.bar label{font-size:13px;color:var(--mute);display:block}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border-radius:0;background:var(--bg);color:var(--ink);font-size:14px;padding:0 12px}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.lei{font:17px/1.65 "Source Serif 4",Georgia,serif;max-width:760px}
+.lei h4{font:600 16px/1.3 "Source Serif 4",serif;text-align:center;margin:26px 0 10px}
+.lei p{margin:0 0 10px}.lei p.inc{margin-left:2em}
+.preamb{text-align:center}
+.old{text-decoration:line-through;color:var(--mute)}
+.nota{font:14px "Hanken Grotesk",sans-serif;color:var(--acc);white-space:nowrap}
+table{border-collapse:collapse;width:100%;font:15px "Hanken Grotesk",sans-serif;margin:6px 0 10px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left}td.n{text-align:right}
+mark{background:light-dark(#fff1a8,#5a4d00);color:inherit}
+.scroll{overflow-x:auto}
+.hist{font-size:15px;border-top:1px solid var(--line);margin-top:30px;padding-top:12px}
+footer{background:var(--head);color:#fff;padding:20px max(5vw,16px);font-size:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+footer a{color:#fff}footer b{display:block;margin-bottom:4px}
+@media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:2}}
+</style></head><body>
+<div class="top"><span>Governo do Estado do Amazonas</span><span><a href="https://www.pge.am.gov.br/">Portal da PGE-AM</a> · <a href="https://www.pge.am.gov.br/">Ouvidoria</a></span></div>
+<div class="brand"><a href="#inicio"><b>LEGIS PGE</b><span>Legislação compilada da Procuradoria-Geral do Estado do Amazonas</span></a></div>
+<div class="wrap">
+<aside>
+ <div class="card"><h3>Normas por tipo</h3><ul id="tipos"></ul></div>
+ <div class="card"><h3>Normas da PGE-AM</h3><ul><li><a href="#ld123">Estrutura organizacional (LD 123/2019)</a></li><li><a href="#ld122">Organização administrativa (LD 122/2019)</a></li></ul></div>
+ <div class="card"><h3>Fontes oficiais</h3><ul><li><a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial do Estado</a></li><li><a href="https://legisla.imprensaoficial.am.gov.br/">Legisla – Imprensa Oficial</a></li><li><a href="https://sapl.al.am.leg.br/">SAPL – ALEAM</a></li><li><a href="https://sistemas.sefaz.am.gov.br/silt/">SILT – SEFAZ</a></li></ul></div>
+</aside>
+<main id="app"></main>
+</div>
+<footer>
+ <div><b>Procuradoria-Geral do Estado do Amazonas</b>Os textos compilados têm caráter informativo e não substituem os publicados no Diário Oficial.</div>
+ <div><b>Sugestões sobre o acesso à legislação</b>Ouvidoria da PGE-AM</div>
+ <div><b>Sites de interesse</b><a href="https://www4.planalto.gov.br/legislacao/">Presidência da República</a><br><a href="https://www.aleam.gov.br/">Assembleia Legislativa</a></div>
+</footer>
+<script>
+{
+const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei",D:"Decreto",R:"Resolução CSPGE",P:"Portaria PGE"};
+let C=[],N={},D=[];
+const $=s=>document.querySelector(s),app=$("#app");
+const br=d=>d.split("-").reverse().join("/");
+const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+const hl=(s,q)=>!q?s:s.replace(/>([^<]+)</g,(m,t)=>">"+t.replace(new RegExp("("+esc(q)+")","gi"),"<mark>$1</mark>")+"<");
+function menu(){$("#tipos").innerHTML=Object.keys(T).map(k=>{const n=C.filter(c=>c.tp==k).length;return`<li><a href="#tipo-${k}">${T[k]} <span class="ct">(${n})</span></a></li>`}).join("")}
+const item=c=>`<div class="item"><a class="t" href="#${c.id}">${c.t}</a>${c.comp?'<span class="tag c">compilada</span>':""} <span class="em">${c.e}</span> <small>— Publicado em ${br(c.d)}</small></div>`;
+let F={q:"",tp:"",de:"",ate:""};
+function inicio(tp){
+ if(tp)F.tp=tp;
+ const q=F.q.toLowerCase();
+ const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
+ app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
+ <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
+ <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
+ <button type="button" class="sec" id="limpa">Limpar campos</button></div></form>
+ <div class="box"><h2>${F.q||F.tp||F.de||F.ate?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2>${L.length?L.map(item).join(""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
+ $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value};inicio()});
+ $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:""};location.hash="#inicio";inicio()});
+}
+async function norma(c){
+ if(c.comp){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
+ if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div><p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>`;return}
+ const ord=Object.keys(N).sort((a,b)=>N[a].d<N[b].d?-1:1);
+ app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]} · texto compilado</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>
+ <div class="bar"><div><label for="dt">Texto vigente em</label><select id="dt">${[...ord].reverse().map((k,i)=>`<option value="${N[k].d}">${br(N[k].d)}${i==0?" (atual)":""} – ${N[k].t}</option>`).join("")}</select></div>
+ <div><label>Exibição</label><div class="seg" role="group"><button type="button" data-m="comp" aria-pressed="true">Compilado</button><button type="button" data-m="atual" aria-pressed="false">Só texto atual</button><button type="button" data-m="orig" aria-pressed="false">Original</button></div></div>
+ <div style="flex:1 1 200px"><label for="qq">Buscar no texto</label><input id="qq" type="search" placeholder="ex.: Parte 30" style="width:100%"></div></div>
+ <p class="aviso">Redação dos dispositivos ilustrativa. Datas e normas alteradoras conferidas em publicações oficiais; o número da lei de 2024 ainda precisa ser confirmado.</p>
+ <div class="lei"><p class="preamb">O GOVERNADOR DO ESTADO DO AMAZONAS<br>FAÇO SABER a todos os habitantes que, no exercício da delegação que me foi conferida, edito a seguinte<br><b>LEI DELEGADA:</b></p><div id="txt"></div></div>
+ <div class="hist"><b>Normas que alteram esta lei</b><ul>${ord.filter(k=>k!="orig").map(k=>`<li>${N[k].t} – vigência em ${br(N[k].d)}</li>`).join("")}</ul></div>`;
+ let modo="comp";
+ const nt=(v,inc)=>v.n=="orig"?"":` <span class="nota">(${v.rev?"Revogado":inc?"Incluído":"Redação dada"} pela ${N[v.n].t})</span>`;
+ const cp=v=>v.rev?"":v.tb?`<p><b>${v.tb}</b></p><div class="scroll"><table><thead><tr><th>Qtd.</th><th>Cargo</th><th>Simbologia</th></tr></thead><tbody>${v.r.map(r=>`<tr><td class="n">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</tbody></table></div>`:v.x;
+ const blk=(v,cls,inc,old)=>v.tb?`<div${old?' class="old"':""}>${cp(v)}</div><p class="${cls}">${nt(v,inc)}</p>`:`<p class="${cls}">${old?`<span class="old">${cp(v)}</span>`:cp(v)}${nt(v,inc)}</p>`;
+ function render(){
+  const ate=modo=="orig"?"2019-10-31":$("#dt").value;
+  const h=D.map(x=>{
+   if(x.h)return`<h4>${x.h}</h4>`;
+   const vs=x.v.filter(v=>N[v.n].d<=ate);if(!vs.length)return"";
+   const cls=x.i?"inc":"",novo=x.v[0].n!="orig",cur=vs[vs.length-1];
+   if(modo!="comp")return cur.rev?(modo=="atual"?"":`<p class="${cls}">${cp(vs[vs.length-2])}</p>`):(cur.tb?cp(cur):`<p class="${cls}">${cp(cur)}</p>`);
+   if(cur.rev)return vs.slice(0,-1).map(v=>`<p class="${cls}"><span class="old">${cp(v)}</span></p>`).join("")+`<p class="${cls}">${nt(cur)}</p>`;
+   return vs.slice(0,-1).map((v,i)=>blk(v,cls,i==0&&novo,1)).join("")+blk(cur,cls,vs.length==1&&novo,0)}).join("");
+  $("#txt").innerHTML=hl(h,$("#qq").value.trim());
+ }
+ document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{modo=b.dataset.m;document.querySelectorAll(".seg button").forEach(o=>o.setAttribute("aria-pressed",o==b));render()}));
+ $("#dt").addEventListener("change",render);$("#qq").addEventListener("input",render);
+ render();
+}
+function rota(){
+ const h=location.hash.slice(1)||"inicio";
+ if(h.startsWith("tipo-"))return inicio(h.slice(5));
+ const c=C.find(c=>c.id==h);c?norma(c):inicio();
+ scrollTo(0,0);
+}
+fetch("dados/catalogo.json").then(r=>r.json()).then(j=>{C=j;menu();addEventListener("hashchange",rota);rota()}).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados. Abra pelo GitHub Pages, não direto do arquivo.</p>"});
+}
+</script>
+</body></html>
