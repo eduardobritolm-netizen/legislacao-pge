@@ -1,73 +1,76 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Legislação PGE-AM</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Hanken+Grotesk:wght@400;600;800&display=swap">
 <style>
-/* VOICE: portal institucional sóbrio, como o SILT e o Legisla
-   IDEA: um sistema de legislação compilada da PGE-AM
-   PICTURE: busca + lista de normas na entrada; texto compilado na página da norma
-   COLOUR and TYPE: verde institucional, branco, vermelho de alteração; Hanken na interface, Source Serif no texto legal
-   LAYOUT: faixa de cabeçalho, menu lateral à esquerda, conteúdo à direita; empilha no celular */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141615);--ink:light-dark(#1b1d1c,#e8e8e4);--mute:light-dark(#5d625f,#a3a8a4);--line:light-dark(#dcdcd6,#333735);--acc:light-dark(#0b6b3a,#5fc48c);--head:#0b5530;--head2:#0f6b3d;--panel:light-dark(#f4f5f1,#1c1f1d);--alt:light-dark(#a3141c,#ff8a8f)}
+/* Identidade da intranet PGE-AM: fonte do sistema, azul-marinho #1A2F51, azul #2B6CB0, filete vermelho→roxo */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a2e);--ink:light-dark(#1e2939,#e6ebf3);--mute:light-dark(#4a5565,#9aa7ba);--line:light-dark(#d1d5dc,#2a3a57);--acc:light-dark(#2b6cb0,#7fb2ea);--navy:#1a2f51;--navy2:#10213f;--panel:light-dark(#f3f5f8,#16243d);--alt:light-dark(#e7000b,#ff8a8f);--grad:linear-gradient(to right,#e7000b,#6e11b0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--acc)}
-.top{background:var(--head);color:#fff;font-size:13px;padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between}
+.top{background:var(--navy2);color:#fff;font-size:13px;padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between}
 .top a{color:#fff;text-decoration:none}
-.brand{background:var(--head2);color:#fff;padding:14px max(5vw,16px)}
-.brand a{color:#fff;text-decoration:none}
-.brand b{font:800 36px/1 "Hanken Grotesk",sans-serif;display:block}
-.brand span{font-size:16px;opacity:.9}
+.brand{background:#fff;color:var(--navy);padding:12px max(5vw,16px);box-shadow:0 4px 6px -1px rgb(0 0 0/.1);border-bottom:1px solid #f3f4f6;position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.brand>a{display:flex;align-items:center;gap:20px;text-decoration:none;color:var(--navy)}
+.logo{display:inline-block;width:max-content}
+.logo .m{font-size:30px;font-weight:900;letter-spacing:-1.5px;line-height:36px;color:#1a2f51}.logo .m span{color:#2b6cb0}
+.logo .g{height:4px;background:var(--grad)}
+.logo .s{font-size:10px;font-weight:700;letter-spacing:1px;line-height:12px;color:#1a2f51;margin-top:4px}
+.sys{border-left:1px solid #d1d5dc;padding-left:20px}
+.sys b{display:block;font-size:20px;font-weight:700;color:#1a2f51;line-height:1.2}
+.sys span{font-size:14px;color:#4a5565}
 .wrap{max-width:1240px;margin:0 auto;padding:24px max(3vw,16px);display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px}
-aside .card{border:1px solid var(--line);border-radius:8px;margin-bottom:16px;overflow:hidden}
-aside h3{margin:0;font-size:14px;padding:8px 12px;background:var(--panel);color:var(--mute)}
-aside ul{list-style:none;margin:0;padding:6px 12px 10px}
-aside li a{display:block;padding:5px 0;text-decoration:none}
+aside .card{border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden;background:var(--bg)}
+aside h3{margin:0;font-size:14px;font-weight:700;padding:10px 14px;background:var(--navy);color:#fff}
+aside ul{list-style:none;margin:0;padding:6px 14px 10px}
+aside li a{display:block;padding:5px 0;text-decoration:none;font-weight:600;font-size:15px}
 aside li a:hover{text-decoration:underline}
-aside .ct{color:var(--mute);font-size:13px}
+aside .ct{color:var(--mute);font-size:13px;font-weight:400}
 form.busca{display:grid;gap:10px;margin-bottom:20px}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-input,select{font:16px "Hanken Grotesk",sans-serif;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input,select{font:16px ui-sans-serif,system-ui,sans-serif;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 input[type=search]{flex:1 1 260px}
-button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:6px;background:var(--acc);color:#fff;cursor:pointer}
+button{font:700 15px ui-sans-serif,system-ui,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--navy);color:#fff;cursor:pointer}
+button:hover{background:var(--navy2)}
 button.sec{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.box{border:1px solid var(--line);border-radius:8px}
-.box h2{margin:0;font-size:15px;padding:10px 14px;background:var(--panel);color:var(--mute);border-bottom:1px solid var(--line)}
-.item{padding:12px 14px;border-bottom:1px solid var(--line)}
+.box{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.box h2{margin:0;font-size:16px;font-weight:700;padding:12px 16px;background:var(--panel);color:light-dark(#1a2f51,#e6ebf3);border-bottom:1px solid var(--line)}
+.item{padding:12px 16px;border-bottom:1px solid var(--line)}
 .item:last-child{border:0}
-.item a.t{font-weight:700}
-.item .em{color:var(--mute);font-weight:600}
+.item a.t{font-weight:700;color:light-dark(#1a2f51,#9cc3ee)}
+.item .em{color:var(--mute)}
 .item small{color:var(--mute);white-space:nowrap}
-.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin-left:6px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin-left:6px}
 .tag.c{border-color:var(--acc);color:var(--acc)}
-.aviso{font-size:14px;border-left:3px solid var(--alt);background:var(--panel);padding:10px 14px;margin:0 0 18px}
-/* página da norma */
-.nhead h1{font:700 clamp(24px,3.4vw,36px)/1.12 "Source Serif 4",Georgia,serif;margin:4px 0 6px;text-wrap:balance}
-.ementa{font-family:"Source Serif 4",serif;font-style:italic;color:var(--mute);margin:0 0 16px}
-.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:20px}
+.aviso{font-size:14px;border-left:4px solid var(--alt);background:var(--panel);padding:10px 14px;margin:0 0 18px;border-radius:0 8px 8px 0}
+.nhead h1{font-size:clamp(24px,3.4vw,34px);font-weight:900;letter-spacing:-.5px;line-height:1.12;color:light-dark(#1a2f51,#e6ebf3);margin:4px 0 6px;text-wrap:balance}
+.nhead h1::after{content:"";display:block;width:100px;height:4px;background:var(--grad);margin-top:10px}
+.ementa{font-style:italic;color:var(--mute);margin:0 0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:20px}
 .bar label{font-size:13px;color:var(--mute);display:block}
-.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{border-radius:0;background:var(--bg);color:var(--ink);font-size:14px;padding:0 12px}
-.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
-.lei{font:17px/1.65 "Source Serif 4",Georgia,serif;max-width:760px}
-.lei h4{font:600 16px/1.3 "Source Serif 4",serif;text-align:center;margin:26px 0 10px}
-.lei p{margin:0 0 10px}.lei p.inc{margin-left:2em}
-.preamb{text-align:center}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.lei{font-size:17px;line-height:1.7;max-width:760px}
+.lei h4{font-size:15px;font-weight:700;letter-spacing:.5px;text-align:center;margin:26px 0 10px;color:light-dark(#1a2f51,#e6ebf3)}
+.lei p{margin:0 0 10px;text-align:justify}.lei p.inc{margin-left:2em}
+.preamb{text-align:center!important}
 .old{text-decoration:line-through;color:var(--mute)}
-.nota{font:14px "Hanken Grotesk",sans-serif;color:var(--acc);white-space:nowrap}
-table{border-collapse:collapse;width:100%;font:15px "Hanken Grotesk",sans-serif;margin:6px 0 10px}
+.nota{font-size:14px;color:var(--acc);white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 10px}
+th{background:var(--navy);color:#fff;font-weight:700}
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:left}td.n{text-align:right}
 mark{background:light-dark(#fff1a8,#5a4d00);color:inherit}
 .scroll{overflow-x:auto}
 .hist{font-size:15px;border-top:1px solid var(--line);margin-top:30px;padding-top:12px}
-footer{background:var(--head);color:#fff;padding:20px max(5vw,16px);font-size:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+footer{background:var(--navy);color:#fff;padding:24px max(5vw,16px);font-size:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 footer a{color:#fff}footer b{display:block;margin-bottom:4px}
-@media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:2}}
+@media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:2}.brand{position:static}}
+@media(max-width:480px){.sys{border:0;padding:0}}
 </style></head><body>
 <div class="top"><span>Governo do Estado do Amazonas</span><span><a href="https://www.pge.am.gov.br/">Portal da PGE-AM</a> · <a href="https://www.pge.am.gov.br/">Ouvidoria</a></span></div>
-<div class="brand"><a href="#inicio"><b>LEGIS PGE</b><span>Legislação compilada da Procuradoria-Geral do Estado do Amazonas</span></a></div>
+<div class="brand"><a href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Textos compilados e atualizados</span></span></a></div>
 <div class="wrap">
 <aside>
  <div class="card"><h3>Normas por tipo</h3><ul id="tipos"></ul></div>
