@@ -1,4 +1,4 @@
-"""Coleta normas do Diário Oficial do AM (HTML, 2020+), do Legisla.AM e do SAPL da ALEAM (2019+).
+"""Coleta normas do SAPL/ALEAM (desde 1852, conforme acervo), Legisla.AM e Diário Oficial (conforme cobertura disponível).
 Gera dados/doe.json, dados/legisla.json e dados/sapl.json. Roda no GitHub Actions."""
 import json, os, re, time, datetime, concurrent.futures as cf
 import requests
@@ -43,7 +43,7 @@ def fmt_num(n):
 
 def coletar_sapl():
     out = []
-    for ano in range(2019, datetime.date.today().year + 1):
+    for ano in range(1852, datetime.date.today().year + 1):
         p = 1
         while True:
             r = get(f"{SAPL}/api/norma/normajuridica/?ano={ano}&page_size=100&page={p}")
@@ -64,7 +64,7 @@ def coletar_sapl():
             p += 1
     out.sort(key=lambda x: x["d"], reverse=True)
     salvar("dados/sapl.json", out)
-    log("SAPL:", len(out))
+    log("SAPL (1852 em diante, conforme acervo disponível):", len(out))
 
 # ---------------- DOE ----------------
 PASTAS = re.compile(r"^(Leis|Leis Ordin|Leis Complement|Leis Delegad|Leis Promulgad|Decretos Numerados|Emendas)", re.I)
