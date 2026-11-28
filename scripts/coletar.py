@@ -64,12 +64,12 @@ def coletar_sapl():
             p += 1
     out.sort(key=lambda x: x["d"], reverse=True)
     salvar("dados/sapl.json", out)
-    print("SAPL:", len(out))
+    log("SAPL:", len(out))
 
 # ---------------- DOE ----------------
 PASTAS = re.compile(r"^(Leis|Leis Ordin|Leis Complement|Leis Delegad|Leis Promulgad|Decretos Numerados|Emendas)", re.I)
-TIT = re.compile(r"^(LEI COMPLEMENTAR|LEI DELEGADA|LEI PROMULGADA|EMENDA CONSTITUCIONAL|LEI|DECRETO)\s+N\.?\s*[º°o]?\.?\s*([\d.]+)\s*,?\s*DE\s+(\d{1,2})\s*(?:º|°)?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.I)
-TP = {"LEI COMPLEMENTAR": "LC", "LEI DELEGADA": "LD", "LEI PROMULGADA": "LPR", "EMENDA CONSTITUCIONAL": "EC", "LEI": "L", "DECRETO": "D"}
+TIT = re.compile(r"^(LEI COMPLEMENTAR|LEI DELEGADA|LEI PROMULGADA|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO|LEI|DECRETO)\s+N\.?\s*[º°o]?\.?\s*([\d.]+)\s*,?\s*DE\s+(\d{1,2})\s*(?:º|°)?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.I)
+TP = {"DECRETO LEGISLATIVO": "DL", "LEI COMPLEMENTAR": "LC", "LEI DELEGADA": "LD", "LEI PROMULGADA": "LPR", "EMENDA CONSTITUCIONAL": "EC", "LEI": "L", "DECRETO": "D"}
 FIM = re.compile(r"(FAÇO SABER|O PROCURADOR|A PROCURADORA|O SUBPROCURADOR|A SUBPROCURADORA|O CONSELHO|O GOVERNADOR|O VICE-GOVERNADOR|O PRESIDENTE|A MESA DIRETORA|DECRETA\s*:|CONSIDERANDO)", re.I)
 
 def caminho(a):
@@ -95,20 +95,75 @@ def data_edicao(eid):
     except Exception:
         return None
 
-def ementa(mid, titulo):
-    r = get(f"{DOE}/apifront/portal/edicoes/publicacoes_ver_conteudo/{mid}")
-    if not r:
-        return ""
-    txt = re.sub(r"\s+", " ", BeautifulSoup(r.text, "html.parser").get_text(" ")).strip()
-    m = TIT.search(txt) or ATO.search(txt)
-    resto = txt[m.end():] if m else txt
+# ---------------- tempo, progresso e textos ----------------
+INICIO = time.time()
+LIMITE = 5 * 3600  # para por volta de 5h e grava o que já tem
+
+def tempo_ok():
+    return time.time() - INICIO < LIMITE
+
+def log(*a):
+    print(f"[{int((time.time()-INICIO)/60):>3} min]", *a, flush=True)
+
+PERMITIDAS = {"p", "b", "strong", "i", "em", "u", "br", "table", "thead", "tbody", "tr", "td", "th",
+              "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li", "sup", "sub", "blockquote"}
+
+def limpar_html(no):
+    """Mantém só marcação de texto (parágrafos, negrito, tabelas). Remove scripts, estilos, imagens e links."""
+    for t in no.find_all(["script", "style", "img", "iframe", "object", "button", "form", "input"]):
+        t.decompose()
+    def manter(t):
+        a = {k: v for k, v in t.attrs.items() if k in ("colspan", "rowspan")}
+        al = re.search(r"text-align\s*:\s*(center|right|justify)", str(t.get("style", "")) + " " + str(t.get("align", "")) and str(t.get("style", "")), re.I)
+        if al:
+            a["style"] = f"text-align:{al.group(1).lower()}"
+        elif str(t.get("align", "")).lower() in ("center", "right", "justify"):
+            a["style"] = f"text-align:{t.get('align').lower()}"
+        return a
+    for t in no.find_all(True):
+        if t.name in PERMITIDAS:
+            t.attrs = manter(t)
+        else:
+            t.unwrap()
+    no.attrs = {}
+    no.name = "div"
+    html = str(no)
+    html = re.sub(r"(<p>\s*(&nbsp;|\xa0)?\s*</p>\s*)+", "", html)
+    return html.strip()
+
+def salvar_texto(xid, html):
+    if not html or len(html) < 80:
+        return None
+    os.makedirs("textos", exist_ok=True)
+    caminho_txt = f"textos/{xid}.html"
+    with open(caminho_txt, "w", encoding="utf-8") as f:
+        f.write(html)
+    return caminho_txt
+
+def resumo(txt, achado):
+    resto = txt[achado.end():] if achado else txt
     f = FIM.search(resto)
     e = (resto[:f.start()] if f else resto[:400]).strip(" .,-–")
     if len(e) < 25:
-        r2 = re.search(r"RESOLVE\s*:?(.{20,400}?)(?:\bArt\.\s*2|CIENTIFIQUE|PUBLIQUE|$)", txt, re.I)
+        r2 = re.search(r"RESOLVE\s*:?(.{20,400}?)(?:\bArt\.\s*2|CIENTIFIQUE|PUBLIQUE|REGISTRE|$)", txt, re.I)
         if r2:
             e = r2.group(1).strip(" .,-–:")
+    if len(e) < 25:
+        e = resto[:250].strip(" .,-–:")
     return e[:600]
+
+def detalhar_doe(x):
+    """Ementa e, exceto decretos, o texto integral da matéria do DOE."""
+    r = get(f"{DOE}/apifront/portal/edicoes/publicacoes_ver_conteudo/{x['mid']}")
+    if not r:
+        return
+    soup = BeautifulSoup(r.text, "html.parser")
+    txt = re.sub(r"\s+", " ", soup.get_text(" ")).strip()
+    x["e"] = resumo(txt, TIT.search(txt) or ATO.search(txt))
+    if x["tp"] != "D":
+        c = salvar_texto(x["id"], limpar_html(soup))
+        if c:
+            x["txt"] = c
 
 def edicao(eid):
     r = get(f"{DOE}/portal/visualizacoes/view_html_diario/{eid}")
@@ -157,48 +212,65 @@ def coletar_doe():
     ult = get(f"{DOE}/apifront/portal/edicoes/ultimas_edicoes").json()["itens"]
     fim = max(i["id"] for i in ult)
     ids = list(range(base["ultima"] + 1, fim + 1))
-    print("Edições a processar:", len(ids))
-    novos = []
-    with cf.ThreadPoolExecutor(6) as ex:
-        for res in ex.map(edicao, ids):
-            if res:
-                novos.extend(res)
+    log("DOE: edições a processar:", len(ids))
     vistos = {x["id"] for x in base["itens"]}
-    novos = [x for x in novos if x["id"] not in vistos]
-    print("Atos novos:", len(novos))
-    with cf.ThreadPoolExecutor(6) as ex:
-        for x, e in zip(novos, ex.map(lambda x: ementa(x["mid"], x["t"]), novos)):
-            x["e"] = e
+    ultima = base["ultima"]
+    novos = []
+    for i in range(0, len(ids), 60):
+        if not tempo_ok():
+            log("DOE: limite de tempo; continua na próxima execução")
+            break
+        bloco = ids[i:i + 60]
+        with cf.ThreadPoolExecutor(6) as ex:
+            for res in ex.map(edicao, bloco):
+                for x in res or []:
+                    if x["id"] not in vistos:
+                        vistos.add(x["id"])
+                        novos.append(x)
+        ultima = bloco[-1]
+        log(f"DOE: até a edição {ultima} ({len(novos)} atos novos)")
     itens = base["itens"] + novos
+    # detalhes: ementa dos novos e texto integral (exceto decretos) que ainda falte
+    ids_novos = {x["id"] for x in novos}
+    pend = [x for x in itens if x["id"] in ids_novos or (x["tp"] != "D" and not x.get("txt"))]
+    log("DOE: matérias a detalhar:", len(pend))
+    for i in range(0, len(pend), 300):
+        if not tempo_ok():
+            log("DOE: limite de tempo nos detalhes; continua na próxima execução")
+            break
+        with cf.ThreadPoolExecutor(6) as ex:
+            list(ex.map(detalhar_doe, pend[i:i + 300]))
+        log(f"DOE: detalhes {min(i + 300, len(pend))}/{len(pend)}")
     itens.sort(key=lambda x: x["d"], reverse=True)
-    salvar("dados/doe.json", {"ultima": fim, "itens": itens})
-    print("DOE total:", len(itens))
+    salvar("dados/doe.json", {"ultima": ultima, "itens": itens})
+    log("DOE total:", len(itens))
 
 # ---------------- LEGISLA ----------------
 LEGISLA = "https://legisla.imprensaoficial.am.gov.br"
 LTIPOS = {12: "L", 10: "LC", 11: "LD", 41534: "LPR", 41533: "EC", 41535: "DL", 41536: "D"}
 
-def legisla_ementa(url):
-    r = get(url)
+def detalhar_legisla(x):
+    r = get(x["url"])
     if not r:
-        return ""
+        return
     m = BeautifulSoup(r.text, "html.parser").select_one("div.materia")
     if not m:
-        return ""
+        return
     txt = re.sub(r"\s+", " ", m.get_text(" ")).strip()
-    t = TIT.search(txt)
-    resto = txt[t.end():] if t else txt
-    f = FIM.search(resto)
-    return (resto[:f.start()] if f else resto[:400]).strip(" .,-–")[:600]
+    if not x.get("e"):
+        x["e"] = resumo(txt, TIT.search(txt))
+    if x["tp"] != "D" and not x.get("txt"):
+        c = salvar_texto(x["id"], limpar_html(m))
+        if c:
+            x["txt"] = c
 
 def coletar_legisla():
-    base = carregar("dados/legisla.json", [])
-    vistos = {x["id"]: x for x in base}
-    novos = []
-    for tid, tp in LTIPOS.items():
+    base = {x["id"]: x for x in carregar("dados/legisla.json", [])}
+    todos = {}
+    for tid in LTIPOS:
         for ano in range(2019, datetime.date.today().year + 1):
             p = 1
-            while p < 200:
+            while p < 200 and tempo_ok():
                 r = get(f"{LEGISLA}/diario_am/{tid}/{ano}?page={p}")
                 if not r:
                     break
@@ -212,29 +284,39 @@ def coletar_legisla():
                         continue
                     href = a["href"] if a["href"].startswith("http") else LEGISLA + a["href"]
                     lid = "leg" + href.rstrip("/").split("/")[-1]
-                    if lid in vistos:
-                        continue
                     tit = re.sub(r"\s+", " ", h5.get_text(" ", strip=True))
                     m = TIT.search(tit)
                     if not m:
                         continue
-                    _, num, dia, mes, a_ = m.groups()
+                    tipo, num, dia, mes, a_ = m.groups()
                     mesn = MESN.get(mes.upper())
                     if not mesn:
                         continue
-                    x = {"id": lid, "tp": tp, "n": num.replace(".", ""), "a": int(a_),
-                         "t": f"{NOME.get(tp, 'DECRETO')} N.º {num}, DE {int(dia)} DE {mes.upper()} DE {a_}",
-                         "e": "", "d": f"{a_}-{mesn:02d}-{int(dia):02d}", "url": href, "fonte": "Legisla"}
-                    vistos[lid] = x
-                    novos.append(x)
+                    tp = TP[tipo.upper()]  # o tipo vem do título, não da seção do Legisla
+                    x = base.get(lid, {})
+                    x.update({"id": lid, "tp": tp, "n": num.replace(".", ""), "a": int(a_),
+                              "t": f"{tipo.upper()} N.º {num}, DE {int(dia)} DE {mes.upper()} DE {a_}",
+                              "d": f"{a_}-{mesn:02d}-{int(dia):02d}", "url": href, "fonte": "Legisla"})
+                    x.setdefault("e", "")
+                    todos[lid] = x
                 p += 1
-    print("Legisla novos:", len(novos))
-    with cf.ThreadPoolExecutor(6) as ex:
-        for x, e in zip(novos, ex.map(lambda x: legisla_ementa(x["url"]), novos)):
-            x["e"] = e
-    itens = sorted(vistos.values(), key=lambda x: x["d"], reverse=True)
+        log(f"Legisla: tipo {tid} listado ({len(todos)} normas até agora)")
+    if not tempo_ok():
+        # listagem incompleta: preserva o que já existia
+        for k, v in base.items():
+            todos.setdefault(k, v)
+    pend = [x for x in todos.values() if not x.get("e") or (x["tp"] != "D" and not x.get("txt"))]
+    log("Legisla: normas a detalhar:", len(pend))
+    for i in range(0, len(pend), 300):
+        if not tempo_ok():
+            log("Legisla: limite de tempo; continua na próxima execução")
+            break
+        with cf.ThreadPoolExecutor(6) as ex:
+            list(ex.map(detalhar_legisla, pend[i:i + 300]))
+        log(f"Legisla: detalhes {min(i + 300, len(pend))}/{len(pend)}")
+    itens = sorted(todos.values(), key=lambda x: x["d"], reverse=True)
     salvar("dados/legisla.json", itens)
-    print("Legisla total:", len(itens))
+    log("Legisla total:", len(itens))
 
 if __name__ == "__main__":
     os.makedirs("dados", exist_ok=True)
