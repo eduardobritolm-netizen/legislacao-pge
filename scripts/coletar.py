@@ -85,8 +85,8 @@ def pasta_de(a):
     return p[-1] if p else ""
 
 PGE = re.compile(r"Procuradoria.?Geral do Estado", re.I)
-PGE_PASTA = re.compile(r"^(Portarias|Resolu)", re.I)
-ATO = re.compile(r"^(PORTARIA|RESOLU[ÇC][ÃA]O)\s*(?:CONJUNTA\s*)?N[.º°o]*\s*\.?\s*([\d.]+)\s*/\s*(\d{4})\s*[-–]?\s*([A-Z/]*)", re.I)
+PGE_PASTA = re.compile(r"^(Portarias|Resolu|Instru)", re.I)
+ATO = re.compile(r"^(PORTARIA|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O NORMATIVA)\s*(?:CONJUNTA\s*)?N[.º°o]*\s*\.?\s*([\d.]+)\s*/\s*(\d{4})\s*[-–]?\s*([A-Z/]*)", re.I)
 
 def data_edicao(eid):
     r = get(f"{DOE}/apifront/portal/edicoes/busca_edicao/{eid}")
@@ -129,10 +129,10 @@ def edicao(eid):
             tipo, num, ano, sigla = m.groups()
             if data is None:
                 data = data_edicao(eid) or f"{ano}-01-01"
-            tp = "P" if tipo.upper().startswith("PORT") else "R"
+            tp = "P" if tipo.upper().startswith("PORT") else ("IN" if tipo.upper().startswith("INSTR") else "R")
             sig = sigla.strip("-/ ").upper()
             itens.append({"id": f"doe{mid}", "tp": tp, "n": num.replace(".", "") + (f"-{sig}" if sig else ""), "a": int(ano),
-                          "t": f"{'PORTARIA' if tp == 'P' else 'RESOLUÇÃO'} N.º {num}/{ano}" + (f"-{sig}" if sig else ""),
+                          "t": f"{ {'P': 'PORTARIA', 'R': 'RESOLUÇÃO', 'IN': 'INSTRUÇÃO NORMATIVA'}[tp]} N.º {num}/{ano}" + (f"-{sig}" if sig else ""),
                           "e": "", "d": data, "mid": mid,
                           "url": f"{DOE}/ver-html/{eid}/#e:{eid}/m:{mid}", "fonte": "DOE"})
             continue
