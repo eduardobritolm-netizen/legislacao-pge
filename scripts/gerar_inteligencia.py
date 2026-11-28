@@ -85,8 +85,12 @@ def main():
     for norm_id, entry in curated["normas"].items():
         if not isinstance(entry, dict) or entry.get("situacao") not in allowed:
             raise ValueError(f"Situação jurídica inválida para {norm_id}.")
-        if entry.get("situacao") != "em_analise" and not entry.get("evidencia"):
-            raise ValueError(f"Situação de {norm_id} exige referência de evidência oficial.")
+        if entry.get("situacao") != "em_analise":
+            evidence = str(entry.get("evidencia", ""))
+            if not evidence.startswith("https://"):
+                raise ValueError(f"Situação de {norm_id} exige URL HTTPS de evidência oficial.")
+            if not entry.get("conferido_em") or not entry.get("ato_verificador"):
+                raise ValueError(f"Situação de {norm_id} exige data de conferência e identificação do ato verificador.")
     SNAPSHOT.write_text(json.dumps({
         "atualizado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "ids": sorted(records.keys())
