@@ -18,6 +18,8 @@ jobs:
       - run: python scripts/coletar.py
       - name: Sincronizar catálogo com SAPL, Legisla.AM e DOE
         run: python scripts/sincronizar_catalogo.py
+      - name: Identificar relações legislativas explícitas
+        run: python scripts/gerar_relacionamentos.py
       - name: Validar bases e gerar painel de integridade
         run: python scripts/validar_dados.py
       - name: Gerar alertas e triagem temática da PGE
@@ -26,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A dados textos scripts/validar_dados.py scripts/gerar_inteligencia.py 2>/dev/null || git add -A dados
+          git add -A dados textos scripts/validar_dados.py scripts/gerar_inteligencia.py scripts/gerar_relacionamentos.py 2>/dev/null || git add -A dados
           git diff --cached --quiet || git commit -m "Atualiza legislação (DOE, Legisla e SAPL)"
           git pull --rebase origin main
           git push
