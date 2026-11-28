@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Legislação – PGE-AM</title>
-<meta name="description" content="Base de legislação estadual do Amazonas com textos compilados e atos normativos da Procuradoria-Geral do Estado.">
+<title>Portal da Legislação | PGE-AM</title>
+<meta name="description" content="Consulte normas estaduais, legislação compilada e atos normativos da Procuradoria-Geral do Estado do Amazonas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231a2f51%27/%3E%3Crect x=%276%27 y=%2722%27 width=%2720%27 height=%273%27 fill=%27%23e7000b%27/%3E%3Ctext x=%2716%27 y=%2719%27 font-family=%27Arial%27 font-weight=%27900%27 font-size=%2711%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EPGE%3C/text%3E%3C/svg%3E">
 <style>
 /* Identidade da intranet PGE-AM: fonte do sistema, azul-marinho #1A2F51, azul #2B6CB0, filete vermelho→roxo */
@@ -101,6 +101,55 @@ html.contraste .old{color:#bbb!important}html.contraste th{background:#000!impor
 @media(max-width:600px){.top .gov{font-size:11px}.acess{gap:2px}.acess button,.acess a{min-width:28px;padding:0 4px}}
 .lei.integral{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}.lei.integral table{font-size:15px}
 html.contraste .item .em,html.contraste .item small,html.contraste .ementa,html.contraste .lei{color:#fff!important}html.contraste .tag{background:#000!important;color:#ff0!important;border-color:#ff0!important}
+
+/* Refinamento editorial — portal de consulta legislativa */
+:root{--navy:#17365d;--navy2:#102947;--acc:#245b91;--panel:#f5f7fa;--line:#d8e0e9}
+body{background:#f7f9fc;color:#243247}
+.top{padding-top:8px;padding-bottom:8px}
+.brand{box-shadow:0 2px 8px rgb(16 41 71/.08)}
+.wrap{max-width:1320px;gap:30px;padding-top:30px;padding-bottom:42px}
+aside .card{border-radius:5px;box-shadow:0 1px 3px rgb(16 41 71/.04)}
+aside h3{background:#17365d;font-size:13px;letter-spacing:.25px}
+aside li a{font-size:14px;color:#234d78;padding:7px 0;border-bottom:1px solid #edf0f4}
+aside li:last-child a{border-bottom:0}
+main{min-width:0}
+.hero-consulta{background:linear-gradient(115deg,#17365d 0%,#214f7d 72%,#2c638e 100%);color:#fff;padding:30px clamp(20px,4vw,42px);margin:0 0 22px;border-radius:5px;position:relative;overflow:hidden}
+.hero-consulta:after{content:"";position:absolute;width:240px;height:240px;border:1px solid rgb(255 255 255/.13);border-radius:50%;right:-55px;top:-105px;box-shadow:0 0 0 28px rgb(255 255 255/.035),0 0 0 58px rgb(255 255 255/.025)}
+.hero-consulta .eyebrow{font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#c8d9eb;margin:0 0 8px}
+.hero-consulta h1{font-size:clamp(25px,3vw,36px);line-height:1.12;letter-spacing:-.6px;margin:0 0 10px;color:#fff;max-width:680px}
+.hero-consulta p{margin:0;color:#e0eaf4;font-size:15px;max-width:680px}
+.aviso{border-radius:3px;background:#fffaf0;border:1px solid #f0dfb6;border-left:4px solid #c18a2c;color:#594a2c}
+form.busca{background:#fff;border:1px solid #dce3eb;border-radius:5px;padding:18px;margin:0 0 20px;box-shadow:0 2px 8px rgb(16 41 71/.035)}
+input,select{border-radius:4px;border-color:#cbd5e1;background:#fff;color:#243247}
+input[type=search]{min-height:48px}
+button{border-radius:4px;background:#17365d}
+button:hover{background:#102947}
+button.sec{background:#f1f4f8;color:#29415e;border-color:#cbd5e1}
+.box{border-radius:5px;background:#fff;box-shadow:0 2px 8px rgb(16 41 71/.035)}
+.box h2{background:#eef2f6;color:#17365d;padding:14px 18px;font-size:15px}
+.item{padding:15px 18px;background:#fff}
+.item:hover{background:#f8fafc}
+.item a.t{color:#174a7a;text-decoration:none}
+.item a.t:hover{text-decoration:underline}
+.item .em{display:block;margin-top:4px;color:#4b596b}
+.item small{display:inline-block;margin-top:5px}
+.tag{border-radius:3px;background:#f1f4f8;color:#52647a}
+.tag.c{background:#edf4fb;color:#245b91}
+.nhead{background:#f1f4f8;border-left:4px solid #245b91;padding:20px 22px;margin-bottom:20px}
+.nhead h1{color:#17365d}
+.nhead h1:after{display:none}
+.ementa{max-width:850px}
+.bar{border-radius:5px;background:#f5f7fa}
+.lei{background:#fff;border:1px solid #e0e6ed;padding:clamp(18px,3vw,36px);max-width:900px}
+.lei h4{color:#17365d}
+.hist{max-width:900px}
+footer{background:#17365d}
+.fbase{background:#102947}
+@media(max-width:800px){.wrap{padding-top:18px}.hero-consulta{padding:24px 20px}}
+@media(max-width:560px){.brand{gap:12px}.brand .marca{gap:12px}.sys b{font-size:18px}.menu{gap:2px}.menu a{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.item{transition:background .15s ease}.menu a{transition:background .15s ease,color .15s ease}}
+html.contraste .hero-consulta{background:#000!important;border:1px solid #fff}
+
 </style></head><body>
 <div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
 <header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a></nav></header>
@@ -139,7 +188,7 @@ function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
  const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
- app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM e do Legisla.AM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM e do Legisla.AM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
