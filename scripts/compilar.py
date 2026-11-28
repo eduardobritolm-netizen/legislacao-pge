@@ -29,6 +29,13 @@ def indice():
 
 
 IX = indice()
+EXT = json.load(open('dados/atos_externos.json', encoding='utf-8')) if os.path.exists('dados/atos_externos.json') else {}
+SIG = {'Decreto': 'DEC', 'Lei': 'LEI', 'Lei Complementar': 'LCP', 'L': 'LEI', 'D': 'DEC', 'LC': 'LCP'}
+
+
+def externo(tipo, n, a):
+    v = EXT.get(f"{SIG.get(tipo, tipo)}-{n.replace('.', '')}-{a}") or {}
+    return f"https://diario.imprensaoficial.am.gov.br/ver-pdf/{v['ed'][0]}" if v.get('ed') else None
 
 
 def nota(s):
@@ -38,11 +45,11 @@ def nota(s):
     k = m.group(1).lower()[:4].replace('í', 'i')
     tipo, n, a = m.group(2), m.group(3), m.group(4)
     return {'tipo': k, 'txt': f'({ROT[k]} pel{"o" if tipo == "Decreto" else "a"} {tipo} nº {n}, de {a})',
-            'id': IX.get((TIPOS[tipo], n.replace('.', ''), a))}
+            'id': IX.get((TIPOS[tipo], n.replace('.', ''), a)), 'url': externo(tipo, n, a)}
 
 
 def mk(tipo, txt, n, a, t='L'):
-    return {'tipo': tipo, 'txt': txt, 'id': IX.get((t, n.replace('.', ''), a))}
+    return {'tipo': tipo, 'txt': txt, 'id': IX.get((t, n.replace('.', ''), a)), 'url': externo(t, n, a)}
 
 
 def anota(s):
@@ -53,7 +60,11 @@ def anota(s):
 
 
 def lk(no):
-    return f'<a class="nt" href="#{no["id"]}">{e(no["txt"])}</a>' if no.get('id') else f'<span class="nt">{e(no["txt"])}</span>'
+    if no.get('id'):
+        return f'<a class="nt" href="#{no["id"]}">{e(no["txt"])}</a>'
+    if no.get('url'):
+        return f'<a class="nt" href="{no["url"]}" target="_blank" rel="noopener" title="Edição do DOE em que o ato foi publicado">{e(no["txt"])}</a>'
+    return f'<span class="nt">{e(no["txt"])}</span>'
 
 
 # ---------------- leitura ----------------
