@@ -16,6 +16,8 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - run: python scripts/coletar.py
+      - name: Sincronizar catálogo com SAPL, Legisla.AM e DOE
+        run: python scripts/sincronizar_catalogo.py
       - name: Validar bases e gerar painel de integridade
         run: python scripts/validar_dados.py
       - name: Gerar alertas e triagem temática da PGE
