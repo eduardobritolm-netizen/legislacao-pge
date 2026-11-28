@@ -150,6 +150,17 @@ footer{background:#17365d}
 @media(prefers-reduced-motion:no-preference){.item{transition:background .15s ease}.menu a{transition:background .15s ease,color .15s ease}}
 html.contraste .hero-consulta{background:#000!important;border:1px solid #fff}
 
+
+/* Transparência da atualização e integridade das bases */
+.painel-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.status-fonte{background:#fff;border:1px solid #dce3eb;border-top:3px solid #315f8b;padding:12px 14px;border-radius:4px}
+.status-fonte b{display:block;color:#17365d;font-size:13px;margin-bottom:3px}
+.status-fonte span{display:block;color:#526174;font-size:13px}
+.status-meta{font-size:12px;color:#64748b;margin:-8px 0 18px}
+@media(max-width:700px){.painel-status{grid-template-columns:1fr}}
+html.contraste .status-fonte{background:#000!important;color:#fff!important;border-color:#fff!important}
+html.contraste .status-fonte b,html.contraste .status-fonte span,html.contraste .status-meta{color:#ff0!important}
+
 </style></head><body>
 <div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
 <header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a></nav></header>
@@ -189,6 +200,7 @@ function inicio(tp){
  const q=F.q.toLowerCase();
  const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
  app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM e do Legisla.AM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ <section id="painel-status" aria-label="Situação das bases legislativas"><div class="painel-status"><div class="status-fonte"><b>Fontes oficiais</b><span>Carregando indicadores…</span></div></div></section>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
@@ -252,9 +264,16 @@ const chave=x=>(x.tp=="P"||x.tp=="R"||x.tp=="IN")?x.id:x.tp+"-"+String(x.n||"").
 function juntar(lista){const LK={DOE:"doe",SAPL:"urlsapl",Legisla:"legisla"};const k=new Map();C.forEach(c=>{if(c.n)k.set(chave(c),c)});
  for(const x of lista){const ck=chave(x);const ja=k.get(ck);x[LK[x.fonte]]=x.url;if(ja){ja[LK[x.fonte]]=x.url;if(!ja.e)ja.e=x.e;ja.pdf=ja.pdf||x.pdf;ja.txt=ja.txt||x.txt;ja.fonte=[...new Set((ja.fonte+" "+x.fonte).split(" "))].join(" ");continue}
   k.set(ck,x);C.push(x)}}
+function atualizarStatus(s){
+ const el=$("#painel-status");if(!el)return;
+ if(!s||!s.fontes){el.innerHTML='<p class="status-meta">Indicadores de coleta ainda não disponíveis. Consulte as fontes oficiais.</p>';return}
+ const nomes=Object.keys(s.fontes);
+ el.innerHTML='<div class="painel-status">'+nomes.map(n=>{const x=s.fontes[n];return '<div class="status-fonte"><b>'+n+'</b><span>'+Number(x.registros||0).toLocaleString('pt-BR')+' registros catalogados</span><span>Publicação mais recente: '+(x.publicacao_mais_recente||'não informada')+'</span><span>Alertas de integridade: '+(Number(x.ids_duplicados||0)+Number(x.registros_incompletos||0))+'</span></div>'}).join('')+'</div><p class="status-meta">Última execução de validação: '+new Date(s.gerado_em).toLocaleString('pt-BR')+' · '+(s.situacao==='ok'?'validação sem alertas estruturais':'validação com alertas')+'. A coleta automatizada não substitui a conferência do ato na publicação oficial.</p>';
+}
 const pegar=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEventListener("hashchange",rota);rota();
- const [s,l,d]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json")]);
+ const [s,l,d,status]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json")]);
+ atualizarStatus(status);
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
  menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
