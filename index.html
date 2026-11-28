@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Legislação PGE-AM</title>
+<title>Legislação Estadual – PGE-AM</title>
+<meta name="description" content="Base de legislação estadual do Amazonas com textos compilados e atos normativos da Procuradoria-Geral do Estado.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231a2f51%27/%3E%3Crect x=%276%27 y=%2722%27 width=%2720%27 height=%273%27 fill=%27%23e7000b%27/%3E%3Ctext x=%2716%27 y=%2719%27 font-family=%27Arial%27 font-weight=%27900%27 font-size=%2711%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EPGE%3C/text%3E%3C/svg%3E">
 <style>
 /* Identidade da intranet PGE-AM: fonte do sistema, azul-marinho #1A2F51, azul #2B6CB0, filete vermelho→roxo */
 :root{color-scheme:light;--bg:light-dark(#fff,#0f1a2e);--ink:light-dark(#1e2939,#e6ebf3);--mute:light-dark(#4a5565,#9aa7ba);--line:light-dark(#d1d5dc,#2a3a57);--acc:light-dark(#2b6cb0,#7fb2ea);--navy:#1a2f51;--navy2:#10213f;--panel:light-dark(#f3f5f8,#16243d);--alt:light-dark(#e7000b,#ff8a8f);--grad:linear-gradient(to right,#e7000b,#6e11b0)}
@@ -68,9 +70,28 @@ footer{background:var(--navy);color:#fff;padding:24px max(5vw,16px);font-size:14
 footer a{color:#fff}footer b{display:block;margin-bottom:4px}
 @media(max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:2}.brand{position:static}}
 @media(max-width:480px){.sys{border:0;padding:0}}
+/* cabeçalho e rodapé institucionais */
+.top{background:#10213f;font-size:12px;letter-spacing:.6px;font-weight:600;padding:7px max(5vw,16px);align-items:center}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px}.top nav a{color:#c9d4e6;font-weight:500;letter-spacing:0}.top nav a:hover{color:#fff}
+.brand{justify-content:space-between;padding:14px max(5vw,16px)}
+.brand .marca{display:flex;align-items:center;gap:20px;text-decoration:none;color:#1a2f51}
+.menu{display:flex;flex-wrap:wrap;gap:4px}
+.menu a{color:#1a2f51;font-weight:700;font-size:14px;text-decoration:none;padding:10px 12px;border-radius:8px}
+.menu a:hover{background:#f3f5f8;color:#2b6cb0}
+.faixa{height:4px;background:var(--grad)}
+footer{display:block;padding:0;background:#1a2f51}
+.fgrid{max-width:1240px;margin:0 auto;padding:40px max(3vw,16px) 28px;display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.2fr;gap:28px}
+.fcol h4{margin:0 0 12px;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#9cc3ee}
+.fcol a{display:block;color:#e6ebf3;text-decoration:none;padding:4px 0;font-size:14px}.fcol a:hover{text-decoration:underline}
+.fcol p{margin:12px 0 0;color:#c9d4e6;font-size:14px;line-height:1.6}.fcol p b{color:#fff}
+.logo.branco .m,.logo.branco .s{color:#fff}.logo.branco .m span{color:#7fb2ea}
+.fbase{border-top:1px solid rgb(255 255 255/.12);background:#10213f;padding:16px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px;color:#c9d4e6}
+@media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.menu{width:100%}.menu a{padding:8px 10px}}
 </style></head><body>
-<div class="top"><span>Governo do Estado do Amazonas</span><span><a href="https://www.pge.am.gov.br/">Portal da PGE-AM</a> · <a href="https://www.pge.am.gov.br/">Ouvidoria</a></span></div>
-<div class="brand"><a href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Textos compilados e atualizados</span></span></a></div>
+<div class="top"><span>GOVERNO DO ESTADO DO AMAZONAS</span><nav><a href="https://www.pge.am.gov.br/">Portal da PGE-AM</a><a href="https://www.pge.am.gov.br/">Transparência</a><a href="https://www.pge.am.gov.br/">Ouvidoria</a></nav></div>
+<header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação Estadual</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a></nav></header>
+<div class="faixa"></div>
 <div class="wrap">
 <aside>
  <div class="card"><h3>Normas por tipo</h3><ul id="tipos"></ul></div>
@@ -79,11 +100,13 @@ footer a{color:#fff}footer b{display:block;margin-bottom:4px}
 </aside>
 <main id="app"></main>
 </div>
-<footer>
- <div><b>Procuradoria-Geral do Estado do Amazonas</b>Os textos compilados têm caráter informativo e não substituem os publicados no Diário Oficial.</div>
- <div><b>Sugestões sobre o acesso à legislação</b>Ouvidoria da PGE-AM</div>
- <div><b>Sites de interesse</b><a href="https://www4.planalto.gov.br/legislacao/">Presidência da República</a><br><a href="https://www.aleam.gov.br/">Assembleia Legislativa</a></div>
-</footer>
+<footer id="rodape"><div class="fgrid">
+ <div class="fcol"><div class="logo branco"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></div><p>Base de legislação estadual com textos compilados e atos normativos da Procuradoria-Geral do Estado do Amazonas.</p></div>
+ <div class="fcol"><h4>Navegação</h4><a href="#inicio">Início</a><a href="#tipo-L">Leis ordinárias</a><a href="#tipo-LC">Leis complementares</a><a href="#tipo-D">Decretos numerados</a><a href="#tipo-P">Portarias da PGE</a></div>
+ <div class="fcol"><h4>Fontes oficiais</h4><a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial do Estado</a><a href="https://legisla.imprensaoficial.am.gov.br/">Legisla.AM – Imprensa Oficial</a><a href="https://sapl.al.am.leg.br/">SAPL – Assembleia Legislativa</a><a href="https://sistemas.sefaz.am.gov.br/silt/">SILT – SEFAZ</a></div>
+ <div class="fcol"><h4>Responsável</h4><p><b>Coordenadoria de Transparência e Ouvidoria</b><br>Procuradoria-Geral do Estado do Amazonas<br>Manaus – AM</p></div>
+</div>
+<div class="fbase"><span>© 2026 Procuradoria-Geral do Estado do Amazonas. Todos os direitos reservados.</span><span>Os textos compilados têm caráter informativo e não substituem as publicações oficiais.</span></div></footer>
 <script>
 {
 const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei Ordinária",LPR:"Lei Promulgada",EC:"Emenda Constitucional",DL:"Decreto Legislativo",RL:"Resolução Legislativa",D:"Decreto",R:"Resolução PGE",P:"Portaria PGE",IN:"Instrução Normativa PGE"};
