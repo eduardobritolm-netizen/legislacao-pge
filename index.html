@@ -203,7 +203,7 @@ function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
  const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
- app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM e do Legisla.AM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Nota sobre cobertura e vigência.</b> O portal reúne registros das fontes oficiais conforme a disponibilidade de cada acervo. A coleta histórica do SAPL foi ampliada desde 1852; Legisla.AM e Diário Oficial possuem coberturas próprias. Ausência de anotação de revogação não significa vigência confirmada. A situação jurídica só será indicada como conferida quando houver registro de revisão e evidência oficial.</p>
  <section id="painel-status" aria-label="Situação das bases legislativas"><div class="painel-status"><div class="status-fonte"><b>Fontes oficiais</b><span>Carregando indicadores…</span></div></div></section>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
@@ -245,8 +245,18 @@ async function norma(c){
  $("#dt").addEventListener("change",render);$("#qq").addEventListener("input",render);
  render();
 }
+function paginaEspecial(tipo){
+ const pge=tipo==="pge";
+ const itens=pge?C.filter(x=>/procuradoria.?geral do estado|procurador(?:a)? do estado|consultoria jurídica|representação judicial|servidor público|regime jurídico|licitaç|contrato administrativo|organização administrativa|processo administrativo|orçamento|crédito adicional|dívida pública|receita tributária|tribut|fiscal|patrimônio público|desapropria|saúde pública|educação|segurança pública|meio ambiente/i.test((x.t||"")+" "+(x.e||""))).sort((a,b)=>a.d<b.d?1:-1):[];
+ const alerts=Array.isArray(ALERTAS.itens)?ALERTAS.itens:[];
+ let html='<section class="especial-intro"><h1>'+(pge?"Normas de interesse da PGE-AM":"Alertas legislativos")+'</h1><p>'+(pge?"Triagem temática automatizada de normas potencialmente relevantes. A inclusão não representa parecer ou classificação jurídica.":"Novas publicações identificadas entre execuções da coleta. A primeira execução estabelece a linha de base; as seguintes detectam novos registros.")+'</p></section>';
+ if(pge) html+='<div class="box"><h2>Normas potencialmente relacionadas ('+itens.length+')</h2>'+(itens.slice(0,300).map(item).join("")||'<div class="item">Nenhum registro identificado pelos critérios atuais.</div>')+'</div>';
+ else html+='<div class="box"><h2>'+alerts.length+' novas publicações detectadas</h2>'+(alerts.length?alerts.map(x=>'<article class="alerta-item"><h3><a href="#'+x.id+'">'+x.titulo+'</a></h3><p>'+(x.data||"Data não informada")+' · '+(x.fonte||"Fonte não identificada")+'</p>'+(x.interesse_pge?'<p><span class="pill-alerta">POTENCIAL INTERESSE PGE</span> '+(x.assuntos_pge||[]).join(" · ")+'</p>':"")+'<p>'+(x.observacao||"Conferir a publicação oficial.")+'</p></article>').join(""):'<div class="item">Nenhuma nova publicação foi detectada desde a última linha de base.</div>')+'</div>';
+ app.innerHTML=html;
+}
 function rota(){
  const h=location.hash.slice(1)||"inicio";
+ if(h==="alertas")return paginaEspecial("alertas");if(h==="pge")return paginaEspecial("pge");
  if(h.startsWith("tipo-"))return inicio(h.slice(5));
  const c=C.find(c=>c.id==h);c?norma(c):inicio();
  scrollTo(0,0);
@@ -276,8 +286,8 @@ function atualizarStatus(s){
 }
 const pegar=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEventListener("hashchange",rota);rota();
- const [s,l,d,status]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json")]);
- atualizarStatus(status);
+ const [s,l,d,status,sj,alerts]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json")]);
+ atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
  menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
