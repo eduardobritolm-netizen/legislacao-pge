@@ -88,8 +88,19 @@ footer{display:block;padding:0;background:#1a2f51}
 .fbase{border-top:1px solid rgb(255 255 255/.12);background:#10213f;padding:16px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px;color:#c9d4e6}
 @media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.fgrid{grid-template-columns:1fr}.menu{width:100%}.menu a{padding:8px 10px}}
+/* barra de acessibilidade */
+.top .gov{font-weight:800;letter-spacing:.5px}
+.acess{display:flex;align-items:center;gap:6px}
+.acess button,.acess a{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 6px;border:0;border-radius:6px;background:transparent;color:#c9d4e6;font:700 15px ui-sans-serif,system-ui,sans-serif;cursor:pointer}
+.acess button:hover,.acess a:hover,.acess button[aria-pressed=true]{background:rgb(255 255 255/.12);color:#fff}
+.acess svg{width:20px;height:20px;fill:currentColor}
+html.sublinhar a{text-decoration:underline!important}
+html.contraste body,html.contraste .brand,html.contraste .box,html.contraste .box h2,html.contraste aside .card,html.contraste .bar,html.contraste .aviso,html.contraste input,html.contraste select,html.contraste button,html.contraste .item,html.contraste footer,html.contraste .fbase,html.contraste .top,html.contraste .seg button{background:#000!important;color:#fff!important;border-color:#fff!important}
+html.contraste a,html.contraste a *,html.contraste .menu a,html.contraste .fcol a,html.contraste .logo .m,html.contraste .logo .m span,html.contraste .logo .s,html.contraste .sys b,html.contraste .sys span,html.contraste .nhead h1,html.contraste .lei h4{color:#ff0!important}
+html.contraste .old{color:#bbb!important}html.contraste th{background:#000!important;color:#ff0!important}
+@media(max-width:600px){.top .gov{font-size:11px}.acess{gap:2px}.acess button,.acess a{min-width:28px;padding:0 4px}}
 </style></head><body>
-<div class="top"><span>GOVERNO DO ESTADO DO AMAZONAS</span><nav><a href="https://www.pge.am.gov.br/">Portal da PGE-AM</a><a href="https://www.pge.am.gov.br/">Transparência</a><a href="https://www.pge.am.gov.br/">Ouvidoria</a></nav></div>
+<div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
 <header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação Estadual</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a></nav></header>
 <div class="faixa"></div>
 <div class="wrap">
@@ -196,6 +207,26 @@ fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEven
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
  menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
+}
+</script>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+{
+try{new window.VLibras.Widget("https://vlibras.gov.br/app")}catch(e){}
+const R=document.documentElement,K="acess-pge";
+let st={z:1,c:0,s:0};try{st=Object.assign(st,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const aplicar=()=>{document.body.style.zoom=st.z;R.classList.toggle("contraste",!!st.c);R.classList.toggle("sublinhar",!!st.s);
+ document.getElementById("a-cont").setAttribute("aria-pressed",!!st.c);document.getElementById("a-sub").setAttribute("aria-pressed",!!st.s);
+ try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const on=(id,f)=>document.getElementById(id).addEventListener("click",()=>{f();aplicar()});
+on("a-mais",()=>st.z=Math.min(1.5,+(st.z+0.1).toFixed(1)));
+on("a-menos",()=>st.z=Math.max(0.8,+(st.z-0.1).toFixed(1)));
+on("a-norm",()=>st.z=1);
+on("a-cont",()=>st.c=!st.c);
+on("a-sub",()=>st.s=!st.s);
+document.getElementById("a-libras").addEventListener("click",()=>{const b=document.querySelector("[vw-access-button]");if(b)b.click()});
+aplicar();
 }
 </script>
 </body></html>
