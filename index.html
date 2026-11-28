@@ -216,7 +216,7 @@ function inicio(tp){
  $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:""};location.hash="#inicio";inicio()});
 }
 async function norma(c){
- if(c.comp||c.compilado){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
+ if(c.comp){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
  if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>${(c.pdf||c.doe||c.urlsapl||c.legisla||c.txt)?`<p>${[c.legisla?`<a href="${c.legisla}">Ler no Legisla</a>`:"",c.doe?`<a href="${c.doe}">Ler no Diário Oficial</a>`:"",c.pdf?`<a href="${c.pdf}">Texto integral (PDF)</a>`:"",c.urlsapl?`<a href="${c.urlsapl}">Ver no SAPL da ALEAM</a>`:""].filter(Boolean).join(" · ")}</p><section class="juridico-status"><h3>Situação jurídica</h3><p>${selo(c)}</p><p>${situacao(c).fundamento||"Não há classificação de vigência conferida no cadastro editorial. Consulte a publicação oficial e os atos posteriores."}</p>${situacao(c).evidencia?`<p><a href="${situacao(c).evidencia}" target="_blank" rel="noopener">Consultar evidência oficial da situação jurídica</a></p>`:""}${situacao(c).atos_relacionados?.length?`<p>Atos relacionados: ${situacao(c).atos_relacionados.join(", ")}</p>`:""}</section><p class="aviso">${c.compilado?"Texto compilado pela Coordenadoria de Transparência e Ouvidoria: as redações anteriores aparecem riscadas, com link para a lei que as alterou.":"Norma importada automaticamente ("+c.fonte+")."}${c.compilado?"":c.txt?" Abaixo, o texto integral conforme publicado; as alterações posteriores ainda não estão compiladas.":" O texto integral não está disponível aqui; use os links acima."}</p>${c.txt?'<div class="lei integral" id="integral"><p>Carregando o texto…</p></div>':""}`:'<p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>'}`;if(c.txt)fetch(c.txt).then(r=>r.ok?r.text():Promise.reject()).then(t=>{const d=$("#integral");if(d)d.innerHTML=t}).catch(()=>{const d=$("#integral");if(d)d.innerHTML="<p>Não foi possível carregar o texto.</p>"});return}
  const ord=Object.keys(N).sort((a,b)=>N[a].d<N[b].d?-1:1);
  app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]} · texto compilado</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>
@@ -289,7 +289,7 @@ fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEven
  const [s,l,d,status,sj,alerts]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json")]);
  atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
- menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&(c.comp||c.compilado)))rota()}
+ menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
 }
 </script>
