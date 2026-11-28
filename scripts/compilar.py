@@ -366,7 +366,46 @@ CSS = '''<style>.comp p{margin:.35em 0;text-align:justify}.comp .tit{text-align:
 .comp .nt{font-size:.9em;color:#0b5394}.comp .cab{background:#f3f6fa;border-left:4px solid #0b5394;padding:.6em .9em;font-size:.9em}
 .comp .anexo{margin-top:2em;border-top:2px solid #0b5394;padding-top:1em}.comp h4.parte{margin:1.6em 0 .3em;color:#0b5394}
 .comp table.tab{border-collapse:collapse;width:100%;margin:.4em 0 .8em;font-size:.9em}.comp .tab th,.comp .tab td{border:1px solid #c9d3df;padding:.25em .5em}
-.comp .tab th{background:#eef2f7}.comp .tab td:first-child{text-align:center;width:6em}.comp .notas{font-size:.85em;margin:.2em 0}.comp .nc{color:#666}</style>'''
+.comp .tab th{background:#eef2f7}.comp .tab td:first-child{text-align:center;width:6em}.comp .notas{font-size:.85em;margin:.2em 0}.comp .nc{color:#666}.comp .alerta{border-left-color:#c77700;background:#fff7e6}.comp .ok{border-left-color:#2e7d32;background:#eef7ee}</style>'''
+
+
+CITA = {'ld122-2019': r'Lei\s*Delegada\s*n[.º°\s]*122\b', 'ld123-2019': r'Lei\s*Delegada\s*n[.º°\s]*123\b',
+        'lei1639-1983': r'Lei\s*(?:Estadual\s*)?n[.º°\s]*1\.?639\b'}
+# atos que só citam a norma (conferidos manualmente)
+IGNORAR = {'ld122-2019': {('LD', '123', '2019')}}
+VERB_ALT = re.compile(r'(passa(m)? a vigorar|alterad|revogad|acrescid|inclu[íi]d|suprimid|nova redação|ficam? (criad|transformad|extint))', re.I)
+
+
+def conferir_base(norma, html_final):
+    """Procura na base do site (2019 em diante) leis que alteram a norma e que não aparecem
+    em nenhuma nota do texto compilado. Elas são listadas no topo para a equipe consolidar."""
+    pat = CITA.get(norma)
+    if not pat:
+        return ''
+    D = {}
+    for arq in ['dados/sapl.json', 'dados/legisla.json', 'dados/doe.json']:
+        if os.path.exists(arq):
+            d = json.load(open(arq, encoding='utf-8'))
+            for x in (d['itens'] if isinstance(d, dict) else d):
+                if x.get('txt') and x['tp'] in ('L', 'LC', 'LD') and x.get('n'):
+                    D.setdefault((x['tp'], str(x['n']), x['d'][:4]), x)
+    txt_final = html.unescape(html_final)
+    faltam = []
+    for (tp, n, a), x in sorted(D.items(), key=lambda k: k[0][2]):
+        if (tp, n, a) in IGNORAR.get(norma, ()) or not os.path.exists(x['txt']):
+            continue
+        t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', open(x['txt'], encoding='utf-8').read())))
+        if not any(VERB_ALT.search(t[max(0, m.start() - 250):m.end() + 250]) for m in re.finditer(pat, t)):
+            continue
+        nf = f'{int(n):,}'.replace(',', '.')
+        if re.search(r'(Lei|Lei Complementar|Lei Delegada) nº ' + re.escape(nf) + r'[,/]', txt_final):
+            continue
+        faltam.append(x)
+    if not faltam:
+        return '<p class="cab ok">Conferência com a base do site: todas as leis da base (2019 em diante) que alteram esta norma estão refletidas nas notas.</p>'
+    li = ''.join(f'<li><a href="#{x["id"]}">{e(x["t"])}</a></li>' for x in faltam)
+    return ('<div class="cab alerta"><b>Conferência com a base do site:</b> estas leis citam alteração desta norma e ainda não '
+            f'aparecem nas notas do texto compilado. Verificar e consolidar:<ul>{li}</ul></div>')
 
 
 def compilar(norma):
@@ -389,7 +428,9 @@ def compilar(norma):
            'publicados no DOE/SAPL. Este texto não substitui o publicado no Diário Oficial.</p>')
     os.makedirs('textos/compilados', exist_ok=True)
     out = f'textos/compilados/{norma}.html'
-    open(out, 'w', encoding='utf-8').write(CSS + '<div class="comp">' + cab + '\n' + '\n'.join(H) + '</div>\n')
+    corpo_html = '\n'.join(H)
+    cab += conferir_base(norma, corpo_html)
+    open(out, 'w', encoding='utf-8').write(CSS + '<div class="comp">' + cab + '\n' + corpo_html + '</div>\n')
     print(norma, len(H), 'blocos')
 
 
@@ -454,7 +495,7 @@ def aj_ld123(itens):
     # alterações do Anexo Único feitas por leis que o RHNET ainda não registrou
     A = lambda n, a, txt: mk('alte', txt, n, a)
     return {
-        '1': [A('6.105', '2022', '(Alterada pela Lei nº 6.105, de 2022: cargo de Secretário Executivo de Projetos Especiais transferido à SEGOV)')],
+        '1': [A('5.243', '2020', '(Alterada pela Lei nº 5.243, de 2020: cargos da Casa Civil transformados para a UIAC)'), A('6.105', '2022', '(Alterada pela Lei nº 6.105, de 2022: cargo de Secretário Executivo de Projetos Especiais transferido à SEGOV)')],
         '20': [A('7.404', '2025', '(Alterada pela Lei nº 7.404, de 2025: cargos transferidos à SEPcD)'), A('7.741', '2025', '(Alterada pela Lei nº 7.741, de 2025: 7 cargos criados para o MEPCT)')],
         '23': [A('7.814', '2025', '(Alterada pela Lei nº 7.814, de 2025: 14 Assessores I e 12 Assessores II criados)')],
         '26': [A('5.733', '2021', '(Alterada pela Lei nº 5.733, de 2021: Assessor I transformado em Coordenador da CORE)')],
