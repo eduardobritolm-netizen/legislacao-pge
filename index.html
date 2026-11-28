@@ -86,7 +86,7 @@ footer a{color:#fff}footer b{display:block;margin-bottom:4px}
 </footer>
 <script>
 {
-const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei Ordinária",LPR:"Lei Promulgada",EC:"Emenda Constitucional",DL:"Decreto Legislativo",RL:"Resolução Legislativa",D:"Decreto",R:"Resolução CSPGE",P:"Portaria PGE"};
+const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei Ordinária",LPR:"Lei Promulgada",EC:"Emenda Constitucional",DL:"Decreto Legislativo",RL:"Resolução Legislativa",D:"Decreto",R:"Resolução PGE",P:"Portaria PGE"};
 const ST={1:"L",2:"LC",3:"DL",4:"RL",5:"LPR",6:"EC",9:"LD"};
 const NOME={L:"LEI",LC:"LEI COMPLEMENTAR",DL:"DECRETO LEGISLATIVO",RL:"RESOLUÇÃO LEGISLATIVA",LPR:"LEI PROMULGADA",EC:"EMENDA CONSTITUCIONAL",LD:"LEI DELEGADA"};
 const MES=["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
@@ -163,7 +163,7 @@ async function sapl(){
  const anos=[];for(let y=new Date().getFullYear();y>=2019;y--)anos.push(y);
  const res=await Promise.all(anos.map(y=>ano(y).catch(()=>[])));
  return res.flat()}
-const chave=x=>x.tp+"-"+String(x.n||"").replace(/\D/g,"")+"-"+(x.a||String(x.d).slice(0,4));
+const chave=x=>(x.tp=="P"||x.tp=="R")?x.id:x.tp+"-"+String(x.n||"").replace(/\D/g,"")+"-"+(x.a||String(x.d).slice(0,4));
 function juntar(lista){const LK={DOE:"doe",SAPL:"urlsapl",Legisla:"legisla"};const k=new Map();C.forEach(c=>{if(c.n)k.set(chave(c),c)});
  for(const x of lista){const ck=chave(x);const ja=k.get(ck);x[LK[x.fonte]]=x.url;if(ja){ja[LK[x.fonte]]=x.url;if(!ja.e)ja.e=x.e;ja.pdf=ja.pdf||x.pdf;ja.fonte=[...new Set((ja.fonte+" "+x.fonte).split(" "))].join(" ");continue}
   k.set(ck,x);C.push(x)}}
