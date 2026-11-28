@@ -44,6 +44,7 @@ def nota(s):
         return None
     k = m.group(1).lower()[:4].replace('í', 'i')
     tipo, n, a = m.group(2), m.group(3), m.group(4)
+    tipo = {k.lower(): k for k in TIPOS}[tipo.lower()]
     return {'tipo': k, 'txt': f'({ROT[k]} pel{"o" if tipo == "Decreto" else "a"} {tipo} nº {n}, de {a})',
             'id': IX.get((TIPOS[tipo], n.replace('.', ''), a)), 'url': externo(tipo, n, a)}
 
