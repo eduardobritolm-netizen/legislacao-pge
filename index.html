@@ -103,7 +103,7 @@ function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
  const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
- app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas vêm automaticamente do SAPL da ALEAM e do Legisla.AM (2019 em diante) e do Diário Oficial do Estado (2020 em diante, leis e decretos numerados), atualizadas todo dia. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
@@ -116,7 +116,7 @@ function inicio(tp){
 }
 async function norma(c){
  if(c.comp){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
- if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>${(c.pdf||c.doe||c.urlsapl)?`<p>${[c.doe?`<a href="${c.doe}">Ler no Diário Oficial</a>`:"",c.pdf?`<a href="${c.pdf}">Texto integral (PDF)</a>`:"",c.urlsapl?`<a href="${c.urlsapl}">Ver no SAPL da ALEAM</a>`:""].filter(Boolean).join(" · ")}</p><p class="aviso">Norma importada automaticamente (${c.fonte}). O texto compilado ainda não foi cadastrado.</p>`:'<p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>'}`;return}
+ if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>${(c.pdf||c.doe||c.urlsapl||c.legisla)?`<p>${[c.legisla?`<a href="${c.legisla}">Ler no Legisla</a>`:"",c.doe?`<a href="${c.doe}">Ler no Diário Oficial</a>`:"",c.pdf?`<a href="${c.pdf}">Texto integral (PDF)</a>`:"",c.urlsapl?`<a href="${c.urlsapl}">Ver no SAPL da ALEAM</a>`:""].filter(Boolean).join(" · ")}</p><p class="aviso">Norma importada automaticamente (${c.fonte}). O texto compilado ainda não foi cadastrado.</p>`:'<p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>'}`;return}
  const ord=Object.keys(N).sort((a,b)=>N[a].d<N[b].d?-1:1);
  app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]} · texto compilado</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>
  <div class="bar"><div><label for="dt">Texto vigente em</label><select id="dt">${[...ord].reverse().map((k,i)=>`<option value="${N[k].d}">${br(N[k].d)}${i==0?" (atual)":""} – ${N[k].t}</option>`).join("")}</select></div>
@@ -164,13 +164,13 @@ async function sapl(){
  const res=await Promise.all(anos.map(y=>ano(y).catch(()=>[])));
  return res.flat()}
 const chave=x=>x.tp+"-"+String(x.n||"").replace(/\D/g,"")+"-"+(x.a||String(x.d).slice(0,4));
-function juntar(lista){const m=new Map(C.map(c=>[c.id,c]));const k=new Map();C.forEach(c=>{if(c.n)k.set(chave(c),c)});
- for(const x of lista){const ck=chave(x);const ja=k.get(ck);if(ja){if(x.fonte=="DOE"){ja.doe=x.url;if(!ja.e)ja.e=x.e}else{ja.pdf=ja.pdf||x.pdf;ja.urlsapl=x.url}ja.fonte=[...new Set((ja.fonte+" "+x.fonte).split(" "))].join(" ");continue}
-  if(x.fonte=="DOE")x.doe=x.url;else x.urlsapl=x.url;k.set(ck,x);C.push(x)}}
+function juntar(lista){const LK={DOE:"doe",SAPL:"urlsapl",Legisla:"legisla"};const k=new Map();C.forEach(c=>{if(c.n)k.set(chave(c),c)});
+ for(const x of lista){const ck=chave(x);const ja=k.get(ck);x[LK[x.fonte]]=x.url;if(ja){ja[LK[x.fonte]]=x.url;if(!ja.e)ja.e=x.e;ja.pdf=ja.pdf||x.pdf;ja.fonte=[...new Set((ja.fonte+" "+x.fonte).split(" "))].join(" ");continue}
+  k.set(ck,x);C.push(x)}}
 const pegar=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEventListener("hashchange",rota);rota();
- const [s,d]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/doe.json")]);
- juntar(s||await sapl().catch(()=>[]));if(d)juntar(d.itens);
+ const [s,l,d]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json")]);
+ juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
  menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
 }
