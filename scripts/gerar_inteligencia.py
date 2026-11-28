@@ -91,6 +91,8 @@ def main():
                 raise ValueError(f"Situação de {norm_id} exige URL HTTPS de evidência oficial.")
             if not entry.get("conferido_em") or not entry.get("ato_verificador"):
                 raise ValueError(f"Situação de {norm_id} exige data de conferência e identificação do ato verificador.")
+            if entry.get("situacao") == "revogada_parcial" and not entry.get("dispositivos_afetados"):
+                raise ValueError(f"Revogação parcial de {norm_id} exige a lista de dispositivos afetados.")
     SNAPSHOT.write_text(json.dumps({
         "atualizado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "ids": sorted(records.keys())
