@@ -17,7 +17,7 @@ jobs:
       - name: Gerar textos compilados
         run: |
           mkdir -p textos/compilados
-          python scripts/compilar_ld122.py fontes/rhnet/ld122-2019.txt textos/compilados/ld122-2019.html
+          python scripts/compilar.py
       - name: Salvar
         run: |
           git config user.name "github-actions[bot]"
