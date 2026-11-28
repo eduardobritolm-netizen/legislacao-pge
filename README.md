@@ -30,3 +30,20 @@ Para texto compilado, inclua `"comp":1` e crie `dados/normas/<id>.json`.
 Cada alteração fica no histórico de commits do GitHub (quem mudou, quando, o quê).
 
 > Atenção: a redação da LD 123/2019 neste protótipo é ilustrativa. Substitua pelo texto oficial do DOE.
+
+
+## Atualização e integridade das bases
+
+O workflow `.github/workflows/atualizar.yml` executa a coleta diariamente às 09:17 UTC (05:17 em Manaus) e também pode ser iniciado manualmente em **Actions → Atualizar legislação (DOE, Legisla e SAPL) → Run workflow**.
+
+Após a coleta, `scripts/validar_dados.py` verifica a estrutura das três bases, contabiliza registros incompletos e identificadores repetidos e gera `dados/status.json`. O portal usa esse arquivo para exibir a data da última validação, o volume de registros e a data de publicação mais recente identificada em cada fonte.
+
+**Importante:** validação estrutural não equivale a validação jurídica. A automação não declara, por si só, que uma norma está vigente, revogada ou integralmente consolidada. Essas classificações exigem identificação confiável dos atos alteradores, regras de vigência e conferência editorial/jurídica. Os links para as publicações oficiais devem ser preservados.
+
+## Próximas etapas recomendadas
+
+1. Criar relações explícitas entre norma alteradora e norma alterada.
+2. Registrar vigência, revogação total/parcial e dispositivos afetados, com referência à publicação oficial.
+3. Exibir histórico de versões e comparação entre redações.
+4. Implementar alertas de novas normas e alterações, inicialmente por relatório de execução e notificações do GitHub.
+5. Adotar revisão humana antes de publicar consolidações jurídicas como texto vigente.
