@@ -198,25 +198,25 @@ const labels={vigente:"VIGÊNCIA CONFERIDA",revogada_total:"REVOGADA",revogada_p
 function situacao(c){return SJ.normas[String(c.id)]||{situacao:"nao_verificada"}}
 function selo(c){const st=situacao(c).situacao||"nao_verificada";return "<span class=\"badge-situacao "+st+"\">"+(labels[st]||labels.nao_verificada)+"</span>"}
 const item=c=>"<div class=\"item\"><a class=\"t\" href=\"#"+c.id+"\">"+c.t+"</a> "+selo(c)+(c.comp?"<span class=\"tag c\">compilada</span>":"")+(c.fonte?c.fonte.split(" ").map(f=>"<span class=\"tag\">"+f+"</span>").join(""):"")+" <span class=\"em\">"+(c.e||"")+"</span> <small>— Publicado em "+br(c.d)+"</small></div>";
-let F={q:"",tp:"",de:"",ate:""};
+let F={q:"",tp:"",de:"",ate:"",sit:""};
 function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
- const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
+ const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)&&(!F.sit||(situacao(c).situacao||"nao_verificada")==F.sit)).sort((a,b)=>a.d<b.d?1:-1);
  app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Nota sobre cobertura e vigência.</b> O portal reúne registros das fontes oficiais conforme a disponibilidade de cada acervo. A coleta histórica do SAPL foi ampliada desde 1852; Legisla.AM e Diário Oficial possuem coberturas próprias. Ausência de anotação de revogação não significa vigência confirmada. A situação jurídica só será indicada como conferida quando houver registro de revisão e evidência oficial.</p>
  <section id="painel-status" aria-label="Situação das bases legislativas"><div class="painel-status"><div class="status-fonte"><b>Fontes oficiais</b><span>Carregando indicadores…</span></div></div></section>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
- <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
+ <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label><label>Situação jurídica <select id="sit"><option value="">Todas</option><option value="vigente"${F.sit==="vigente"?" selected":""}>Vigência conferida</option><option value="revogada_total"${F.sit==="revogada_total"?" selected":""}>Revogada</option><option value="revogada_parcial"${F.sit==="revogada_parcial"?" selected":""}>Revogada parcialmente</option><option value="eficacia_exaurida"${F.sit==="eficacia_exaurida"?" selected":""}>Eficácia exaurida</option><option value="em_analise"${F.sit==="em_analise"?" selected":""}>Em análise</option><option value="nao_verificada"${F.sit==="nao_verificada"?" selected":""}>Não verificada</option></select></label>
  <button type="button" class="sec" id="limpa">Limpar campos</button></div></form>
  <div class="box"><h2>${F.q||F.tp||F.de||F.ate?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2>${L.length?L.slice(0,lim).map(item).join("")+(L.length>lim?'<div class="item"><button type="button" class="sec" id="mais">Mostrar mais ('+(L.length-lim)+' restantes)</button></div>':""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
- $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value};inicio()});
+ $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value,sit:$("#sit").value};inicio()});
  const m=$("#mais");if(m)m.addEventListener("click",()=>{lim+=50;inicio()});
  $("#fb").addEventListener("submit",()=>{lim=50});
- $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:""};location.hash="#inicio";inicio()});
+ $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:""};location.hash="#inicio";inicio()});
 }
 async function norma(c){
- if(c.comp){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
+ if(c.comp||c.compilado){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
  if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>${(c.pdf||c.doe||c.urlsapl||c.legisla||c.txt)?`<p>${[c.legisla?`<a href="${c.legisla}">Ler no Legisla</a>`:"",c.doe?`<a href="${c.doe}">Ler no Diário Oficial</a>`:"",c.pdf?`<a href="${c.pdf}">Texto integral (PDF)</a>`:"",c.urlsapl?`<a href="${c.urlsapl}">Ver no SAPL da ALEAM</a>`:""].filter(Boolean).join(" · ")}</p><section class="juridico-status"><h3>Situação jurídica</h3><p>${selo(c)}</p><p>${situacao(c).fundamento||"Não há classificação de vigência conferida no cadastro editorial. Consulte a publicação oficial e os atos posteriores."}</p>${situacao(c).evidencia?`<p><a href="${situacao(c).evidencia}" target="_blank" rel="noopener">Consultar evidência oficial da situação jurídica</a></p>`:""}${situacao(c).atos_relacionados?.length?`<p>Atos relacionados: ${situacao(c).atos_relacionados.join(", ")}</p>`:""}</section><p class="aviso">${c.compilado?"Texto compilado pela Coordenadoria de Transparência e Ouvidoria: as redações anteriores aparecem riscadas, com link para a lei que as alterou.":"Norma importada automaticamente ("+c.fonte+")."}${c.compilado?"":c.txt?" Abaixo, o texto integral conforme publicado; as alterações posteriores ainda não estão compiladas.":" O texto integral não está disponível aqui; use os links acima."}</p>${c.txt?'<div class="lei integral" id="integral"><p>Carregando o texto…</p></div>':""}`:'<p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>'}`;if(c.txt)fetch(c.txt).then(r=>r.ok?r.text():Promise.reject()).then(t=>{const d=$("#integral");if(d)d.innerHTML=t}).catch(()=>{const d=$("#integral");if(d)d.innerHTML="<p>Não foi possível carregar o texto.</p>"});return}
  const ord=Object.keys(N).sort((a,b)=>N[a].d<N[b].d?-1:1);
  app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]} · texto compilado</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>
@@ -289,7 +289,7 @@ fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEven
  const [s,l,d,status,sj,alerts]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json")]);
  atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
- menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
+ menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&(c.comp||c.compilado)))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
 }
 </script>
