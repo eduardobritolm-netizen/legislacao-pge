@@ -279,6 +279,10 @@ def aj_ld122(itens):
     itens[achar(itens, 'VIII')]['t'] = 'VIII - Secretaria de Estado das Cidades e Territórios:'
     # erro de cadastro no RHNET: alínea "d" do art. 5º, VII, apontando a SECT (que segue ativa) como incluída e revogada
     itens[:] = [x for x in itens if not (x['t'] == 'd) (Revogado).' and any(t2.startswith('d) Secretaria de Estado das Cidades') for _, t2 in x.get('ant', [])))]
+    # a SSP não foi extinta: a Lei 6.225/2023 só retirou a vinculação do DETRAN (alínea a), que passou à SEGOV (inciso XIV)
+    for x in itens:
+        if x['t'].startswith('VI - (Revogado)') and (x.get('orig') or '').startswith('VI - Secretaria de Estado de Segurança Pública'):
+            x['t'] = x['orig']; x.pop('nota', None); x['orig'] = None
     k = achar(itens, 'q) Secretaria de Estado do Desporto')
     itens.insert(k + 1, {'t': 'r) Secretaria de Estado dos Direitos da Pessoa com Deficiência - SEPcD;', 'nota': mk('acre', '(Incluído pela Lei nº 7.404, de 2025)', '7.404', '2025')})
     x = itens[achar(itens, 'II - a Polícia Civil')]
