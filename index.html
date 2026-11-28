@@ -86,31 +86,37 @@ footer a{color:#fff}footer b{display:block;margin-bottom:4px}
 </footer>
 <script>
 {
-const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei",D:"Decreto",R:"Resolução CSPGE",P:"Portaria PGE"};
+const T={LD:"Lei Delegada",LC:"Lei Complementar",L:"Lei Ordinária",LPR:"Lei Promulgada",EC:"Emenda Constitucional",DL:"Decreto Legislativo",RL:"Resolução Legislativa",D:"Decreto",R:"Resolução CSPGE",P:"Portaria PGE"};
+const ST={1:"L",2:"LC",3:"DL",4:"RL",5:"LPR",6:"EC",9:"LD"};
+const NOME={L:"LEI",LC:"LEI COMPLEMENTAR",DL:"DECRETO LEGISLATIVO",RL:"RESOLUÇÃO LEGISLATIVA",LPR:"LEI PROMULGADA",EC:"EMENDA CONSTITUCIONAL",LD:"LEI DELEGADA"};
+const MES=["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
+let lim=50;
 let C=[],N={},D=[];
 const $=s=>document.querySelector(s),app=$("#app");
 const br=d=>d.split("-").reverse().join("/");
 const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
 const hl=(s,q)=>!q?s:s.replace(/>([^<]+)</g,(m,t)=>">"+t.replace(new RegExp("("+esc(q)+")","gi"),"<mark>$1</mark>")+"<");
 function menu(){$("#tipos").innerHTML=Object.keys(T).map(k=>{const n=C.filter(c=>c.tp==k).length;return`<li><a href="#tipo-${k}">${T[k]} <span class="ct">(${n})</span></a></li>`}).join("")}
-const item=c=>`<div class="item"><a class="t" href="#${c.id}">${c.t}</a>${c.comp?'<span class="tag c">compilada</span>':""} <span class="em">${c.e}</span> <small>— Publicado em ${br(c.d)}</small></div>`;
+const item=c=>`<div class="item"><a class="t" href="#${c.id}">${c.t}</a>${c.comp?'<span class="tag c">compilada</span>':""}${c.fonte?'<span class="tag">'+c.fonte+'</span>':""} <span class="em">${c.e}</span> <small>— Publicado em ${br(c.d)}</small></div>`;
 let F={q:"",tp:"",de:"",ate:""};
 function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
  const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)).sort((a,b)=>a.d<b.d?1:-1);
- app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
+ app.innerHTML=`<p class="aviso"><b>Protótipo.</b> O catálogo é uma amostra. As normas de 2026 vêm automaticamente do SAPL da ALEAM. Só a Lei Delegada n.º 123/2019 está cadastrada artigo por artigo, e a redação dos dispositivos é ilustrativa até a conferência com o DOE.</p>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label>
  <button type="button" class="sec" id="limpa">Limpar campos</button></div></form>
- <div class="box"><h2>${F.q||F.tp||F.de||F.ate?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2>${L.length?L.map(item).join(""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
+ <div class="box"><h2>${F.q||F.tp||F.de||F.ate?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2>${L.length?L.slice(0,lim).map(item).join("")+(L.length>lim?'<div class="item"><button type="button" class="sec" id="mais">Mostrar mais ('+(L.length-lim)+' restantes)</button></div>':""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
  $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value};inicio()});
+ const m=$("#mais");if(m)m.addEventListener("click",()=>{lim+=50;inicio()});
+ $("#fb").addEventListener("submit",()=>{lim=50});
  $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:""};location.hash="#inicio";inicio()});
 }
 async function norma(c){
  if(c.comp){const j=await (await fetch("dados/normas/"+c.id+".json")).json();N=j.versoes;D=j.dispositivos}
- if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div><p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>`;return}
+ if(!c.comp){app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]}</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>${c.pdf?`<p><a href="${c.pdf}">Abrir texto integral (PDF)</a> · <a href="${c.url}">Ver no SAPL da ALEAM</a></p><p class="aviso">Norma importada automaticamente do SAPL. O texto compilado ainda não foi cadastrado.</p>`:'<p class="aviso">Texto ainda não cadastrado no protótipo. Consulte a publicação no <a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial</a>.</p>'}`;return}
  const ord=Object.keys(N).sort((a,b)=>N[a].d<N[b].d?-1:1);
  app.innerHTML=`<p><a href="#inicio">← Voltar</a></p><div class="nhead"><small>${T[c.tp]} · texto compilado</small><h1>${c.t}</h1><p class="ementa">${c.e}</p></div>
  <div class="bar"><div><label for="dt">Texto vigente em</label><select id="dt">${[...ord].reverse().map((k,i)=>`<option value="${N[k].d}">${br(N[k].d)}${i==0?" (atual)":""} – ${N[k].t}</option>`).join("")}</select></div>
@@ -144,7 +150,17 @@ function rota(){
  const c=C.find(c=>c.id==h);c?norma(c):inicio();
  scrollTo(0,0);
 }
-fetch("dados/catalogo.json").then(r=>r.json()).then(j=>{C=j;menu();addEventListener("hashchange",rota);rota()}).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados. Abra pelo GitHub Pages, não direto do arquivo.</p>"});
+async function sapl(){
+ const out=[];
+ for(let p=1;p<20;p++){
+  const j=await (await fetch("https://sapl.al.am.leg.br/api/norma/normajuridica/?ano=2026&page_size=100&page="+p)).json();
+  for(const r of j.results){const tp=ST[r.tipo];if(!tp)continue;const [a,m,d]=r.data.split("-");
+   out.push({id:"sapl"+r.id,tp,t:`${NOME[tp]} N.º ${Number(r.numero).toLocaleString("pt-BR")}, DE ${+d} DE ${MES[m-1]} DE ${a}`,e:r.ementa,d:r.data,pdf:r.texto_integral,url:"https://sapl.al.am.leg.br/norma/"+r.id,fonte:"SAPL"})}
+  if(p>=j.pagination.total_pages)break}
+ return out}
+fetch("dados/catalogo.json").then(r=>r.json()).then(j=>{C=j;menu();addEventListener("hashchange",rota);rota();
+ sapl().then(s=>{const tem=new Set(C.map(c=>c.t));C=C.concat(s.filter(x=>!tem.has(x.t)));menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}}).catch(()=>{})
+}).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
 }
 </script>
 </body></html>
