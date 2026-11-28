@@ -511,12 +511,96 @@ def aj_lei1639(itens):
     e com a consolidação da PGE)."""
     n = mk('acre', '(Incluído pela Lei Complementar nº 290, de 2026)', '290', '2026', 'LC')
     novo = lambda lst: [{'t': t, 'nota': n} for t in lst]
-    # art. 4.º, III (alíneas restabelecidas pela LC 290)
-    k = achar(itens, 'III - ÓRGÃOS DE ASSESSORAMENTO SUPERIOR')
-    if not any(x['t'].startswith('b) Superintendência-Geral de Tecnologia') and (x.get('nota') or {}).get('tipo') != 'revo' for x in itens):
-        itens[k + 1:k + 1] = novo(['a) Superintendência-Geral da Procuradoria-Geral do Estado;',
-                                   'b) Superintendência-Geral de Tecnologia da Informação;',
-                                   'c) Assessoria Especial;', 'd) Coordenadorias de Assuntos do Gabinete;'])
+    # art. 4.º: a LC 290/2026 (art. 3.º) deu nova redação a todos os incisos e alíneas;
+    # a estrutura anterior (LC 270/2025) fica riscada, com a nota de cada ato.
+    alt290 = mk('alte', '(Redação dada pela Lei Complementar nº 290, de 2026)', '290', '2026', 'LC')
+    sub290 = {'tipo': 'revo', 'txt': alt290['txt'], 'id': alt290['id'], 'url': alt290.get('url')}
+    k0 = achar(itens, 'Art. 4.º - A Procuradoria-Geral do Estado tem a seguinte estrutura')
+    k1 = next(k for k in range(k0 + 1, len(itens)) if itens[k]['t'].startswith('§ 1'))
+    if not any(x['t'] == 'VII - ÓRGÃOS DE ATRIBUIÇÃO ESPECIAL:' and x.get('nota') is alt290 for x in itens):
+        velhos = []
+        for x in itens[k0 + 1:k1]:
+            if '290' in (x.get('nota') or {}).get('txt', ''):
+                continue  # já era a redação da LC 290 no RHNET; substituída pela lista completa abaixo
+            if (x.get('nota') or {}).get('tipo') == 'revo':
+                velhos.append(x)
+            else:
+                velhos.append({'t': x['t'], 'nota': sub290, 'ant': [(x.get('nota'), x['t'])], 'orig': None})
+        ART4_290 = [
+        "I - ÓRGÃO DE DELIBERAÇÃO SUPERIOR:",
+        "a) Conselho de Procuradores do Estado;",
+        "II - ÓRGÃOS DE DIREÇÃO SUPERIOR:",
+        "a) Gabinete do Procurador-Geral do Estado;",
+        "b) Gabinete do Subprocurador-Geral do Estado;",
+        "c) Gabinetes dos Subprocuradores-Gerais-Adjuntos do Estado;",
+        "d) Gabinete do Procurador Corregedor-Geral;",
+        "III - ÓRGÃOS DE ASSESSORAMENTO SUPERIOR:",
+        "a) Superintendência-Geral da Procuradoria-Geral do Estado;",
+        "b) Superintendência-Geral de Tecnologia da Informação;",
+        "c) Assessoria Especial;",
+        "d) Coordenadorias de Assuntos do Gabinete;",
+        "IV - ÓRGÃOS DE ASSESSORAMENTO E ASSISTÊNCIA:",
+        "a) Coordenadoria do Centro de Estudos Jurídicos - CEJUR;",
+        "b) Escola Superior de Advocacia Pública - ESAP;",
+        "c) Superintendência de Gestão Estratégica - SGR;",
+        "1) Coordenadoria de Gestão Estratégica;",
+        "d) Superintendência de Inovação e Desenvolvimento Tecnológico - SIDT;",
+        "e) Unidade de Controle Interno - UCI;",
+        "f) Coordenadoria de Cálculos e Perícias - CCALC;",
+        "g) Coordenadoria de Pesquisa Jurídica - CPJ;",
+        "h) Coordenadoria de Articulação do Sistema de Apoio Jurídico - CASAJ;",
+        "i) Coordenadoria de Planejamento e Uniformização do Contencioso - CPUC;",
+        "j) Coordenadoria de Precatórios - CPREC;",
+        "k) Coordenadoria de Transparência e Ouvidoria - CTO;",
+        "V - ÓRGÃOS DE ADMINISTRAÇÃO SISTÊMICA (ATIVIDADES - MEIO):",
+        "a) Coordenadoria Administrativa e Financeira - CAF;",
+        "1) Gerência de Serviços Gerais;",
+        "2) Gerência de Patrimônio;",
+        "3) Gerência de Material;",
+        "4) Gerência Administrativa da PEDF;",
+        "b) Coordenadoria de Automação Processual;",
+        "1) Gerência de Protocolo e Arquivo;",
+        "c) Coordenadoria Orçamentária e Financeira - COF;",
+        "1) Gerência de Orçamento e Finanças;",
+        "2) Gerência de Contabilidade;",
+        "d) Coordenadoria de Cerimonial e Comunicação - COCECOM;",
+        "1) Gerência de Comunicação Interna;",
+        "e) Coordenadoria de Gestão de Pessoas;",
+        "1) Gerência de Pessoal;",
+        "2) Gerência de Folha de Pagamento;",
+        "f) Superintendência de Tecnologia da Informação;",
+        "1) Coordenadoria de Tecnologia da Informação;",
+        "2) Coordenadoria de Infraestruturas e Redes;",
+        "3) Coordenadoria de Suporte e Atendimento;",
+        "3.1) Gerência de Informática;",
+        "4) Coordenadoria de Soluções e Inovações de Sistemas de Informação;",
+        "VI - ÓRGÃOS DE EXECUÇÃO (ATIVIDADES - FIM):",
+        "a) Procuradoria Administrativa - PA;",
+        "b) Procuradoria Judicial Comum - PJC;",
+        "c) Procuradoria de Saúde - PS;",
+        "d) Procuradoria do Pessoal Civil - PPC;",
+        "e) Procuradoria do Pessoal Temporário - PPT;",
+        "f) Procuradoria do Patrimônio Imobiliário e Fundiário - PPIF;",
+        "g) Procuradoria do Meio Ambiente - PMA;",
+        "h) Procuradoria do Contencioso Tributário - PROCONT;",
+        "i) Procuradoria da Dívida Ativa e Cobrança Extrajudicial - PRODACE;",
+        "1) Coordenadoria de Parcelamento da Dívida Ativa - CPDA;",
+        "j) Procuradoria do Estado no Distrito Federal - PEDF;",
+        "k) Procuradoria Previdenciária e Financeira - PPF;",
+        "l) Procuradoria de Execuções Fiscais - PROEF;",
+        "m) Procuradoria do Pessoal Militar - PPM;",
+        "n) Câmaras de Prevenção e Resolução Administrativa de Conflitos - CPRACs;",
+        "o) Núcleos de Resoluções de Demandas Repetitivas - NRDRs.",
+        "VII - ÓRGÃOS DE ATRIBUIÇÃO ESPECIAL:",
+        "a) Conselho Gestor de Honorários Advocatícios - CGHA."
+]
+        itens[k0 + 1:k1] = velhos + [{'t': t, 'nota': alt290} for t in ART4_290]
+    # Seção IV-B (arts. 7.º-D e 7.º-E) foi incluída pela LC 290: título e epígrafe também levam a nota
+    for k, x in enumerate(itens):
+        if x['t'] in ('Seção IV-B', 'SEÇÃO IV-B') and not x.get('nota'):
+            x['nota'] = n
+            if k + 1 < len(itens) and not itens[k + 1].get('nota') and itens[k + 1]['t'].startswith('Da Coordenadoria de Transparência'):
+                itens[k + 1]['nota'] = n
     # art. 22-A, § 3.º
     if not any(x['t'].startswith('§ 3.º O programa de Residência Jurídica') for x in itens):
         k = achar(itens, 'Art. 22-B')
