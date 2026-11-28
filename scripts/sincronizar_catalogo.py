@@ -55,8 +55,8 @@ def main():
     adicionados = 0
     associados = 0
     sem_chave = 0
-    for path, fonte in FONTES.items():
-        for origem, nome_fonte in registros(path, path.stem.upper() if path.stem != "doe" else "DOE"):
+    for nome_fonte, path in FONTES.items():
+        for origem, _ in registros(path, nome_fonte):
             k = chave(origem)
             if not k:
                 sem_chave += 1
