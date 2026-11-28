@@ -169,7 +169,7 @@ html.contraste .status-fonte b,html.contraste .status-fonte span,html.contraste 
 <div class="wrap">
 <aside>
  <div class="card"><h3>Normas por tipo</h3><ul id="tipos"></ul></div>
- <div class="card"><h3>Inteligência legislativa</h3><ul><li><a href="#alertas">Alertas de novas publicações</a></li><li><a href="#pge">Normas de interesse da PGE-AM</a></li></ul></div>
+ <div class="card"><h3>Inteligência legislativa</h3><ul><li><a href="#alertas">Alertas de novas publicações</a></li><li><a href="#pge">Normas de interesse da PGE-AM</a></li><li><a href="#relacionamentos">Relações e alterações legislativas</a></li></ul></div>
  <div class="card"><h3>Fontes oficiais</h3><ul><li><a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial do Estado</a></li><li><a href="https://legisla.imprensaoficial.am.gov.br/">Legisla – Imprensa Oficial</a></li><li><a href="https://sapl.al.am.leg.br/">SAPL – ALEAM</a></li><li><a href="https://sistemas.sefaz.am.gov.br/silt/">SILT – SEFAZ</a></li></ul></div>
 </aside>
 <main id="app"></main>
@@ -188,7 +188,7 @@ const ST={1:"L",2:"LC",3:"DL",4:"RL",5:"LPR",6:"EC",9:"LD"};
 const NOME={L:"LEI",LC:"LEI COMPLEMENTAR",DL:"DECRETO LEGISLATIVO",RL:"RESOLUÇÃO LEGISLATIVA",LPR:"LEI PROMULGADA",EC:"EMENDA CONSTITUCIONAL",LD:"LEI DELEGADA"};
 const MES=["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
 let lim=50;
-let C=[],N={},D=[],SJ={normas:{}},ALERTAS={itens:[]};
+let C=[],N={},D=[],SJ={normas:{}},ALERTAS={itens:[]},RELACOES={relacoes:[],referencias_pendentes:[]};
 const $=s=>document.querySelector(s),app=$("#app");
 const br=d=>d.split("-").reverse().join("/");
 const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
@@ -245,6 +245,21 @@ async function norma(c){
  $("#dt").addEventListener("change",render);$("#qq").addEventListener("input",render);
  render();
 }
+function paginaRelacionamentos(){
+ const rels=Array.isArray(RELACOES.relacoes)?RELACOES.relacoes:[];
+ const pend=Array.isArray(RELACOES.referencias_pendentes)?RELACOES.referencias_pendentes:[];
+ const nome=id=>{const x=C.find(c=>String(c.id)===String(id));return x?x.t:id};
+ const safe=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const tipo={altera:"ALTERA",acrescenta_dispositivo:"ACRESCENTA DISPOSITIVO",nova_redacao:"DÁ NOVA REDAÇÃO",revoga:"INDICA REVOGAÇÃO"};
+ let html='<section class="especial-intro"><h1>Relações e alterações legislativas</h1><p>Mapa automatizado de referências expressas entre normas estaduais. Cada vínculo exige conferência do texto oficial e do dispositivo atingido; não constitui, isoladamente, conclusão sobre vigência ou revogação.</p></section>';
+ html+='<div class="painel-status"><div class="status-fonte"><b>Relações identificadas</b><span>'+rels.length+'</span></div><div class="status-fonte"><b>Referências pendentes</b><span>'+pend.length+'</span></div><div class="status-fonte"><b>Revisão humana</b><span>Vínculos ainda não revisados</span></div></div>';
+ html+='<div class="box"><h2>Vínculos normativos expressos</h2>';
+ html+=rels.length?rels.map(r=>'<article class="item"><b>'+safe(tipo[r.relacao]||r.relacao)+'</b><p><a class="t" href="#'+encodeURIComponent(r.norma_origem)+'">'+safe(nome(r.norma_origem))+'</a> → <a href="#'+encodeURIComponent(r.norma_destino)+'">'+safe(nome(r.norma_destino))+'</a></p><p class="em">Referência encontrada: '+safe(r.referencia_detectada)+'</p><blockquote>'+safe(r.trecho_evidencia||"")+'</blockquote><small>'+safe(r.data_origem||"")+' · '+(r.fonte_evidencia?'<a href="'+safe(r.fonte_evidencia)+'" target="_blank" rel="noopener">Fonte da evidência</a>':"Fonte não localizada")+' · '+(r.revisao_humana?"Revisado":"Pendente de revisão humana")+'</small><p class="status-meta">'+safe(r.observacao||"")+'</p></article>').join(""):'<div class="item">Nenhuma relação explícita foi identificada na última execução.</div>';
+ html+='</div><div class="box" style="margin-top:18px"><h2>Referências que exigem resolução ('+pend.length+')</h2>';
+ html+=pend.length?pend.map(p=>'<div class="item"><b>'+safe(nome(p.norma_origem))+'</b><p>'+safe(p.referencia||"")+'</p><small>'+safe(p.motivo||"")+' · candidatos: '+safe((p.candidatos||[]).join(", ")||"nenhum")+'</small></div>').join(""):'<div class="item">Não há referências pendentes.</div>';
+ html+='</div><p class="aviso" style="margin-top:18px">Limite metodológico: a ferramenta detecta menções textuais acompanhadas de verbos de alteração, inclusão ou revogação. Não conclui revogação tácita, repristinação, vacatio legis, eficácia temporal ou alcance jurídico. A ausência de vínculo também não prova que uma norma não tenha sido alterada.</p>';
+ app.innerHTML=html;
+}
 function paginaEspecial(tipo){
  const pge=tipo==="pge";
  const itens=pge?C.filter(x=>/procuradoria.?geral do estado|procurador(?:a)? do estado|consultoria jurídica|representação judicial|servidor público|regime jurídico|licitaç|contrato administrativo|organização administrativa|processo administrativo|orçamento|crédito adicional|dívida pública|receita tributária|tribut|fiscal|patrimônio público|desapropria|saúde pública|educação|segurança pública|meio ambiente/i.test((x.t||"")+" "+(x.e||""))).sort((a,b)=>a.d<b.d?1:-1):[];
@@ -256,7 +271,7 @@ function paginaEspecial(tipo){
 }
 function rota(){
  const h=location.hash.slice(1)||"inicio";
- if(h==="alertas")return paginaEspecial("alertas");if(h==="pge")return paginaEspecial("pge");
+ if(h==="alertas")return paginaEspecial("alertas");if(h==="pge")return paginaEspecial("pge");if(h==="relacionamentos")return paginaRelacionamentos();
  if(h.startsWith("tipo-"))return inicio(h.slice(5));
  const c=C.find(c=>c.id==h);c?norma(c):inicio();
  scrollTo(0,0);
@@ -286,8 +301,8 @@ function atualizarStatus(s){
 }
 const pegar=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEventListener("hashchange",rota);rota();
- const [s,l,d,status,sj,alerts]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json")]);
- atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};
+ const [s,l,d,status,sj,alerts,rels]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json"),pegar("dados/relacionamentos.json")]);
+ atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};RELACOES=rels||{relacoes:[],referencias_pendentes:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
  menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
