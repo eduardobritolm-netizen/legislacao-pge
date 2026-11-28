@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "descricao": "Cadastro editorial de situação jurídica. Somente incluir classificação após conferência humana em fonte oficial.",
+  "situacoes": {
+    "vigente": "Vigência confirmada por conferência documental",
+    "revogada_total": "Revogação total expressa ou inequivocamente comprovada",
+    "revogada_parcial": "Revogação parcial com indicação dos dispositivos atingidos",
+    "eficacia_exaurida": "Ato de efeitos concretos ou temporários cuja eficácia se exauriu",
+    "em_analise": "Há questão de vigência pendente de exame"
+  },
+  "normas": {}
+}
