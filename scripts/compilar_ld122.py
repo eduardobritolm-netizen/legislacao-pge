@@ -41,6 +41,8 @@ itens[k+1:k+1]=[{'t':'XV - Secretaria de Estado de Energia, Mineração e Gás -
  {'t':'a) Companhia de Gás do Estado do Amazonas - CIGÁS.','nota':{'tipo':'acre','txt':'(Incluído pela Lei nº 6.521, de 2023)','n':'6.521'}}]
 k=achar('II - o Reitor da Universidade do Estado do Amazonas, o Reitor');x=itens[k]
 x['ant'].insert(1,({'tipo':'alte','txt':'(Redação dada pela Lei nº 6.780, de 2024)','n':'6.780'},'II - o Reitor da Universidade do Estado do Amazonas, o Reitor da Fundação Universidade Aberta da Terceira Idade, o Coordenador-Geral da Unidade de Gerenciamento do Programa de Aceleração do Desenvolvimento da Educação do Amazonas, o Coordenador Executivo da Unidade Gestora de Projetos Especiais, o Delegado-Geral de Polícia e os Comandantes da Polícia Militar do Estado e do Corpo de Bombeiros Militar;'))
+# erro de cadastro no RHNET: alínea "d" do art. 5º, VII, apontando a SECT (que segue ativa) como incluída e revogada
+itens=[x for x in itens if not (x['t']=='d) (Revogado).' and any(t2.startswith('d) Secretaria de Estado das Cidades') for _,t2 in x.get('ant',[])))]
 # ---------- HTML ----------
 e=html.escape
 def lk(no):
