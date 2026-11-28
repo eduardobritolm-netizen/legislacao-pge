@@ -1,4 +1,4 @@
-name: Atualizar legislação (DOE e SAPL)
+name: Atualizar legislação (DOE, Legisla e SAPL)
 on:
   schedule:
     - cron: "17 9 * * *"   # todo dia, 05:17 de Manaus
@@ -20,6 +20,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dados/doe.json dados/sapl.json
-          git diff --cached --quiet || git commit -m "Atualiza legislação (DOE e SAPL)"
+          git add dados/doe.json dados/sapl.json dados/legisla.json
+          git diff --cached --quiet || git commit -m "Atualiza legislação (DOE, Legisla e SAPL)"
+          git pull --rebase origin main
           git push
