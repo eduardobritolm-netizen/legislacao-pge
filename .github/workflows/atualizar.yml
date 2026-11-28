@@ -1,5 +1,8 @@
 name: Atualizar legislação (DOE, Legisla e SAPL)
 on:
+  push:
+    paths:
+      - "executar-atualizacao.txt"
   schedule:
     - cron: "17 9 * * *"   # todo dia, 05:17 de Manaus
   workflow_dispatch: {}
