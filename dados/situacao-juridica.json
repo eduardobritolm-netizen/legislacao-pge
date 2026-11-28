@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "descricao": "Cadastro editorial de situação jurídica. Classificações de novembro de 2026 inseridas após conferência humana informada pelo responsável do portal em 28/11/2026.",
+  "descricao": "Cadastro editorial de situação jurídica. Classificações de novembro de 2026 inseridas após conferência humana informada pelo responsável do portal em 28/11/2026. Registros de novembro/2026 vinculados à fonte oficial da norma e com identificação da conferência humana.",
   "situacoes": {
     "vigente": "Vigência confirmada por conferência documental",
     "revogada_total": "Revogação total expressa ou inequivocamente comprovada",
@@ -13,109 +13,163 @@
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15240?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8593-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15239?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8591-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15238?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8590-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15237?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8589-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15236?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8588-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15235?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8587-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15234?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8586-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15233?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8585-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15232?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8584-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15231?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8583-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15230?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8582-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15225?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8581-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15224?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8580-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15222?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8579-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15221?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8578-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://sapl.al.am.leg.br/norma/15220?display=",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8564-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18278",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     },
     "lei8565-2026": {
       "situacao": "vigente",
       "data_conferencia": "2026-11-28",
       "metodo": "conferencia_humana",
-      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026.",
+      "evidencia": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18278",
+      "conferido_em": "2026-11-28",
+      "ato_verificador": "Conferência humana da situação normativa posterior à publicação, informada pelo responsável do portal em 28/11/2026; consultar a fonte oficial vinculada."
     }
   }
 }
