@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "descricao": "Cadastro editorial de situação jurídica. Somente incluir classificação após conferência humana em fonte oficial.",
+  "descricao": "Cadastro editorial de situação jurídica. Classificações de novembro de 2026 inseridas após conferência humana informada pelo responsável do portal em 28/11/2026.",
   "situacoes": {
     "vigente": "Vigência confirmada por conferência documental",
     "revogada_total": "Revogação total expressa ou inequivocamente comprovada",
@@ -8,5 +8,114 @@
     "eficacia_exaurida": "Ato de efeitos concretos ou temporários cuja eficácia se exauriu",
     "em_analise": "Há questão de vigência pendente de exame"
   },
-  "normas": {}
+  "normas": {
+    "lei8594-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8593-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8591-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8590-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8589-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8588-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8587-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8586-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8585-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8584-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8583-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8582-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8581-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8580-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8579-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8578-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8564-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    },
+    "lei8565-2026": {
+      "situacao": "vigente",
+      "data_conferencia": "2026-11-28",
+      "metodo": "conferencia_humana",
+      "observacao": "Vigência confirmada pelo responsável do portal para as normas publicadas em novembro de 2026."
+    }
+  }
 }
