@@ -66,3 +66,12 @@ Após a coleta, `scripts/validar_dados.py` verifica a estrutura das três bases,
 `scripts/gerar_inteligencia.py` compara os identificadores com `dados/controle-coleta.json` e gera `dados/alertas.json`. A primeira execução estabelece a linha de base; as seguintes identificam novos registros. A área `#pge` usa termos de título e ementa para apontar normas potencialmente relevantes, sem substituir análise jurídica.
 
 O portal oferece `#alertas`, `#pge` e indicação explícita de situação não verificada nas fichas. A rotina não interpreta automaticamente revogação tácita, repristinação, eficácia temporal ou decisões judiciais. A classificação final exige revisão jurídica e referência ao ato oficial.
+
+
+## Relações legislativas e histórico de alterações
+
+O script `scripts/gerar_relacionamentos.py` examina títulos, ementas e textos integrais disponíveis para localizar referências normativas explícitas associadas a verbos como alterar, acrescentar, incluir e revogar. O resultado é gravado em `dados/relacionamentos.json` e atualizado diariamente após a coleta.
+
+Cada relação contém norma de origem, norma referenciada, tipo de relação, trecho textual de evidência, fonte e indicação de que ainda não passou por revisão humana. Referências ambíguas ou não localizadas ficam em `referencias_pendentes`, sem associação forçada.
+
+**Limites jurídicos:** a detecção é textual e automatizada. Não identifica com segurança revogação tácita, repristinação, efeitos temporais, vacatio legis, inconstitucionalidade ou alcance de decisões judiciais. Uma menção a outra lei não basta para provar alteração. A relação deve ser conferida no texto oficial, inclusive quanto aos artigos e parágrafos atingidos. A rotina não altera `dados/situacao-juridica.json` e nunca converte automaticamente uma norma em vigente ou revogada.
