@@ -47,3 +47,22 @@ Após a coleta, `scripts/validar_dados.py` verifica a estrutura das três bases,
 3. Exibir histórico de versões e comparação entre redações.
 4. Implementar alertas de novas normas e alterações, inicialmente por relatório de execução e notificações do GitHub.
 5. Adotar revisão humana antes de publicar consolidações jurídicas como texto vigente.
+
+## Inteligência legislativa: vigência, alertas e área PGE
+
+### Cobertura das fontes
+
+- **SAPL/ALEAM:** a coleta consulta registros desde 1852, conforme a disponibilidade e a indexação histórica efetivamente existentes no SAPL.
+- **Legisla.AM:** a coleta percorre o acervo a partir de 2019.
+- **Diário Oficial:** a coleta é incremental e parte do identificador de edição já registrado em `dados/doe.json`; a cobertura histórica depende do ponto inicial e da disponibilidade do serviço.
+- A cobertura integral é uma meta de catalogação, não uma garantia já alcançada. Podem existir lacunas, duplicidades e registros sem texto integral.
+
+### Situação jurídica
+
+`dados/situacao-juridica.json` é um cadastro editorial de revisão humana. Situações aceitas: `vigente`, `revogada_total`, `revogada_parcial`, `eficacia_exaurida` e `em_analise`. Para classificar uma norma como vigente, revogada ou com eficácia exaurida, registre URL HTTPS de evidência oficial, `conferido_em` e `ato_verificador`. Para revogação parcial, informe também `dispositivos_afetados`. Não preencha automaticamente a situação como vigente: ausência de revogação localizada não prova vigência.
+
+### Alertas e triagem PGE
+
+`scripts/gerar_inteligencia.py` compara os identificadores com `dados/controle-coleta.json` e gera `dados/alertas.json`. A primeira execução estabelece a linha de base; as seguintes identificam novos registros. A área `#pge` usa termos de título e ementa para apontar normas potencialmente relevantes, sem substituir análise jurídica.
+
+O portal oferece `#alertas`, `#pge` e indicação explícita de situação não verificada nas fichas. A rotina não interpreta automaticamente revogação tácita, repristinação, eficácia temporal ou decisões judiciais. A classificação final exige revisão jurídica e referência ao ato oficial.
