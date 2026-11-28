@@ -5,13 +5,13 @@ Lê  fontes/rhnet/<norma>.txt  e grava  textos/compilados/<norma>.html
 Ajustes específicos de cada norma (erros do RHNET, alterações ainda não registradas lá)
 ficam em AJUSTES, no fim deste arquivo.
 """
-import re, html, sys, json, os
+import re, html, sys, json, os, unicodedata, difflib
 
 e = html.escape
 TIPOS = {'Lei Complementar': 'LC', 'Lei Delegada': 'LD', 'Lei': 'L', 'Decreto': 'D', 'Emenda Constitucional': 'EC'}
-NOTA = re.compile(r'(alterad[oa]|acrescid[oa]|revogad[oa]|inclu[íi]d[oa]|renumerad[oa])\b.*?'
+NOTA = re.compile(r'(alterad[oa]|acrescid[oa]|revogad[oa]|inclu[íi]d[oa]|renumerad[oa]|suprimid[oa]|restabelecid[oa])\b.*?'
                   r'(Lei Complementar|Lei Delegada|Lei|Decreto|Emenda Constitucional) nº ([\d.]+)/(\d{4})', re.I)
-ROT = {'alte': 'Redação dada', 'acre': 'Incluído', 'incl': 'Incluído', 'revo': 'Revogado', 'renu': 'Renumerado'}
+ROT = {'alte': 'Redação dada', 'acre': 'Incluído', 'incl': 'Incluído', 'revo': 'Revogado', 'renu': 'Renumerado', 'supr': 'Suprimido', 'rest': 'Restabelecido'}
 
 
 def indice():
@@ -43,9 +43,10 @@ def nota(s):
     if not m:
         return None
     k = m.group(1).lower()[:4].replace('í', 'i')
+    tipo_nota = 'revo' if k == 'supr' else ('alte' if k == 'rest' else k)
     tipo, n, a = m.group(2), m.group(3), m.group(4)
     tipo = {k.lower(): k for k in TIPOS}[tipo.lower()]
-    return {'tipo': k, 'txt': f'({ROT[k]} pel{"o" if tipo == "Decreto" else "a"} {tipo} nº {n}, de {a})',
+    return {'tipo': tipo_nota, 'txt': f'({ROT[k]} pel{"o" if tipo == "Decreto" else "a"} {tipo} nº {n}, de {a})',
             'id': IX.get((TIPOS[tipo], n.replace('.', ''), a)), 'url': externo(tipo, n, a)}
 
 
@@ -61,6 +62,8 @@ def anota(s):
 
 
 def lk(no):
+    if not no:
+        return ''
     if no.get('id'):
         return f'<a class="nt" href="#{no["id"]}">{e(no["txt"])}</a>'
     if no.get('url'):
@@ -77,10 +80,101 @@ def ler(arq):
     return [l.strip() for l in L[:ia]], L[ia:]
 
 
-def corpo(L):
+REF = re.compile(r'^((Lei Delegada|Decreto|Resolução|Resolução CPE|Portaria|Portaria Conjunta|Portaria GPGE|Instrução Normativa|Parecer|Ementa Parecer)\b[^-–]{0,70}'
+                 r'|(Arts?\.|Artigo|§|Parágrafo único|Inciso [IVXL]+)\s[^-–]{0,40}\bd[aoe]s?\s(Decreto|Lei|Lei Delegada|Resolução|Portaria|Constituição)\b[^-–]{0,40})$')
+INLINE = re.compile(r'\s*\(([^()]*\b(?:suprimid|revogad|alterad|acrescid|restabelecid)[^()]*(?:Lei|Decreto)[^()]*)\)\s*$', re.I)
+
+
+def limpar(L):
+    out = []
+    for l in L:
+        if re.match(r'^(Resolução|Parecer|Ementa Parecer|Portaria|Instrução Normativa)( CPE| GPGE)? nº [\d./]+(-?[A-Z/]+)?(\s*-\s*[A-Z/]+)?$', l):
+            continue
+        if re.match(r'^\(\d{1,2}\) (Redação conferida|Dispositivos? |Artigo |Parágrafo |Revogad|Tem-se|Têm-se)', l):
+            continue
+        if l in ('Atos Relacionados', 'Ato Relacionado') or l.startswith('Correto:') or (REF.match(l) and not re.search(r'(alterad|acrescid|revogad|suprimid|restabelecid|inclu[íi]d)', l)) or re.match(r'^"[^"]*\(sic\)[^"]*"$', l):
+            continue
+        l = re.sub(r'\s*\("[^"]*\(sic\)[^"]*"\)', '', l)
+        l = re.sub(r'\s\(\d{1,2}\)(?=[\s.;:,]|$)', '', l)
+        l = re.sub(r'^(.*\S)\s*\(\d{1,2}\)$', r'\1', l)
+        out.append(l)
+    return out
+
+
+def chave(t):
+    t = re.sub(r'\((Redação dada|Incluíd[oa]|Revogad[oa]|Renumerad[oa]|Alterad[oa]|Suprimid[oa])[^)]*\)', '', t)
+    t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'\s+', ' ', re.sub(r'[^\w ]', ' ', t)).strip()
+
+
+REFIX = {}
+VERBO = re.compile(r'\b(alterad|acrescid|revogad|suprimid|restabelecid|inclu[íi]d|renumerad)[oa]s?\b.{0,60}\bpel[oa]s?\b')
+
+
+def vigente(l, ref):
+    """a linha está (ou quase está) no texto vigente de referência?"""
+    k = chave(l)
+    if k in ref:
+        return True
+    pre = ' '.join(k.split()[:4])
+    cand = REFIX.get(pre, [])
+    return any(difflib.SequenceMatcher(None, k, c).ratio() > 0.9 for c in cand)
+
+
+def bloco_ref(L, i, ref, it):
+    """Lê o bloco de histórico do RHNET depois de uma Nota Remissiva:
+    [Alterações Anteriores: nota, texto(s) ...] [Redação Original: texto(s)].
+    Linhas de texto que já estão no texto vigente de referência encerram o bloco."""
+    hist, origs, modo, nt = [], [], None, None
+    while i < len(L):
+        l = L[i]
+        if not l:
+            i += 1; continue
+        if l.startswith('Altera'):
+            modo = 'ant'; i += 1; continue
+        if l == 'Redação Original':
+            modo = 'orig'; i += 1; continue
+        if modo is None or l == 'Nota Remissiva':
+            break
+        if VERBO.search(l) and nota(l):
+            nt = nota(l); i += 1; continue
+        if vigente(l, ref) and not (modo == 'ant' and nt and (not hist or hist[-1][0] is not nt)):
+            break
+        j = i + 1
+        while j < len(L) and not L[j]:
+            j += 1
+        if j < len(L) and L[j] == 'Nota Remissiva' and (origs or hist):
+            break  # linha seguida de nota própria: é dispositivo vigente
+        (origs if modo == 'orig' else hist).append((nt, l)); i += 1
+    grupos = []
+    for nt_, t_ in hist:
+        if not grupos or grupos[-1][0] is not nt_:
+            grupos.append((nt_, []))
+        grupos[-1][1].append(t_)
+    it['ant'] = [(g[0], t_) for g in grupos[::-1] for t_ in g[1]]
+    it['orig'] = origs[0][1] if origs else None
+    it['extra'] = [t for _, t in origs[1:]]
+    return i
+
+
+def corpo(L, ref=None):
+    L = limpar(L)
     itens, i = [], 0
     while i < len(L):
         l = L[i]
+        if l == 'Nota Remissiva' and itens and ref:
+            it = itens[-1]
+            j = i + 1
+            while j < len(L) and not L[j]:
+                j += 1
+            if L[j].startswith('Altera') or L[j] == 'Redação Original':
+                k2 = next((q for q in range(j, min(j + 6, len(L))) if VERBO.search(L[q]) and nota(L[q])), None)
+                it['nota'] = nota(L[k2]) if k2 is not None else {'tipo': 'alte', 'txt': '', 'id': None}
+                i = bloco_ref(L, j, ref, it)
+            else:
+                it['nota'] = nota(L[j]) or {'tipo': 'alte', 'txt': '(' + L[j] + ')', 'id': None}
+                i = bloco_ref(L, j + 1, ref, it)
+            continue
         if l == 'Nota Remissiva' and itens:
             it = itens[-1]
             it['nota'] = nota(L[i + 1]) or {'tipo': 'alte', 'txt': '(' + L[i + 1] + ')', 'id': None}
@@ -93,7 +187,7 @@ def corpo(L):
                 while i + 1 < len(L):
                     while i < len(L) and not L[i]:
                         i += 1
-                    if i + 1 < len(L) and NOTA.search(L[i]) and (' do art' in L[i] or 'caput' in L[i].lower() or 'Subseção' in L[i] or 'Seção' in L[i]):
+                    if i + 1 < len(L) and NOTA.search(L[i]) and re.search(r'\b(alterad|acrescid|revogad|suprimid|restabelecid|inclu[íi]d)[oa]s?\b.{0,40}\bpel[oa]s?\b', L[i]):
                         j = i + 1
                         while j < len(L) and not L[j]:
                             j += 1
@@ -113,8 +207,19 @@ def corpo(L):
             it['ant'] = ant[::-1]
             it['orig'] = orig
             continue
+        if ref and (l == 'Redação Original' or l.startswith('Altera')):
+            i += 1; continue
+        if ref and re.match(r'^("?Caput"?|Inciso|Alínea|Art\.|Arts\.|§|Parágrafo|Seção|Subseção|Capítulo|Título|Item)\b', l) and l.endswith('.') \
+                and re.search(r'\b(alterad|acrescid|revogad|suprimid|restabelecid|inclu[íi]d|renumerad)[oa]s?\b.{0,60}\bpel[oa]s?\b', l) and chave(l) not in ref:
+            if itens and not itens[-1].get('nota') and nota(l):
+                itens[-1].update(nota=nota(l), ant=[], orig=None)
+            i += 1; continue
         if l:
-            itens.append({'t': l})
+            m = INLINE.search(l)
+            if m and nota(m.group(1)):
+                itens.append({'t': l[:m.start()].strip(), 'nota': nota(m.group(1)), 'ant': [], 'orig': None})
+            else:
+                itens.append({'t': l})
         i += 1
     return itens
 
@@ -140,7 +245,7 @@ def mesmo(a, b):
     return re.sub(r'\W', '', a).lower() == re.sub(r'\W', '', b).lower()
 
 
-def html_corpo(itens):
+def html_corpo(itens, ref_mode=False):
     H = []
     for x in itens:
         t = x['t']; c = cls(t); no = x.get('nota')
@@ -148,11 +253,15 @@ def html_corpo(itens):
             H.append(f'<p class="{c}"{ancora(t)}>{e(t)}</p>'); continue
         if x.get('orig') and not (no['tipo'] == 'alte' and not x.get('ant') and mesmo(x['orig'], t)):
             H.append(f'<p class="{c} old"><strike>{e(x["orig"])}</strike></p>')
+            for t3 in x.get('extra', []):
+                H.append(f'<p class="{cls(t3)} old"><strike>{e(t3)}</strike></p>')
         if no['tipo'] == 'revo' and not x.get('orig') and x.get('ant'):
             n2, t2 = x['ant'][-1]
             H.append(f'<p class="{c}"><strike>{e(t2)}</strike> {lk(n2)} {lk(no)}</p>'); continue
-        for n2, t2 in x.get('ant', []):
-            H.append(f'<p class="{c} old"><strike>{e(t2)}</strike> {lk(n2)}</p>')
+        ant = x.get('ant', [])
+        for q, (n2, t2) in enumerate(ant):
+            ult = q + 1 == len(ant) or ant[q + 1][0] is not n2
+            H.append(f'<p class="{cls(t2) if ref_mode else c} old"><strike>{e(t2)}</strike> {lk(n2) if ult else ""}</p>')
         if no['tipo'] == 'revo':
             base = x.get('orig') or t
             if H and H[-1] == f'<p class="{c} old"><strike>{e(base)}</strike></p>':
@@ -262,12 +371,17 @@ CSS = '''<style>.comp p{margin:.35em 0;text-align:justify}.comp .tit{text-align:
 
 def compilar(norma):
     corpo_l, anexo_l = ler(f'fontes/rhnet/{norma}.txt')
-    itens = corpo(corpo_l)
+    rf = f'fontes/referencia/{norma}.txt'
+    ref = {chave(l) for l in open(rf, encoding='utf-8')} if os.path.exists(rf) else None
+    REFIX.clear()
+    for k in ref or []:
+        REFIX.setdefault(' '.join(k.split()[:4]), []).append(k)
+    itens = corpo(corpo_l, ref)
     aj = AJUSTES.get(norma)
     extra = {}
     if aj:
         extra = aj(itens) or {}
-    H = html_corpo(itens)
+    H = html_corpo(itens, ref is not None)
     if anexo_l:
         H += anexo(anexo_l, extra)
     cab = ('<p class="cab"><b>Texto compilado</b> — redações anteriores aparecem <strike>riscadas</strike>, seguidas do ato que as alterou '
@@ -351,7 +465,71 @@ def aj_ld123(itens):
     }
 
 
-AJUSTES = {'ld122-2019': aj_ld122, 'ld123-2019': aj_ld123}
+def aj_lei1639(itens):
+    """LC 290/2026: partes que o RHNET ainda não incorporou (conferido com o texto da LC no DOE
+    e com a consolidação da PGE)."""
+    n = mk('acre', '(Incluído pela Lei Complementar nº 290, de 2026)', '290', '2026', 'LC')
+    novo = lambda lst: [{'t': t, 'nota': n} for t in lst]
+    # art. 4.º, III (alíneas restabelecidas pela LC 290)
+    k = achar(itens, 'III - ÓRGÃOS DE ASSESSORAMENTO SUPERIOR')
+    if not any(x['t'].startswith('b) Superintendência-Geral de Tecnologia') and (x.get('nota') or {}).get('tipo') != 'revo' for x in itens):
+        itens[k + 1:k + 1] = novo(['a) Superintendência-Geral da Procuradoria-Geral do Estado;',
+                                   'b) Superintendência-Geral de Tecnologia da Informação;',
+                                   'c) Assessoria Especial;', 'd) Coordenadorias de Assuntos do Gabinete;'])
+    # art. 22-A, § 3.º
+    if not any(x['t'].startswith('§ 3.º O programa de Residência Jurídica') for x in itens):
+        k = achar(itens, 'Art. 22-B')
+        itens[k:k] = novo(['§ 3.º O programa de Residência Jurídica, coordenado pela Escola Superior de Advocacia Pública - ESAP, será auxiliado por um Diretor Acadêmico, símbolo AD-1, nomeado pelo Procurador-Geral do Estado.'])
+    # Capítulo IV do Título II (arts. 22-D e 22-E)
+    if not any(x['t'].startswith('Art. 22-D') for x in itens):
+        k = achar(itens, 'TÍTULO III')
+        itens[k:k] = novo([
+            'CAPÍTULO IV', 'DO CONSELHO GESTOR DE HONORÁRIOS ADVOCATÍCIOS E DO REGIME DE HONORÁRIOS',
+            'Art. 22-D. A gestão dos honorários advocatícios caberá ao Conselho Gestor de Honorários Advocatícios - CGHA, observados os princípios da transparência, da prestação de contas e do controle interno e externo.',
+            '§ 1.º O CGHA será composto por 7 (sete) membros, distribuídos da seguinte forma:',
+            'I - 2 (dois) indicados pelo Conselho de Procuradores;',
+            'II - 3 (três) indicados, respectivamente, pelos Procuradores do Estado de 1.ª Classe, 2.ª Classe e 3.ª Classe;',
+            'III - 2 (dois) indicados pela entidade associativa dos Procuradores do Estado.',
+            '§ 2.º Cada membro terá um suplente.',
+            '§ 3.º O mandato será de 3 (três) anos, permitida a recondução.',
+            '§ 4.º Compete ao CGHA:',
+            'I - administrar a conta específica dos honorários;',
+            'II - apurar, individualizar, dispor e distribuir os valores e verificar o limite remuneratório;',
+            'III - editar normas operacionais sobre as verbas previstas neste Capítulo, as despesas de funcionamento do Conselho e a distribuição, inclusive os critérios de pagamento;',
+            'IV - assegurar o controle, a prestação de contas e a transparência, bem como promover a devida publicidade em Portal da Transparência;',
+            'V - firmar os contratos, convênios e instrumentos congêneres, com pessoa jurídica de direito público ou privado, necessários à execução desta Lei Complementar;',
+            'VI - editar regimento interno e normas complementares para a execução do disposto neste Capítulo.',
+            'Art. 22-E. Os honorários advocatícios devidos aos Procuradores do Estado serão depositados em conta específica vinculada ao CGHA e destinados ao seguinte:',
+            'I - honorários advocatícios, observado o teto remuneratório, excluídas as verbas indenizatórias previstas em lei ou reconhecidas em precedente qualificado dos Tribunais Superiores;',
+            'II - complementação do décimo terceiro salário e do adicional de férias, observado o teto remuneratório constitucional;',
+            'III - auxílio-alimentação e auxílio-saúde, ambos de natureza indenizatória;',
+            'IV - indenizações decorrentes de despesas de aperfeiçoamento e deslocamento funcional e do exercício cumulativo de atribuições, caso caracterizado o efetivo incremento da atuação primária;',
+            'V - aquisição direta de bens móveis e equipamentos tecnológicos utilizados no desempenho das funções de Procuradores e Procuradoras do Estado;',
+            'VI - programas de preparação para aposentadoria voltados à transição de carreira e à valorização dos Procuradores e Procuradoras do Estado inativos;',
+            'VII - custeio das despesas de gestão, funcionamento e execução das finalidades do CGHA.',
+            '§ 1.º Os honorários advocatícios possuem natureza jurídica própria, de caráter extraorçamentário, e não se confundem com receita do Tesouro, podendo ser registrados em controle individualizado por titular, na forma do regulamento.',
+            '§ 2.º Os honorários advocatícios e as parcelas indenizatórias previstas neste artigo não se incorporam à remuneração, aos proventos ou à pensão, não integram a base de cálculo previdenciária, não servem de base para outras vantagens nem serão considerados para aposentadoria.',
+            '§ 3.º As verbas previstas neste artigo são de titularidade exclusiva dos Procuradores e Procuradoras do Estado e se destinam a conferir suporte ao desempenho funcional, com natureza complementar a outras parcelas legalmente previstas.',
+            '§ 4.º O regulamento do CGHA disciplinará os critérios, prioridades, periodicidade e condições de pagamento das parcelas previstas neste artigo, inclusive a aposentados, observando-se a disponibilidade financeira e o registro individualizado.',
+            '§ 5.º Em caso de morte, demissão por decisão judicial ou administrativa, ou exoneração de Procurador ou Procuradora do Estado, os valores registrados em controle individualizado serão redistribuídos, conforme regulamento.',
+            '§ 6.º Será assegurado ao Procurador ou Procuradora do Estado que vier a falecer auxílio-funeral complementar ao previsto no artigo 77, observados os critérios do §4.º.'])
+    n270 = lambda t: mk(t, '(Redação dada pela Lei Complementar nº 270, de 2025)' if t == 'alte' else '(Incluído pela Lei Complementar nº 270, de 2025)', '270', '2025', 'LC')
+    x = itens[achar(itens, 'Art. 8.º - Os órgãos de atividades-fim')]
+    if 'Superintendentes' not in x['t']:
+        x.update(ant=[], orig=x['t'], extra=[], nota=n270('alte'),
+                 t='Art. 8.º Os órgãos de atividades-fim serão dirigidos por Procuradores-Chefes e os órgãos de atividades-meio por Superintendentes e Coordenadores.')
+    k = achar(itens, 'Art. 22-B')
+    if not itens[k + 1]['t'].startswith('Parágrafo único. A unidade será dirigida pelo Superintendente de Gestão Estratégica.'):
+        itens.insert(k + 1, {'t': 'Parágrafo único. A unidade será dirigida pelo Superintendente de Gestão Estratégica.', 'nota': n270('acre')})
+    # art. 54, § 7.º
+    if not any('custeadas pela conta específica' in x['t'] for x in itens):
+        k = achar(itens, 'Art. 55 -')
+        while k > 0 and not itens[k - 1]['t'].startswith('§'):
+            k -= 1
+        itens[k:k] = novo(['§ 7.º As vantagens previstas nos incisos VIII, X e XI, assim como outras vantagens eventuais legalmente previstas aos demais agentes públicos estaduais, poderão ser custeadas pela conta específica prevista no art. 22-C, mediante requerimento do interessado.'])
+
+
+AJUSTES = {'ld122-2019': aj_ld122, 'ld123-2019': aj_ld123, 'lei1639-1983': aj_lei1639}
 
 if __name__ == '__main__':
     for n in sys.argv[1:] or [f[:-4] for f in sorted(os.listdir('fontes/rhnet')) if f.endswith('.txt')]:
