@@ -58,7 +58,12 @@ def main():
     new_items.sort(key=lambda x: (x.get("d", ""), x.get("t", "")), reverse=True)
 
     alerts = []
+    seen_alert_keys = set()
     for item in new_items:
+        alert_key = (str(item.get("tp", "")), re.sub(r"\\D", "", str(item.get("n", ""))), str(item.get("a", "")))
+        if alert_key in seen_alert_keys:
+            continue
+        seen_alert_keys.add(alert_key)
         text = " ".join(str(item.get(k, "")) for k in ("t", "e"))
         subjects = [label for label, pattern in PGE_TERMS.items() if pattern.search(text)]
         alerts.append({
