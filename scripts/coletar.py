@@ -70,24 +70,44 @@ def coletar_sapl():
 PASTAS = re.compile(r"^(Leis|Leis Ordin|Leis Complement|Leis Delegad|Leis Promulgad|Decretos Numerados|Emendas)", re.I)
 TIT = re.compile(r"^(LEI COMPLEMENTAR|LEI DELEGADA|LEI PROMULGADA|EMENDA CONSTITUCIONAL|LEI|DECRETO)\s+N\.?\s*[º°o]?\.?\s*([\d.]+)\s*,?\s*DE\s+(\d{1,2})\s*(?:º|°)?\s+DE\s+([A-ZÇ]+)\s+DE\s+(\d{4})", re.I)
 TP = {"LEI COMPLEMENTAR": "LC", "LEI DELEGADA": "LD", "LEI PROMULGADA": "LPR", "EMENDA CONSTITUCIONAL": "EC", "LEI": "L", "DECRETO": "D"}
-FIM = re.compile(r"(FAÇO SABER|O GOVERNADOR|O VICE-GOVERNADOR|O PRESIDENTE|A MESA DIRETORA|DECRETA\s*:|CONSIDERANDO)", re.I)
+FIM = re.compile(r"(FAÇO SABER|O PROCURADOR|A PROCURADORA|O SUBPROCURADOR|A SUBPROCURADORA|O CONSELHO|O GOVERNADOR|O VICE-GOVERNADOR|O PRESIDENTE|A MESA DIRETORA|DECRETA\s*:|CONSIDERANDO)", re.I)
 
-def pasta_de(a):
+def caminho(a):
+    p = []
     for li in a.find_parents("li"):
         s = li.find("span", class_="folder", recursive=False)
         if s:
-            return s.get_text(" ", strip=True)
-    return ""
+            p.insert(0, s.get_text(" ", strip=True))
+    return p
+
+def pasta_de(a):
+    p = caminho(a)
+    return p[-1] if p else ""
+
+PGE = re.compile(r"Procuradoria.?Geral do Estado", re.I)
+PGE_PASTA = re.compile(r"^(Portarias|Resolu)", re.I)
+ATO = re.compile(r"^(PORTARIA|RESOLU[ÇC][ÃA]O)\s*(?:CONJUNTA\s*)?N[.º°o]*\s*\.?\s*([\d.]+)\s*/\s*(\d{4})\s*[-–]?\s*([A-Z/]*)", re.I)
+
+def data_edicao(eid):
+    r = get(f"{DOE}/apifront/portal/edicoes/busca_edicao/{eid}")
+    try:
+        return r.json()["Edicao"]["data"]
+    except Exception:
+        return None
 
 def ementa(mid, titulo):
     r = get(f"{DOE}/apifront/portal/edicoes/publicacoes_ver_conteudo/{mid}")
     if not r:
         return ""
     txt = re.sub(r"\s+", " ", BeautifulSoup(r.text, "html.parser").get_text(" ")).strip()
-    m = TIT.search(txt)
+    m = TIT.search(txt) or ATO.search(txt)
     resto = txt[m.end():] if m else txt
     f = FIM.search(resto)
     e = (resto[:f.start()] if f else resto[:400]).strip(" .,-–")
+    if len(e) < 25:
+        r2 = re.search(r"RESOLVE\s*:?(.{20,400}?)(?:\bArt\.\s*2|CIENTIFIQUE|PUBLIQUE|$)", txt, re.I)
+        if r2:
+            e = r2.group(1).strip(" .,-–:")
     return e[:600]
 
 def edicao(eid):
@@ -96,11 +116,28 @@ def edicao(eid):
         return None
     soup = BeautifulSoup(r.text, "html.parser")
     itens = []
+    data = None
     for a in soup.select("a.linkMateria"):
-        pasta = pasta_de(a)
+        cam = caminho(a)
+        pasta = cam[-1] if cam else ""
+        titulo = re.sub(r"^#\d+\s*-\s*", "", a.get_text(" ", strip=True))
+        mid = a.get("data-materia-id")
+        if PGE.search(" > ".join(cam)) and PGE_PASTA.search(pasta):
+            m = ATO.search(titulo)
+            if not m:
+                continue
+            tipo, num, ano, sigla = m.groups()
+            if data is None:
+                data = data_edicao(eid) or f"{ano}-01-01"
+            tp = "P" if tipo.upper().startswith("PORT") else "R"
+            sig = sigla.strip("-/ ").upper()
+            itens.append({"id": f"doe{mid}", "tp": tp, "n": num.replace(".", "") + (f"-{sig}" if sig else ""), "a": int(ano),
+                          "t": f"{'PORTARIA' if tp == 'P' else 'RESOLUÇÃO'} N.º {num}/{ano}" + (f"-{sig}" if sig else ""),
+                          "e": "", "d": data, "mid": mid,
+                          "url": f"{DOE}/ver-html/{eid}/#e:{eid}/m:{mid}", "fonte": "DOE"})
+            continue
         if not PASTAS.search(pasta):
             continue
-        titulo = re.sub(r"^#\d+\s*-\s*", "", a.get_text(" ", strip=True))
         m = TIT.search(titulo)
         if not m:
             continue
@@ -109,7 +146,6 @@ def edicao(eid):
         mesn = MESN.get(mes.upper())
         if not mesn:
             continue
-        mid = a.get("data-materia-id")
         itens.append({"id": f"doe{mid}", "tp": tp, "n": num.replace(".", ""), "a": int(ano),
                       "t": f"{tipo.upper()} N.º {num}, DE {int(dia)} DE {mes.upper()} DE {ano}",
                       "e": "", "d": f"{ano}-{mesn:02d}-{int(dia):02d}", "mid": mid,
