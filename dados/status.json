@@ -1,16 +1,14 @@
 {
-  "gerado_em": "2026-11-29T05:30:36+00:00",
+  "gerado_em": "2026-11-29T11:16:15+00:00",
   "fuso": "UTC",
   "fontes": {
     "SAPL/ALEAM": {
       "arquivo": "dados/sapl.json",
-      "registros": 15000,
+      "registros": 14999,
       "publicacao_mais_recente": "2026-11-18",
-      "ids_duplicados": 1,
+      "ids_duplicados": 0,
       "registros_incompletos": 0,
-      "avisos": [
-        "Há identificadores duplicados."
-      ]
+      "avisos": []
     },
     "Legisla.AM": {
       "arquivo": "dados/legisla.json",
@@ -29,5 +27,5 @@
       "avisos": []
     }
   },
-  "situacao": "atencao"
+  "situacao": "ok"
 }

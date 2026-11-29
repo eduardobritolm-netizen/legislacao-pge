@@ -298030,7 +298030,9 @@
     "compilacao": "https://sistemas.sefaz.am.gov.br/get/Normas.do?metodo=viewDoc&uuidDoc=9cf6ed2b-f006-4067-859e-6910cb2881cf",
     "urlsapl": "https://sapl.al.am.leg.br/norma/10048",
     "fonte": "Legisla SAPL SEFAZ",
-    "observacao": "A versão compilada deve ser conferida quanto às emendas constitucionais supervenientes. A ficha não certifica, por si só, a atualização integral do texto."
+    "observacao": "A versão compilada deve ser conferida quanto às emendas constitucionais supervenientes. A ficha não certifica, por si só, a atualização integral do texto.",
+    "txt": "textos/compilados/ce1989.html",
+    "compilado": 1
   },
   {
     "id": "sapl6375",
