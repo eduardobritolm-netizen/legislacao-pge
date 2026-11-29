@@ -162,9 +162,24 @@ html.contraste .status-fonte{background:#000!important;color:#fff!important;bord
 html.contraste .status-fonte b,html.contraste .status-fonte span,html.contraste .status-meta{color:#ff0!important}
 
 .badge-situacao{display:inline-block;font-size:11px;font-weight:800;padding:3px 8px;border:1px solid #cbd5e1;border-radius:3px;background:#f5f7fa;color:#475569;margin:0 5px}.badge-situacao.vigente{background:#edf7f0;color:#23613b}.badge-situacao.revogada_total,.badge-situacao.revogada_parcial{background:#fff0f0;color:#9b3030}.badge-situacao.em_analise{background:#fff7e8;color:#875b12}.juridico-status{background:#f5f7fa;border:1px solid #d8e0e9;border-left:4px solid #315f8b;padding:15px 18px;margin:16px 0}.alerta-item{padding:16px 18px;border-bottom:1px solid #e2e8f0}.alerta-item h3{font-size:15px;margin:0 0 6px}.especial-intro{background:#eef3f8;border-left:4px solid #245b91;padding:18px 20px;margin-bottom:18px}.especial-intro h1{margin:0 0 6px;color:#17365d;font-size:25px}.especial-intro p{margin:0;color:#4b5b6d}html.contraste .badge-situacao,html.contraste .juridico-status,html.contraste .alerta-item,html.contraste .especial-intro{background:#000!important;color:#fff!important;border-color:#fff!important}
-.tag.v{background:#e7f5ea;color:#1e6b33;border-color:#9cd3aa}</style></head><body>
+.tag.v{background:#e7f5ea;color:#1e6b33;border-color:#9cd3aa}
+/* Filtros avançados e console editorial */
+.filtros-extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:10px;align-items:end}
+.filtros-extra label,.admin-form label{display:grid;gap:5px;font-size:12px;font-weight:700;color:#526174}
+.filtros-extra select,.filtros-extra input,.admin-form input,.admin-form select,.admin-form textarea{width:100%;min-width:0}
+.resultado-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 16px;background:#f8fafc;color:#526174;font-size:13px;border-bottom:1px solid #e2e8f0}
+.admin-grid{display:grid;grid-template-columns:minmax(260px,1fr) minmax(320px,1.3fr);gap:18px}
+.admin-list{max-height:65vh;overflow:auto;border:1px solid #d8e0e9;background:#fff}
+.admin-list button{display:block;width:100%;height:auto;min-height:0;text-align:left;padding:12px;border-radius:0;border-bottom:1px solid #e5eaf0;background:#fff;color:#243247;font-size:13px}
+.admin-list button[aria-current=true]{background:#eaf1f8;color:#17365d;border-left:4px solid #245b91}
+.admin-form{background:#fff;border:1px solid #d8e0e9;padding:18px;display:grid;gap:12px}
+.admin-form textarea{min-height:88px;padding:10px;border:1px solid #cbd5e1;border-radius:4px;font:14px/1.5 system-ui}
+.admin-actions{display:flex;flex-wrap:wrap;gap:8px}
+.admin-warning{background:#fff8e8;border:1px solid #e8d5a8;padding:12px 14px;color:#634b1d;font-size:13px}
+@media(max-width:760px){.admin-grid{grid-template-columns:1fr}.admin-list{max-height:36vh}}
+</style></head><body>
 <div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
-<header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a></nav></header>
+<header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a><a href="#admin">Administração</a></nav></header>
 <div class="faixa"></div>
 <div class="wrap">
 <aside>
@@ -187,7 +202,7 @@ const T={CE:"Constituição Estadual",LD:"Lei Delegada",LC:"Lei Complementar",L:
 const ST={1:"L",2:"LC",3:"DL",4:"RL",5:"LPR",6:"EC",9:"LD"};
 const NOME={L:"LEI",LC:"LEI COMPLEMENTAR",DL:"DECRETO LEGISLATIVO",RL:"RESOLUÇÃO LEGISLATIVA",LPR:"LEI PROMULGADA",EC:"EMENDA CONSTITUCIONAL",LD:"LEI DELEGADA"};
 const MES=["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
-let lim=50;
+let lim=100;
 let C=[],N={},D=[],SJ={normas:{}},ALERTAS={itens:[]},RELACOES={relacoes:[],referencias_pendentes:[]};
 const $=s=>document.querySelector(s),app=$("#app");
 const br=d=>d.split("-").reverse().join("/");
@@ -198,21 +213,26 @@ const labels={vigente:"VIGÊNCIA CONFERIDA",revogada_total:"REVOGADA",revogada_p
 function situacao(c){return SJ.normas[String(c.id)]||{situacao:"nao_verificada"}}
 function selo(c){const st=situacao(c).situacao||"nao_verificada";return "<span class=\"badge-situacao "+st+"\">"+(labels[st]||labels.nao_verificada)+"</span>"}
 const item=c=>"<div class=\"item\"><a class=\"t\" href=\"#"+c.id+"\">"+c.t+"</a> "+selo(c)+(c.comp?"<span class=\"tag c\">compilada</span>":"")+(c.fonte?c.fonte.split(" ").map(f=>"<span class=\"tag\">"+f+"</span>").join(""):"")+(/\bDOE\b/.test(c.fonte||"")?"<span class=\"tag v\" title=\"Texto conferido com a publicação no Diário Oficial do Estado\">✓ verificada</span>":"")+" <span class=\"em\">"+(c.e||"")+"</span> <small>— Publicado em "+br(c.d)+"</small></div>";
-let F={q:"",tp:"",de:"",ate:"",sit:""};
+let F={q:"",tp:"",de:"",ate:"",sit:"",ord:"recente"};
 function inicio(tp){
  if(tp)F.tp=tp;
  const q=F.q.toLowerCase();
- const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)&&(!F.sit||(situacao(c).situacao||"nao_verificada")==F.sit)).sort((a,b)=>a.d<b.d?1:-1);
+ const L=C.filter(c=>(!F.tp||c.tp==F.tp)&&(!q||(c.t+" "+c.e).toLowerCase().includes(q))&&(!F.de||c.d.slice(0,4)>=F.de)&&(!F.ate||c.d.slice(0,4)<=F.ate)&&(!F.sit||(situacao(c).situacao||"nao_verificada")==F.sit)).sort((a,b)=>F.ord==="antiga"?(a.d>b.d?1:-1):(a.d<b.d?1:-1));
  app.innerHTML=`<section class="hero-consulta" aria-labelledby="titulo-consulta"><p class="eyebrow">Procuradoria-Geral do Estado do Amazonas</p><h1 id="titulo-consulta">Portal da Legislação</h1><p>Consulte normas estaduais, atos normativos e textos compilados em um só lugar.</p></section><p class="aviso"><b>Nota sobre cobertura e vigência.</b> O portal reúne registros das fontes oficiais conforme a disponibilidade de cada acervo. A coleta histórica do SAPL foi ampliada desde 1852; Legisla.AM e Diário Oficial possuem coberturas próprias. Ausência de anotação de revogação não significa vigência confirmada. A situação jurídica só será indicada como conferida quando houver registro de revisão e evidência oficial.</p>
  <section id="painel-status" aria-label="Situação das bases legislativas"><div class="painel-status"><div class="status-fonte"><b>Fontes oficiais</b><span>Carregando indicadores…</span></div></div></section>
  <form class="busca" id="fb"><div class="row"><input type="search" id="q" placeholder="Pesquise por número, assunto ou palavra" value="${F.q}"><button>Buscar</button></div>
  <div class="row"><select id="tp"><option value="">Todos os tipos</option>${Object.keys(T).map(k=>`<option value="${k}"${F.tp==k?" selected":""}>${T[k]}</option>`).join("")}</select>
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label><label>Situação jurídica <select id="sit"><option value="">Todas</option><option value="vigente"${F.sit==="vigente"?" selected":""}>Vigência conferida</option><option value="revogada_total"${F.sit==="revogada_total"?" selected":""}>Revogada</option><option value="revogada_parcial"${F.sit==="revogada_parcial"?" selected":""}>Revogada parcialmente</option><option value="eficacia_exaurida"${F.sit==="eficacia_exaurida"?" selected":""}>Eficácia exaurida</option><option value="em_analise"${F.sit==="em_analise"?" selected":""}>Em análise</option><option value="nao_verificada"${F.sit==="nao_verificada"?" selected":""}>Não verificada</option></select></label>
- <button type="button" class="sec" id="limpa">Limpar campos</button></div></form>
- <div class="box"><h2>${F.q||F.tp||F.de||F.ate?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2>${L.length?L.slice(0,lim).map(item).join("")+(L.length>lim?'<div class="item"><button type="button" class="sec" id="mais">Mostrar mais ('+(L.length-lim)+' restantes)</button></div>':""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
- $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value,sit:$("#sit").value};inicio()});
- const m=$("#mais");if(m)m.addEventListener("click",()=>{lim+=50;inicio()});
- $("#fb").addEventListener("submit",()=>{lim=50});
+ <div class="filtros-extra">
+ <label>Ordenação <select id="ord"><option value="recente" ${F.ord!=="antiga"?"selected":""}>Mais recentes primeiro</option><option value="antiga" ${F.ord==="antiga"?"selected":""}>Mais antigas primeiro</option></select></label>
+ <label>Quantidade por página <select id="lim"><option value="100" ${lim===100?"selected":""}>100 normas</option><option value="500" ${lim===500?"selected":""}>500 normas</option><option value="all" ${lim===Infinity?"selected":""}>Todas as normas</option></select></label>
+ <label>Ano específico <select id="ano"><option value="">Todos os anos</option>${[...new Set(C.map(c=>String(c.d||"").slice(0,4)).filter(x=>/^\\d{4}$/.test(x)))].sort().reverse().map(y=>`<option value="${y}" ${F.de===y&&F.ate===y?"selected":""}>${y}</option>`).join("")}</select></label>
+ </div>
+ <div class="row"><button type="button" class="sec" id="limpa">Limpar campos</button><button type="button" class="sec" id="ver-todas">Exibir todas as normas</button></div></form>
+ <div class="box"><h2>${F.q||F.tp||F.de||F.ate||F.sit?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2><div class="resultado-meta"><span>Exibindo ${Math.min(L.length,lim)} de ${L.length.toLocaleString("pt-BR")} registros filtrados</span><span>${C.length.toLocaleString("pt-BR")} normas no catálogo integrado</span></div>${L.length?L.slice(0,lim).map(item).join("")+(L.length>lim?'<div class="item"><button type="button" class="sec" id="mais">Mostrar mais ('+(L.length-lim)+' restantes)</button></div>':""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
+ $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value,sit:$("#sit").value,ord:$("#ord").value};lim=Number($("#lim").value)||100;if($("#lim").value==="all")lim=Infinity;inicio()});
+ const m=$("#mais");if(m)m.addEventListener("click",()=>{lim=lim===Infinity?Infinity:lim+100;inicio()});\n $("#lim").addEventListener("change",()=>{lim=$("#lim").value==="all"?Infinity:Number($("#lim").value);inicio()});\n $("#ord").addEventListener("change",()=>{F.ord=$("#ord").value;inicio()});\n $("#ano").addEventListener("change",()=>{F.de=$("#ano").value;F.ate=$("#ano").value;inicio()});\n $("#ver-todas").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:"",ord:"recente"};lim=Infinity;inicio()});
+ 
  $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:""};location.hash="#inicio";inicio()});
 }
 async function norma(c){
@@ -245,7 +265,39 @@ async function norma(c){
  $("#dt").addEventListener("change",render);$("#qq").addEventListener("input",render);
  render();
 }
-function paginaRelacionamentos(){
+
+function paginaAdmin(){
+ const status=["vigente","revogada_total","revogada_parcial","eficacia_exaurida","em_analise","nao_verificada"];
+ const nomes={vigente:"Vigente — conferência humana",revogada_total:"Revogada totalmente",revogada_parcial:"Revogada parcialmente",eficacia_exaurida:"Eficácia exaurida",em_analise:"Em análise",nao_verificada:"Não verificada"};
+ let filtro="",selecionada=C[0]?.id||"",pagina=0,porPagina=100;
+ const safe=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const atual=()=>SJ.normas[String(selecionada)]||{situacao:"nao_verificada"};
+ const filtrar=()=>C.filter(c=>(c.t+" "+(c.e||"")+" "+c.id).toLowerCase().includes(filtro.toLowerCase())).sort((a,b)=>a.d<b.d?1:-1);
+ function render(){
+  const lista=filtrar(),pag=lista.slice(pagina*porPagina,(pagina+1)*porPagina);
+  const c=C.find(x=>String(x.id)===String(selecionada)),v=atual();
+  app.innerHTML='<section class="especial-intro"><h1>Administração da situação jurídica</h1><p>Área editorial para revisão individual das normas e manutenção do cadastro de vigência.</p></section>'+
+  '<div class="admin-warning"><b>Importante sobre a gravação:</b> este portal está hospedado como site estático. As alterações feitas aqui ficam no navegador até exportar o arquivo JSON. Para publicar no portal para todos, exporte o cadastro atualizado e substitua <code>dados/situacao-juridica.json</code> no GitHub. Esta tela não possui autenticação nem grava diretamente no repositório; não deve receber dados sigilosos.</div>'+
+  '<div class="painel-status"><div class="status-fonte"><b>Normas disponíveis</b><span>'+C.length.toLocaleString("pt-BR")+'</span></div><div class="status-fonte"><b>Classificadas</b><span>'+Object.keys(SJ.normas||{}).length.toLocaleString("pt-BR")+'</span></div><div class="status-fonte"><b>Não verificadas</b><span>'+C.filter(x=>!SJ.normas[String(x.id)]).length.toLocaleString("pt-BR")+'</span></div></div>'+
+  '<div class="admin-actions" style="margin:0 0 14px"><button id="exportar">Exportar cadastro JSON atualizado</button><button class="sec" id="baixar-modelo">Baixar cópia de segurança</button><a href="#inicio">Voltar à consulta pública</a></div>'+
+  '<div class="admin-grid"><section><div class="row"><input id="adm-q" type="search" placeholder="Localizar lei por número, título ou ementa" value="'+safe(filtro)+'"><select id="adm-pp"><option value="100">100</option><option value="500">500</option></select></div><div class="admin-list">'+pag.map(x=>'<button type="button" data-id="'+safe(x.id)+'" aria-current="'+(String(x.id)===String(selecionada))+'"><b>'+safe(x.t)+'</b><br><small>'+safe(x.d)+' · '+safe(nomes[(SJ.normas[String(x.id)]||{}).situacao]||"Não verificada")+'</small></button>').join("")+'</div><div class="admin-actions" style="margin-top:8px"><button class="sec" id="adm-prev">Anterior</button><button class="sec" id="adm-next">Próxima</button><span class="status-meta">'+(lista.length?pagina*porPagina+1:0)+'–'+Math.min((pagina+1)*porPagina,lista.length)+' de '+lista.length+'</span></div></section>'+
+  '<section><form class="admin-form" id="adm-form"><h2 style="margin:0;color:#17365d">Ficha de revisão jurídica</h2><p><b>'+(c?safe(c.t):"Selecione uma norma")+'</b></p><label>Situação jurídica<select id="adm-sit">'+status.map(k=>'<option value="'+k+'" '+(v.situacao===k?"selected":"")+'>'+nomes[k]+'</option>').join("")+'</select></label><label>Data da conferência<input type="date" id="adm-data" value="'+safe(v.data_conferencia||"")+'"></label><label>Fundamento / observação<textarea id="adm-fund" placeholder="Registre o fundamento da classificação, artigos atingidos e ressalvas.">'+safe(v.fundamento||v.observacao||"")+'</textarea></label><label>Link da evidência oficial<input type="url" id="adm-evid" value="'+safe(v.evidencia||"")+'" placeholder="https://..."></label><label>Ato verificador<input id="adm-ato" value="'+safe(v.ato_verificador||"")+'" placeholder="Lei, decreto, publicação DOE, decisão..."></label><label>Dispositivos afetados (se parcial)<input id="adm-dispositivos" value="'+safe((v.dispositivos_afetados||[]).join(", "))+'" placeholder="Art. 2º; art. 5º, § 1º"></label><div class="admin-actions"><button type="submit">Aplicar classificação</button><button type="button" class="sec" id="adm-limpar">Limpar classificação</button></div><p class="status-meta">A classificação será registrada como revisão manual no cadastro exportável. A aplicação não altera o texto da norma nem presume efeitos jurídicos.</p></form></section></div>';
+  document.querySelectorAll(".admin-list button").forEach(b=>b.addEventListener("click",()=>{selecionada=b.dataset.id;render()}));
+  $("#adm-q").addEventListener("input",e=>{filtro=e.target.value;pagina=0;render();const el=$("#adm-q");el.focus();el.setSelectionRange(filtro.length,filtro.length)});
+  $("#adm-pp").value=String(porPagina);$("#adm-pp").addEventListener("change",e=>{porPagina=Number(e.target.value);pagina=0;render()});
+  $("#adm-prev").addEventListener("click",()=>{pagina=Math.max(0,pagina-1);render()});$("#adm-next").addEventListener("click",()=>{if((pagina+1)*porPagina<lista.length)pagina++;render()});
+  $("#adm-form").addEventListener("submit",e=>{e.preventDefault();const situacao=$("#adm-sit").value,dt=$("#adm-data").value;
+   if(situacao!=="nao_verificada"&&(!dt||!$("#adm-evid").value.trim())){alert("Para classificar juridicamente, informe a data da conferência e o link da evidência oficial.");return}
+   SJ.normas[String(selecionada)]={situacao,data_conferencia:dt||null,conferido_em:dt||null,metodo:"conferencia_humana",fundamento:$("#adm-fund").value.trim(),observacao:$("#adm-fund").value.trim(),evidencia:$("#adm-evid").value.trim(),ato_verificador:$("#adm-ato").value.trim(),dispositivos_afetados:$("#adm-dispositivos").value.split(";").map(x=>x.trim()).filter(Boolean)};
+   render();
+  });
+  $("#adm-limpar").addEventListener("click",()=>{delete SJ.normas[String(selecionada)];render()});
+  const baixar=()=>{const blob=new Blob([JSON.stringify(SJ,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="situacao-juridica.json";a.click();URL.revokeObjectURL(url)};
+  $("#exportar").addEventListener("click",baixar);$("#baixar-modelo").addEventListener("click",baixar);
+ }
+ render();
+}
+\nfunction paginaRelacionamentos(){
  const rels=Array.isArray(RELACOES.relacoes)?RELACOES.relacoes:[];
  const pend=Array.isArray(RELACOES.referencias_pendentes)?RELACOES.referencias_pendentes:[];
  const nome=id=>{const x=C.find(c=>String(c.id)===String(id));return x?x.t:id};
@@ -304,7 +356,7 @@ fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEven
  const [s,l,d,status,sj,alerts,rels]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json"),pegar("dados/relacionamentos.json")]);
  atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};RELACOES=rels||{relacoes:[],referencias_pendentes:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
- menu();{const h=location.hash.slice(1);if(!C.find(c=>c.id==h&&c.comp))rota()}
+ menu();rota()
 }).catch(()=>{app.innerHTML="<p class=aviso>Não foi possível carregar os dados.</p>"});
 }
 </script>
