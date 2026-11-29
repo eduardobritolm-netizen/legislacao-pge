@@ -75,3 +75,11 @@ O script `scripts/gerar_relacionamentos.py` examina títulos, ementas e textos i
 Cada relação contém norma de origem, norma referenciada, tipo de relação, trecho textual de evidência, fonte e indicação de que ainda não passou por revisão humana. Referências ambíguas ou não localizadas ficam em `referencias_pendentes`, sem associação forçada.
 
 **Limites jurídicos:** a detecção é textual e automatizada. Não identifica com segurança revogação tácita, repristinação, efeitos temporais, vacatio legis, inconstitucionalidade ou alcance de decisões judiciais. Uma menção a outra lei não basta para provar alteração. A relação deve ser conferida no texto oficial, inclusive quanto aos artigos e parágrafos atingidos. A rotina não altera `dados/situacao-juridica.json` e nunca converte automaticamente uma norma em vigente ou revogada.
+
+## Console administrativo da situação jurídica
+
+A rota `#admin` disponibiliza a ficha editorial para revisão manual de cada norma. Permite localizar registros, classificar a situação jurídica, informar data de conferência, fundamento, evidência oficial, ato verificador e dispositivos afetados.
+
+**Fluxo de publicação no protótipo estático:** faça as revisões na tela Administração, exporte o arquivo `situacao-juridica.json` e substitua o arquivo homônimo em `dados/` no repositório. O arquivo exportado deve ser revisado antes do commit. A tela não autentica usuários e não grava diretamente no GitHub; a rota não deve ser tratada como área privada ou segura enquanto o portal permanecer no GitHub Pages.
+
+Os filtros da consulta pública permitem selecionar período/ano, tipo, situação jurídica, ordenação e volume de 100, 500 ou todas as normas. A opção “todas” mostra todos os registros carregados no catálogo integrado naquele momento; não significa que a cobertura histórica esteja completa.
