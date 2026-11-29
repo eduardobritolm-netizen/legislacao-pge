@@ -85,6 +85,16 @@ def main():
             if not destino.get("fonte"):
                 destino["fonte"] = nome_fonte
 
+    # Correções editoriais conferidas (ex.: ementa truncada na coleta) passam a valer no próprio catálogo.
+    correcoes = ler(ROOT / "dados/correcoes-editoriais.json", {}).get("normas", {})
+    corrigidos = 0
+    for item in catalogo:
+        for campo, valor in correcoes.get(item.get("id"), {}).items():
+            if item.get(campo) != valor:
+                item[campo] = valor
+                corrigidos += 1
+    print(f"Correções editoriais aplicadas ao catálogo: {corrigidos}")
+
     catalogo.sort(key=lambda x: (str(x.get("d", "")), str(x.get("t", ""))), reverse=True)
     CATALOGO.write_text(json.dumps(catalogo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Catálogo sincronizado: {len(catalogo)} registros; {adicionados} novos; "
