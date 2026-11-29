@@ -53,6 +53,7 @@ Após a coleta, `scripts/validar_dados.py` verifica a estrutura das três bases,
 ### Cobertura das fontes
 
 - **SAPL/ALEAM:** a coleta consulta registros desde 1852, conforme a disponibilidade e a indexação histórica efetivamente existentes no SAPL.
+  - A coleta identifica o tipo oficial `9` como **Lei Delegada (LD)** e gera também a base temática independente `dados/leis-delegadas-sapl.json`, além de manter essas normas na base geral `dados/sapl.json` e no catálogo integrado.
 - **Legisla.AM:** a coleta percorre o acervo a partir de 2019.
 - **Diário Oficial:** a coleta é incremental e parte do identificador de edição já registrado em `dados/doe.json`; a cobertura histórica depende do ponto inicial e da disponibilidade do serviço.
 - A cobertura integral é uma meta de catalogação, não uma garantia já alcançada. Podem existir lacunas, duplicidades e registros sem texto integral.
