@@ -4,6 +4,10 @@
   "normas": {
     "doe288322": {
       "e": "DISPÕE sobre a composição do Conselho Gestor de Honorários Advocatícios da Procuradoria Geral do Estado."
+    },
+    "constituicao-amazonas": {
+      "txt": "textos/compilados/ce1989.html",
+      "compilado": 1
     }
   }
 }
