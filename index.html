@@ -357,7 +357,7 @@ function atualizarStatus(s){
  el.innerHTML='<div class="painel-status">'+nomes.map(n=>{const x=s.fontes[n];return '<div class="status-fonte"><b>'+n+'</b><span>'+Number(x.registros||0).toLocaleString('pt-BR')+' registros catalogados</span><span>Publicação mais recente: '+(x.publicacao_mais_recente||'não informada')+'</span><span>Alertas de integridade: '+(Number(x.ids_duplicados||0)+Number(x.registros_incompletos||0))+'</span></div>'}).join('')+'</div><p class="status-meta">Última execução de validação: '+new Date(s.gerado_em).toLocaleString('pt-BR')+' · '+(s.situacao==='ok'?'validação sem alertas estruturais':'validação com alertas')+'. A coleta automatizada não substitui a conferência do ato na publicação oficial.</p>';
 }
 const pegar=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{C=j;menu();addEventListener("hashchange",rota);rota();
+fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{const correcoes=await pegar("dados/correcoes-editoriais.json");C=j.map(x=>({...x,...((correcoes?.normas||{})[String(x.id)]||{})}));menu();addEventListener("hashchange",rota);rota();
  const [s,l,d,status,sj,alerts,rels]=await Promise.all([pegar("dados/sapl.json"),pegar("dados/legisla.json"),pegar("dados/doe.json"),pegar("dados/status.json"),pegar("dados/situacao-juridica.json"),pegar("dados/alertas.json"),pegar("dados/relacionamentos.json")]);
  atualizarStatus(status);SJ=sj||{normas:{}};ALERTAS=alerts||{itens:[]};RELACOES=rels||{relacoes:[],referencias_pendentes:[]};
  juntar(s||await sapl().catch(()=>[]));if(l)juntar(l);if(d)juntar(d.itens);
