@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "executar-atualizacao.txt"
+      - "scripts/coletar.py"
   schedule:
     - cron: "17 9 * * *"   # todo dia, 05:17 de Manaus
   workflow_dispatch: {}
