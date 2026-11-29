@@ -41,35 +41,69 @@ NOME = {"D": "DECRETO", "L": "LEI", "LC": "LEI COMPLEMENTAR", "DL": "DECRETO LEG
 def fmt_num(n):
     return f"{int(n):,}".replace(",", ".") if str(n).isdigit() else str(n)
 
-def coletar_sapl():
-    out = []
-    for ano in range(1852, datetime.date.today().year + 1):
-        p = 1
-        while True:
-            r = get(f"{SAPL}/api/norma/normajuridica/?ano={ano}&page_size=100&page={p}")
-            if not r:
-                break
+def normalizar_norma_sapl(x):
+    tipo = x.get("tipo")
+    # A API pode representar o tipo como inteiro ou como objeto relacionado.
+    if isinstance(tipo, dict):
+        tipo = tipo.get("id") or tipo.get("pk")
+    try:
+        tipo = int(tipo)
+    except (TypeError, ValueError):
+        return None
+    tp = ST.get(tipo)
+    data = x.get("data")
+    if not tp or not data or not x.get("id") or x.get("numero") is None:
+        return None
+    try:
+        a, m, d = data.split("-")
+        mes = MES[int(m)-1]
+    except (ValueError, IndexError):
+        return None
+    return {"id": f"sapl{x['id']}", "tp": tp, "n": str(x["numero"]), "a": int(a),
+            "t": f"{NOME[tp]} N.º {fmt_num(x['numero'])}, DE {int(d)} DE {mes} DE {a}",
+            "e": x.get("ementa") or "", "d": data, "pdf": x.get("texto_integral"),
+            "url": f"{SAPL}/norma/{x['id']}", "fonte": "SAPL"}
+
+def paginar_sapl(url_base, acumulado):
+    pagina = 1
+    while True:
+        r = get(f"{url_base}&page_size=100&page={pagina}")
+        if not r:
+            log("SAPL: falha de consulta", url_base, "página", pagina)
+            break
+        try:
             j = r.json()
-            for x in j["results"]:
-                tp = ST.get(x["tipo"])
-                if not tp or not x.get("data"):
-                    continue
-                a, m, d = x["data"].split("-")
-                out.append({"id": f"sapl{x['id']}", "tp": tp, "n": str(x["numero"]), "a": int(a),
-                            "t": f"{NOME[tp]} N.º {fmt_num(x['numero'])}, DE {int(d)} DE {MES[int(m)-1]} DE {a}",
-                            "e": x.get("ementa") or "", "d": x["data"], "pdf": x.get("texto_integral"),
-                            "url": f"{SAPL}/norma/{x['id']}", "fonte": "SAPL"})
-            if p >= j["pagination"]["total_pages"]:
-                break
-            p += 1
-    out.sort(key=lambda x: x["d"], reverse=True)
+        except ValueError:
+            log("SAPL: resposta não JSON", url_base, "página", pagina)
+            break
+        for bruto in j.get("results", []):
+            norma = normalizar_norma_sapl(bruto)
+            if norma:
+                acumulado[norma["id"]] = norma
+        pag = j.get("pagination") or {}
+        total = pag.get("total_pages")
+        if not total or pagina >= int(total):
+            break
+        pagina += 1
+
+def coletar_sapl():
+    por_id = {}
+    # Varredura histórica por ano, preservada para todas as espécies.
+    for ano in range(1852, datetime.date.today().year + 1):
+        paginar_sapl(f"{SAPL}/api/norma/normajuridica/?ano={ano}", por_id)
+
+    # Segunda varredura independente: tipo 9 (Lei Delegada), sem filtro anual.
+    # Isso recupera registros que eventualmente não aparecem na consulta segmentada por ano.
+    antes_ld = sum(1 for x in por_id.values() if x.get("tp") == "LD")
+    paginar_sapl(f"{SAPL}/api/norma/normajuridica/?tipo=9", por_id)
+    depois_ld = sum(1 for x in por_id.values() if x.get("tp") == "LD")
+    out = sorted(por_id.values(), key=lambda x: x["d"], reverse=True)
     salvar("dados/sapl.json", out)
-    # Base temática autônoma: Leis Delegadas cadastradas no SAPL/ALEAM.
-    # A espécie é identificada pelo código oficial de tipo 9 no cadastro da API.
     leis_delegadas = [x for x in out if x.get("tp") == "LD"]
     salvar("dados/leis-delegadas-sapl.json", leis_delegadas)
     log("SAPL (1852 em diante, conforme acervo disponível):", len(out))
-    log("SAPL/ALEAM — Leis Delegadas (base específica):", len(leis_delegadas))
+    log("SAPL/ALEAM — Leis Delegadas (base específica):", len(leis_delegadas),
+        "| encontradas na varredura adicional:", max(0, depois_ld - antes_ld))
 
 # ---------------- DOE ----------------
 PASTAS = re.compile(r"^(Leis|Leis Ordin|Leis Complement|Leis Delegad|Leis Promulgad|Decretos Numerados|Emendas)", re.I)
