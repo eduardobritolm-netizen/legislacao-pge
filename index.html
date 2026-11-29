@@ -226,12 +226,16 @@ function inicio(tp){
  <div class="filtros-extra">
  <label>Ordenação <select id="ord"><option value="recente" ${F.ord!=="antiga"?"selected":""}>Mais recentes primeiro</option><option value="antiga" ${F.ord==="antiga"?"selected":""}>Mais antigas primeiro</option></select></label>
  <label>Quantidade por página <select id="lim"><option value="100" ${lim===100?"selected":""}>100 normas</option><option value="500" ${lim===500?"selected":""}>500 normas</option><option value="all" ${lim===Infinity?"selected":""}>Todas as normas</option></select></label>
- <label>Ano específico <select id="ano"><option value="">Todos os anos</option>${[...new Set(C.map(c=>String(c.d||"").slice(0,4)).filter(x=>/^\\d{4}$/.test(x)))].sort().reverse().map(y=>`<option value="${y}" ${F.de===y&&F.ate===y?"selected":""}>${y}</option>`).join("")}</select></label>
+ <label>Ano específico <select id="ano"><option value="">Todos os anos</option>${[...new Set(C.map(c=>String(c.d||"").slice(0,4)).filter(x=>/^\d{4}$/.test(x)))].sort().reverse().map(y=>`<option value="${y}" ${F.de===y&&F.ate===y?"selected":""}>${y}</option>`).join("")}</select></label>
  </div>
  <div class="row"><button type="button" class="sec" id="limpa">Limpar campos</button><button type="button" class="sec" id="ver-todas">Exibir todas as normas</button></div></form>
  <div class="box"><h2>${F.q||F.tp||F.de||F.ate||F.sit?`Resultado da pesquisa (${L.length})`:"Publicações recentes"}</h2><div class="resultado-meta"><span>Exibindo ${Math.min(L.length,lim)} de ${L.length.toLocaleString("pt-BR")} registros filtrados</span><span>${C.length.toLocaleString("pt-BR")} normas no catálogo integrado</span></div>${L.length?L.slice(0,lim).map(item).join("")+(L.length>lim?'<div class="item"><button type="button" class="sec" id="mais">Mostrar mais ('+(L.length-lim)+' restantes)</button></div>':""):'<div class="item">Nenhuma norma encontrada com esses filtros.</div>'}</div>`;
  $("#fb").addEventListener("submit",e=>{e.preventDefault();F={q:$("#q").value.trim(),tp:$("#tp").value,de:$("#de").value,ate:$("#ate").value,sit:$("#sit").value,ord:$("#ord").value};lim=Number($("#lim").value)||100;if($("#lim").value==="all")lim=Infinity;inicio()});
- const m=$("#mais");if(m)m.addEventListener("click",()=>{lim=lim===Infinity?Infinity:lim+100;inicio()});\n $("#lim").addEventListener("change",()=>{lim=$("#lim").value==="all"?Infinity:Number($("#lim").value);inicio()});\n $("#ord").addEventListener("change",()=>{F.ord=$("#ord").value;inicio()});\n $("#ano").addEventListener("change",()=>{F.de=$("#ano").value;F.ate=$("#ano").value;inicio()});\n $("#ver-todas").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:"",ord:"recente"};lim=Infinity;inicio()});
+ const m=$("#mais");if(m)m.addEventListener("click",()=>{lim=lim===Infinity?Infinity:lim+100;inicio()});
+ $("#lim").addEventListener("change",()=>{lim=$("#lim").value==="all"?Infinity:Number($("#lim").value);inicio()});
+ $("#ord").addEventListener("change",()=>{F.ord=$("#ord").value;inicio()});
+ $("#ano").addEventListener("change",()=>{F.de=$("#ano").value;F.ate=$("#ano").value;inicio()});
+ $("#ver-todas").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:"",ord:"recente"};lim=Infinity;inicio()});
  
  $("#limpa").addEventListener("click",()=>{F={q:"",tp:"",de:"",ate:"",sit:""};location.hash="#inicio";inicio()});
 }
@@ -297,7 +301,8 @@ function paginaAdmin(){
  }
  render();
 }
-\nfunction paginaRelacionamentos(){
+
+function paginaRelacionamentos(){
  const rels=Array.isArray(RELACOES.relacoes)?RELACOES.relacoes:[];
  const pend=Array.isArray(RELACOES.referencias_pendentes)?RELACOES.referencias_pendentes:[];
  const nome=id=>{const x=C.find(c=>String(c.id)===String(id));return x?x.t:id};
