@@ -64,7 +64,12 @@ def coletar_sapl():
             p += 1
     out.sort(key=lambda x: x["d"], reverse=True)
     salvar("dados/sapl.json", out)
+    # Base temática autônoma: Leis Delegadas cadastradas no SAPL/ALEAM.
+    # A espécie é identificada pelo código oficial de tipo 9 no cadastro da API.
+    leis_delegadas = [x for x in out if x.get("tp") == "LD"]
+    salvar("dados/leis-delegadas-sapl.json", leis_delegadas)
     log("SAPL (1852 em diante, conforme acervo disponível):", len(out))
+    log("SAPL/ALEAM — Leis Delegadas (base específica):", len(leis_delegadas))
 
 # ---------------- DOE ----------------
 PASTAS = re.compile(r"^(Leis|Leis Ordin|Leis Complement|Leis Delegad|Leis Promulgad|Decretos Numerados|Emendas)", re.I)
