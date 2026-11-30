@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "gerado_em": "2026-11-29T11:16:15+00:00",
+  "gerado_em": "2026-11-30T11:50:53+00:00",
   "metodo": "referências normativas explícitas associadas a verbos de alteração, inclusão ou revogação",
-  "total_relacoes": 1749,
+  "total_relacoes": 1751,
   "total_referencias_nao_resolvidas": 834,
   "relacoes": [
     {
@@ -14234,6 +14234,30 @@
       "trecho_evidencia": "LEI N.º 1.645, DE 26 DE JUNHO DE 1984 ALTERA dispositivos da Lei nº 1641, de 10.05.84.",
       "fonte_evidencia": "https://sapl.al.am.leg.br/norma/6095",
       "data_origem": "1984-06-26",
+      "revisao_humana": false,
+      "observacao": "Relação textual automatizada; confirmar o dispositivo e o alcance jurídico antes de usar como conclusão."
+    },
+    {
+      "id": "lei1639__revoga__sapl820",
+      "norma_origem": "lei1639",
+      "norma_destino": "sapl820",
+      "relacao": "revoga",
+      "referencia_detectada": "Lei Complementar nº 29",
+      "trecho_evidencia": "tos à Administração Pública, propondo a declaração de nulidade, a anulação ou a revogação de quaisquer atos da Administração Estadual; <a class=\"nt\" href=\"#sapl820\">(Incluído pela Lei Complementar nº 29, de 2001)</a></p> <p class=\"p\">XII - representar e defender os interesses do Estado junto ao órgão",
+      "fonte_evidencia": "https://sapl.al.am.leg.br/norma/6089",
+      "data_origem": "1983-12-30",
+      "revisao_humana": false,
+      "observacao": "Relação textual automatizada; confirmar o dispositivo e o alcance jurídico antes de usar como conclusão."
+    },
+    {
+      "id": "lei1639__acrescenta_dispositivo__sapl865",
+      "norma_origem": "lei1639",
+      "norma_destino": "sapl865",
+      "relacao": "acrescenta_dispositivo",
+      "referencia_detectada": "Lei Complementar nº 74",
+      "trecho_evidencia": "4, de 2010)</a></p> <p class=\"p\"><strike>§ 1.º - Na computação do prazo exclui-se o dia inicial e se inclui o do vencimento.</strike> <a class=\"nt\" href=\"#sapl865\">(Suprimido pela Lei Complementar nº 74, de 2010)</a></p> <p class=\"p\"><strike>§ 2.º - Prorroga-se para o primeiro dia útil subseqüente o i",
+      "fonte_evidencia": "https://sapl.al.am.leg.br/norma/6089",
+      "data_origem": "1983-12-30",
       "revisao_humana": false,
       "observacao": "Relação textual automatizada; confirmar o dispositivo e o alcance jurídico antes de usar como conclusão."
     },
