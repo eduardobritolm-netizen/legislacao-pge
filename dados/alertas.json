@@ -1,6 +1,1411 @@
 {
-  "gerado_em": "2026-11-30T11:50:54+00:00",
+  "gerado_em": "2026-12-01T12:52:24+00:00",
   "primeira_execucao": false,
-  "total_novas_publicacoes": 0,
-  "itens": []
+  "total_novas_publicacoes": 107,
+  "itens": [
+    {
+      "id": "doe300711",
+      "titulo": "PORTARIA N.º 918/2026-GSPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300711",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300710",
+      "titulo": "PORTARIA N.º 917/2026-GSPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300710",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300709",
+      "titulo": "PORTARIA N.º 916/2026-GSPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300709",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300732",
+      "titulo": "PORTARIA N.º 253/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300732",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300730",
+      "titulo": "PORTARIA N.º 252/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300730",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300729",
+      "titulo": "PORTARIA N.º 251/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300729",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300728",
+      "titulo": "PORTARIA N.º 250/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300728",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300725",
+      "titulo": "PORTARIA N.º 249/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300725",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300723",
+      "titulo": "PORTARIA N.º 248/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300723",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300722",
+      "titulo": "PORTARIA N.º 247/2026-GPGE",
+      "data": "2026-11-27",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:300722",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Organização e atuação da PGE"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301030",
+      "titulo": "LEI N.º 8.630, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301030",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301029",
+      "titulo": "LEI N.º 8.629, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301029",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301028",
+      "titulo": "LEI N.º 8.628, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301028",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301027",
+      "titulo": "LEI N.º 8.627, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301027",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301025",
+      "titulo": "LEI N.º 8.626, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301025",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301023",
+      "titulo": "LEI N.º 8.625, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301023",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301022",
+      "titulo": "LEI N.º 8.624, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301022",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301021",
+      "titulo": "LEI N.º 8.623, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301021",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301087",
+      "titulo": "DECRETO N.º 56.487, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301087",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301086",
+      "titulo": "DECRETO N.º 56.486, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301086",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301085",
+      "titulo": "DECRETO N.º 56.485, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301085",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301084",
+      "titulo": "DECRETO N.º 56.484, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301084",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301083",
+      "titulo": "DECRETO N.º 56.483, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301083",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301082",
+      "titulo": "DECRETO N.º 56.482, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301082",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301081",
+      "titulo": "DECRETO N.º 56.481, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301081",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301080",
+      "titulo": "DECRETO N.º 56.480, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301080",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301079",
+      "titulo": "DECRETO N.º 56.479, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301079",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301078",
+      "titulo": "DECRETO N.º 56.478, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301078",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301077",
+      "titulo": "DECRETO N.º 56.477, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301077",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301076",
+      "titulo": "DECRETO N.º 56.476, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301076",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301075",
+      "titulo": "DECRETO N.º 56.475, DE 27 DE NOVEMBRO DE 2026",
+      "data": "2026-11-27",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18287/#e:18287/m:301075",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301017",
+      "titulo": "LEI N.º 8.622, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301017",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301016",
+      "titulo": "LEI N.º 8.621, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301016",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301015",
+      "titulo": "LEI N.º 8.620, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301015",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301014",
+      "titulo": "LEI N.º 8.619, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301014",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301013",
+      "titulo": "LEI N.º 8.618, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301013",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301011",
+      "titulo": "LEI N.º 8.617, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301011",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301010",
+      "titulo": "LEI N.º 8.616, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301010",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301008",
+      "titulo": "LEI N.º 8.615, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301008",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301007",
+      "titulo": "LEI N.º 8.614, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301007",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301005",
+      "titulo": "LEI N.º 8.613, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301005",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301004",
+      "titulo": "LEI N.º 8.612, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301004",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301055",
+      "titulo": "DECRETO N.º 56.474, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301055",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301054",
+      "titulo": "DECRETO N.º 56.473, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301054",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301053",
+      "titulo": "DECRETO N.º 56.472, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301053",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301052",
+      "titulo": "DECRETO N.º 56.471, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301052",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301051",
+      "titulo": "DECRETO N.º 56.470, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301051",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301050",
+      "titulo": "DECRETO N.º 56.469, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301050",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301049",
+      "titulo": "DECRETO N.º 56.468, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301049",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301048",
+      "titulo": "DECRETO N.º 56.467, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301048",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301047",
+      "titulo": "DECRETO N.º 56.466, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301047",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301046",
+      "titulo": "DECRETO N.º 56.465, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301046",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301045",
+      "titulo": "DECRETO N.º 56.464, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301045",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301044",
+      "titulo": "DECRETO N.º 56.463, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301044",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301043",
+      "titulo": "DECRETO N.º 56.462, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301043",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301042",
+      "titulo": "DECRETO N.º 56.461, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301042",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe301041",
+      "titulo": "DECRETO N.º 56.460, DE 26 DE NOVEMBRO DE 2026",
+      "data": "2026-11-26",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18286/#e:18286/m:301041",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300984",
+      "titulo": "LEI N.º 8.611, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300984",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300983",
+      "titulo": "LEI N.º 8.610, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300983",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300982",
+      "titulo": "LEI N.º 8.609, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300982",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300981",
+      "titulo": "LEI N.º 8.608, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300981",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300980",
+      "titulo": "LEI N.º 8.607, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300980",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300979",
+      "titulo": "LEI N.º 8.606, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300979",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300975",
+      "titulo": "LEI N.º 8.605, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300975",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300972",
+      "titulo": "LEI N.º 8.604, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300972",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300969",
+      "titulo": "LEI N.º 8.603, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300969",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300970",
+      "titulo": "DECRETO N.º 56.459, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300970",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300967",
+      "titulo": "DECRETO N.º 56.458, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300967",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300966",
+      "titulo": "DECRETO N.º 56.457, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300966",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300964",
+      "titulo": "DECRETO N.º 56.456, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300964",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300963",
+      "titulo": "DECRETO N.º 56.455, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300963",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300961",
+      "titulo": "DECRETO N.º 56.454, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300961",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300960",
+      "titulo": "DECRETO N.º 56.453, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300960",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300959",
+      "titulo": "DECRETO N.º 56.452, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300959",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300958",
+      "titulo": "DECRETO N.º 56.451, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300958",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300957",
+      "titulo": "DECRETO N.º 56.450, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300957",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300955",
+      "titulo": "DECRETO N.º 56.449, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300955",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300954",
+      "titulo": "DECRETO N.º 56.448, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300954",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300952",
+      "titulo": "DECRETO N.º 56.447, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300952",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300950",
+      "titulo": "DECRETO N.º 56.446, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300950",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300949",
+      "titulo": "DECRETO N.º 56.445, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300949",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300947",
+      "titulo": "DECRETO N.º 56.444, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300947",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300943",
+      "titulo": "DECRETO N.º 56.443, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300943",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300938",
+      "titulo": "DECRETO N.º 56.442, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300938",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300935",
+      "titulo": "DECRETO N.º 56.441, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300935",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300932",
+      "titulo": "DECRETO N.º 56.440, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300932",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300939",
+      "titulo": "DECRETO N.º 56.439, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300939",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300931",
+      "titulo": "DECRETO N.º 56.438, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300931",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300930",
+      "titulo": "DECRETO N.º 56.437, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300930",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300934",
+      "titulo": "DECRETO N.º 56.436, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300934",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300923",
+      "titulo": "DECRETO N.º 56.435, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300923",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300921",
+      "titulo": "DECRETO N.º 56.434, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300921",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300918",
+      "titulo": "DECRETO N.º 56.433, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300918",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300916",
+      "titulo": "DECRETO N.º 56.432, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300916",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300915",
+      "titulo": "DECRETO N.º 56.431, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300915",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300913",
+      "titulo": "DECRETO N.º 56.430, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300913",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300907",
+      "titulo": "DECRETO N.º 56.429, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300907",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300906",
+      "titulo": "DECRETO N.º 56.428, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300906",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300899",
+      "titulo": "DECRETO N.º 56.427, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300899",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300900",
+      "titulo": "DECRETO N.º 56.426, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300900",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300896",
+      "titulo": "DECRETO N.º 56.425, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300896",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300895",
+      "titulo": "DECRETO N.º 56.424, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300895",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300894",
+      "titulo": "DECRETO N.º 56.423, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300894",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300891",
+      "titulo": "DECRETO N.º 56.422, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300891",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe300889",
+      "titulo": "DECRETO N.º 56.421, DE 25 DE NOVEMBRO DE 2026",
+      "data": "2026-11-25",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18288/#e:18288/m:300889",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "sapl15241",
+      "titulo": "LEI N.º 8.595, DE 24 DE NOVEMBRO DE 2026",
+      "data": "2026-11-24",
+      "tipo": "L",
+      "url": "https://sapl.al.am.leg.br/norma/15241",
+      "fonte": "SAPL",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "sapl3361",
+      "titulo": "LEI N.º 142, DE 13 DE DEZEMBRO DE 1952",
+      "data": "1952-12-13",
+      "tipo": "L",
+      "url": "https://sapl.al.am.leg.br/norma/3361",
+      "fonte": "SAPL",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    }
+  ]
 }
