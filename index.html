@@ -177,8 +177,33 @@ html.contraste .status-fonte b,html.contraste .status-fonte span,html.contraste 
 .admin-actions{display:flex;flex-wrap:wrap;gap:8px}
 .admin-warning{background:#fff8e8;border:1px solid #e8d5a8;padding:12px 14px;color:#634b1d;font-size:13px}
 @media(max-width:760px){.admin-grid{grid-template-columns:1fr}.admin-list{max-height:36vh}}
+/* ajustes de layout: coluna lateral à direita, link de pular, modo noturno */
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#17365d;padding:8px 12px;border-radius:4px;font-weight:700;z-index:20}
+.skip:focus{left:16px}
+@media(min-width:801px){.wrap{grid-template-columns:minmax(0,1fr) 280px}aside{order:2}main{order:1}}
+html[data-theme=normal]{color-scheme:light}
+html[data-theme=noturno]{color-scheme:dark}
+html[data-theme=noturno] body{background:#0f1a2e;color:#e6ebf3}
+html[data-theme=noturno] .brand{background:#0f1a2e;color:#e6ebf3;border-bottom-color:#2a3a57}
+html[data-theme=noturno] .brand .marca,html[data-theme=noturno] .sys b,html[data-theme=noturno] .logo .m,html[data-theme=noturno] .menu a{color:#e6ebf3}
+html[data-theme=noturno] .sys span,html[data-theme=noturno] .sys{color:#aab6c8;border-color:#2a3a57}
+html[data-theme=noturno] .menu a:hover{background:#1b2d4b;color:#9cc3ee}
+html[data-theme=noturno] .box,html[data-theme=noturno] form.busca,html[data-theme=noturno] .item,html[data-theme=noturno] .lei,html[data-theme=noturno] .status-fonte,html[data-theme=noturno] .admin-list,html[data-theme=noturno] .admin-form,html[data-theme=noturno] .admin-list button,html[data-theme=noturno] aside .card,html[data-theme=noturno] .alerta-item,html[data-theme=noturno] .juridico-status{background:#16243d;color:#e6ebf3;border-color:#2a3a57}
+html[data-theme=noturno] .box h2,html[data-theme=noturno] .nhead,html[data-theme=noturno] .bar,html[data-theme=noturno] .resultado-meta,html[data-theme=noturno] .juridico-status,html[data-theme=noturno] aside h3{background:#1b2d4b;color:#e6ebf3;border-color:#2a3a57}
+html[data-theme=noturno] .item:hover,html[data-theme=noturno] .admin-list button[aria-current=true]{background:#1b3350;color:#9cc3ee}
+html[data-theme=noturno] input,html[data-theme=noturno] select,html[data-theme=noturno] textarea{background:#0f1a2e;color:#e6ebf3;border-color:#3a4f70}
+html[data-theme=noturno] button.sec{background:#1b2d4b;color:#e6ebf3;border-color:#3a4f70}
+html[data-theme=noturno] .item a.t,html[data-theme=noturno] .nhead h1,html[data-theme=noturno] .lei h4,html[data-theme=noturno] .alerta-item h3 a,html[data-theme=noturno] aside li a{color:#9cc3ee}
+html[data-theme=noturno] .item .em,html[data-theme=noturno] .item small,html[data-theme=noturno] .ementa,html[data-theme=noturno] .status-meta,html[data-theme=noturno] .resultado-meta,html[data-theme=noturno] .filtros-extra label,html[data-theme=noturno] .admin-form label,html[data-theme=noturno] .status-fonte span,html[data-theme=noturno] .status-fonte b{color:#aab6c8}
+html[data-theme=noturno] .status-fonte b{color:#e6ebf3}
+html[data-theme=noturno] .aviso,html[data-theme=noturno] .admin-warning{background:#2a2414;color:#f0e2bd;border-color:#8a6a2a}
+html[data-theme=noturno] .tag{background:#1b2d4b;color:#c9d4e6;border-color:#2a3a57}
+html[data-theme=noturno] .tag.c{background:#1b3350;color:#9cc3ee;border-color:#2b5a8a}
+html[data-theme=noturno] .badge-situacao{background:#1b2d4b;color:#c9d4e6;border-color:#2a3a57}
+html[data-theme=noturno] mark{background:#5a4d00;color:#fff}
+html[data-theme=noturno] .hist{border-top-color:#2a3a57}
 </style></head><body>
-<div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
+<div class="top"><span class="gov">GOVERNO DO ESTADO DO AMAZONAS</span><nav class="acess" aria-label="Acessibilidade"><button type="button" id="a-libras" title="Tradução em Libras (VLibras)" aria-label="Libras"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 8h16v2h-6v12h-2v-6h-0v6h-2V10H4z"/></svg></button><button type="button" id="a-sub" title="Sublinhar links" aria-label="Sublinhar links"><svg viewBox="0 0 24 24"><path d="M7 4h2v7a3 3 0 0 0 6 0V4h2v7a5 5 0 0 1-10 0zM5 19h14v2H5z"/></svg></button><button type="button" id="a-tema" title="Modo noturno" aria-label="Modo noturno" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" id="a-cont" title="Alto contraste" aria-label="Alto contraste"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg></button><button type="button" id="a-mais" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button><button type="button" id="a-norm" title="Fonte normal" aria-label="Fonte normal">A</button><button type="button" id="a-menos" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><a href="#rodape" title="Mapa do site" aria-label="Mapa do site"><svg viewBox="0 0 24 24"><path d="M10 2h4v4h-1v3h7v5h1v4h-4v-4h1v-3h-6v3h1v4h-4v-4h1v-3H5v3h1v4H2v-4h1V9h8V6h-1z"/></svg></a></nav></div>
 <header class="brand"><a class="marca" href="#inicio"><span class="logo"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></span><span class="sys"><b>Legislação</b><span>Base de normas e textos compilados</span></span></a><nav class="menu"><a href="#inicio">Início</a><a href="#tipo-L">Leis</a><a href="#tipo-D">Decretos</a><a href="#tipo-P">Atos da PGE</a><a href="#rodape">Sobre</a><a href="#admin">Administração</a></nav></header>
 <div class="faixa"></div>
 <div class="wrap">
@@ -187,7 +212,7 @@ html.contraste .status-fonte b,html.contraste .status-fonte span,html.contraste 
  <div class="card"><h3>Inteligência legislativa</h3><ul><li><a href="#alertas">Alertas de novas publicações</a></li><li><a href="#pge">Normas de interesse da PGE-AM</a></li><li><a href="#relacionamentos">Relações e alterações legislativas</a></li></ul></div>
  <div class="card"><h3>Fontes oficiais</h3><ul><li><a href="https://diario.imprensaoficial.am.gov.br/">Diário Oficial do Estado</a></li><li><a href="https://legisla.imprensaoficial.am.gov.br/">Legisla – Imprensa Oficial</a></li><li><a href="https://sapl.al.am.leg.br/">SAPL – ALEAM</a></li><li><a href="https://sistemas.sefaz.am.gov.br/silt/">SILT – SEFAZ</a></li></ul></div>
 </aside>
-<main id="app"></main>
+<main id="app" tabindex="-1"></main>
 </div>
 <footer id="rodape"><div class="fgrid">
  <div class="fcol"><div class="logo branco"><div class="m">PGE<span>AM</span></div><div class="g"></div><div class="s">PROCURADORIA<br>GERAL DO ESTADO</div></div><p>Base de legislação estadual com textos compilados e atos normativos da Procuradoria-Geral do Estado do Amazonas.</p></div>
@@ -225,7 +250,7 @@ function inicio(tp){
  <label>Publicação de <input id="de" inputmode="numeric" maxlength="4" size="4" value="${F.de}"></label><label>até <input id="ate" inputmode="numeric" maxlength="4" size="4" value="${F.ate}"></label><label>Situação jurídica <select id="sit"><option value="">Todas</option><option value="vigente"${F.sit==="vigente"?" selected":""}>Vigência conferida</option><option value="revogada_total"${F.sit==="revogada_total"?" selected":""}>Revogada</option><option value="revogada_parcial"${F.sit==="revogada_parcial"?" selected":""}>Revogada parcialmente</option><option value="eficacia_exaurida"${F.sit==="eficacia_exaurida"?" selected":""}>Eficácia exaurida</option><option value="em_analise"${F.sit==="em_analise"?" selected":""}>Em análise</option><option value="nao_verificada"${F.sit==="nao_verificada"?" selected":""}>Não verificada</option></select></label>
  <div class="filtros-extra">
  <label>Ordenação <select id="ord"><option value="recente" ${F.ord!=="antiga"?"selected":""}>Mais recentes primeiro</option><option value="antiga" ${F.ord==="antiga"?"selected":""}>Mais antigas primeiro</option></select></label>
- <label>Quantidade por página <select id="lim"><option value="100" ${lim===100?"selected":""}>100 normas</option><option value="500" ${lim===500?"selected":""}>500 normas</option><option value="all" ${lim===Infinity?"selected":""}>Todas as normas</option></select></label>
+ <label>Quantidade por página <select id="lim"><option value="10" ${lim===10?"selected":""}>10 normas</option><option value="20" ${lim===20?"selected":""}>20 normas</option><option value="50" ${lim===50?"selected":""}>50 normas</option><option value="100" ${lim===100?"selected":""}>100 normas</option><option value="500" ${lim===500?"selected":""}>500 normas</option><option value="all" ${lim===Infinity?"selected":""}>Todas as normas</option></select></label>
  <label>Ano específico <select id="ano"><option value="">Todos os anos</option>${[...new Set(C.map(c=>String(c.d||"").slice(0,4)).filter(x=>/^\d{4}$/.test(x)))].sort().reverse().map(y=>`<option value="${y}" ${F.de===y&&F.ate===y?"selected":""}>${y}</option>`).join("")}</select></label>
  </div>
  <div class="row"><button type="button" class="sec" id="limpa">Limpar campos</button><button type="button" class="sec" id="ver-todas">Exibir todas as normas</button></div></form>
@@ -371,8 +396,8 @@ fetch("dados/catalogo.json").then(r=>r.json()).then(async j=>{const correcoes=aw
 {
 try{new window.VLibras.Widget("https://vlibras.gov.br/app")}catch(e){}
 const R=document.documentElement,K="acess-pge";
-let st={z:1,c:0,s:0};try{st=Object.assign(st,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
-const aplicar=()=>{document.body.style.zoom=st.z;R.classList.toggle("contraste",!!st.c);R.classList.toggle("sublinhar",!!st.s);
+let st={z:1,c:0,s:0,t:"normal"};try{st=Object.assign(st,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const aplicar=()=>{document.body.style.zoom=st.z;R.setAttribute("data-theme",st.t==="noturno"?"noturno":"normal");const tb=document.getElementById("a-tema");tb.setAttribute("aria-pressed",st.t==="noturno");tb.setAttribute("aria-label",st.t==="noturno"?"Modo normal":"Modo noturno");tb.title=st.t==="noturno"?"Modo normal":"Modo noturno";R.classList.toggle("contraste",!!st.c);R.classList.toggle("sublinhar",!!st.s);
  document.getElementById("a-cont").setAttribute("aria-pressed",!!st.c);document.getElementById("a-sub").setAttribute("aria-pressed",!!st.s);
  try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 const on=(id,f)=>document.getElementById(id).addEventListener("click",()=>{f();aplicar()});
@@ -381,6 +406,7 @@ on("a-menos",()=>st.z=Math.max(0.8,+(st.z-0.1).toFixed(1)));
 on("a-norm",()=>st.z=1);
 on("a-cont",()=>st.c=!st.c);
 on("a-sub",()=>st.s=!st.s);
+on("a-tema",()=>st.t=st.t==="noturno"?"normal":"noturno");
 document.getElementById("a-libras").addEventListener("click",()=>{const b=document.querySelector("[vw-access-button]");if(b)b.click()});
 aplicar();
 }
