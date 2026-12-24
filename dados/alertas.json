@@ -1,40 +1,14 @@
 {
-  "gerado_em": "2026-12-23T17:54:40+00:00",
+  "gerado_em": "2026-12-24T17:49:10+00:00",
   "primeira_execucao": false,
-  "total_novas_publicacoes": 117,
+  "total_novas_publicacoes": 89,
   "itens": [
     {
-      "id": "doe303231",
-      "titulo": "RESOLUÇÃO N.º 04/2026-CPE/PGE",
-      "data": "2026-12-18",
-      "tipo": "R",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303231",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Administração e contratos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303189",
-      "titulo": "PORTARIA N.º 963/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303440",
+      "titulo": "PORTARIA N.º 970/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303189",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303187",
-      "titulo": "PORTARIA N.º 962/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303187",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303440",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
@@ -44,107 +18,11 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303185",
-      "titulo": "PORTARIA N.º 961/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303433",
+      "titulo": "PORTARIA N.º 969/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303185",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303180",
-      "titulo": "PORTARIA N.º 960/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303180",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303178",
-      "titulo": "PORTARIA N.º 959/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303178",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303290",
-      "titulo": "PORTARIA N.º 958/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303290",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303181",
-      "titulo": "PORTARIA N.º 957/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303181",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303176",
-      "titulo": "PORTARIA N.º 956/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303176",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303171",
-      "titulo": "PORTARIA N.º 955/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303171",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303164",
-      "titulo": "PORTARIA N.º 952/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303164",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303161",
-      "titulo": "PORTARIA N.º 951/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303161",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303433",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
@@ -154,11 +32,11 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303159",
-      "titulo": "PORTARIA N.º 950/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303431",
+      "titulo": "PORTARIA N.º 967/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303159",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303431",
       "fonte": "DOE",
       "interesse_pge": false,
       "assuntos_pge": [],
@@ -166,35 +44,11 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303158",
-      "titulo": "PORTARIA N.º 949/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303429",
+      "titulo": "PORTARIA N.º 966/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303158",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303157",
-      "titulo": "PORTARIA N.º 948/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303157",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303156",
-      "titulo": "PORTARIA N.º 947/2026-GSPGE",
-      "data": "2026-12-18",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303156",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303429",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
@@ -204,25 +58,23 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303155",
-      "titulo": "PORTARIA N.º 946/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303427",
+      "titulo": "PORTARIA N.º 965/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303155",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303427",
       "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Organização e atuação da PGE"
-      ],
+      "interesse_pge": false,
+      "assuntos_pge": [],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303153",
-      "titulo": "PORTARIA N.º 945/2026-GSPGE",
-      "data": "2026-12-18",
+      "id": "doe303426",
+      "titulo": "PORTARIA N.º 964/2026-GSPGE",
+      "data": "2026-12-21",
       "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303153",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303426",
       "fonte": "DOE",
       "interesse_pge": false,
       "assuntos_pge": [],
@@ -230,95 +82,11 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303662",
-      "titulo": "LEI N.º 8.665, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303662",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303660",
-      "titulo": "LEI N.º 8.664, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303660",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303659",
-      "titulo": "LEI N.º 8.663, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303659",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303658",
-      "titulo": "LEI N.º 8.662, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303658",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303657",
-      "titulo": "LEI N.º 8.661, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303657",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303655",
-      "titulo": "LEI N.º 8.660, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303655",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303669",
-      "titulo": "LEI N.º 8.659, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
-      "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303669",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303690",
-      "titulo": "DECRETO N.º 56.775, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303884",
+      "titulo": "DECRETO N.º 56.827, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303690",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303884",
       "fonte": "DOE",
       "interesse_pge": false,
       "assuntos_pge": [],
@@ -326,11 +94,11 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303691",
-      "titulo": "DECRETO N.º 56.774, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303814",
+      "titulo": "DECRETO N.º 56.826, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303691",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303814",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
@@ -340,1143 +108,1079 @@
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303686",
-      "titulo": "DECRETO N.º 56.773, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303813",
+      "titulo": "DECRETO N.º 56.825, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303686",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303813",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303685",
-      "titulo": "DECRETO N.º 56.772, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303811",
+      "titulo": "DECRETO N.º 56.824, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303685",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303811",
       "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303684",
-      "titulo": "DECRETO N.º 56.771, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303809",
+      "titulo": "DECRETO N.º 56.823, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303684",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303809",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303683",
-      "titulo": "DECRETO N.º 56.770, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303808",
+      "titulo": "DECRETO N.º 56.822, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303683",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303808",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303682",
-      "titulo": "DECRETO N.º 56.769, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303807",
+      "titulo": "DECRETO N.º 56.821, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303682",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303807",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303681",
-      "titulo": "DECRETO N.º 56.768, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303806",
+      "titulo": "DECRETO N.º 56.820, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303681",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303806",
       "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303680",
-      "titulo": "DECRETO N.º 56.767, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303805",
+      "titulo": "DECRETO N.º 56.819, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303680",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303805",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303679",
-      "titulo": "DECRETO N.º 56.766, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303804",
+      "titulo": "DECRETO N.º 56.818, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303679",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303804",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303678",
-      "titulo": "DECRETO N.º 56.765, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303803",
+      "titulo": "DECRETO N.º 56.817, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303678",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303803",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303677",
-      "titulo": "DECRETO N.º 56.764, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303801",
+      "titulo": "DECRETO N.º 56.816, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303677",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303801",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303676",
-      "titulo": "DECRETO N.º 56.763, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303800",
+      "titulo": "DECRETO N.º 56.815, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303676",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303800",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303675",
-      "titulo": "DECRETO N.º 56.762, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303799",
+      "titulo": "DECRETO N.º 56.814, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303675",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303799",
       "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303674",
-      "titulo": "DECRETO N.º 56.761, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303798",
+      "titulo": "DECRETO N.º 56.813, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303674",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303798",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303673",
-      "titulo": "DECRETO N.º 56.760, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303797",
+      "titulo": "DECRETO N.º 56.812, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303673",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303797",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303672",
-      "titulo": "DECRETO N.º 56.759, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303796",
+      "titulo": "DECRETO N.º 56.811, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303672",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303796",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303671",
-      "titulo": "DECRETO N.º 56.758, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303795",
+      "titulo": "DECRETO N.º 56.810, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303671",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303795",
       "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303670",
-      "titulo": "DECRETO N.º 56.757, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303794",
+      "titulo": "DECRETO N.º 56.809, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303670",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303794",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303668",
-      "titulo": "DECRETO N.º 56.756, DE 18 DE DEZEMBRO DE 2026",
-      "data": "2026-12-18",
+      "id": "doe303793",
+      "titulo": "DECRETO N.º 56.808, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
       "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18306/#e:18306/m:303668",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303130",
-      "titulo": "PORTARIA N.º 954/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303130",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303129",
-      "titulo": "PORTARIA N.º 953/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303129",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303112",
-      "titulo": "PORTARIA N.º 944/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303112",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303109",
-      "titulo": "PORTARIA N.º 943/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303109",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303793",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303106",
-      "titulo": "PORTARIA N.º 942/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303106",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303102",
-      "titulo": "PORTARIA N.º 941/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303102",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303100",
-      "titulo": "PORTARIA N.º 940/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303100",
+      "id": "doe303792",
+      "titulo": "DECRETO N.º 56.807, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303792",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303099",
-      "titulo": "PORTARIA N.º 939/2026-GSPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303099",
+      "id": "doe303791",
+      "titulo": "DECRETO N.º 56.806, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303791",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303123",
-      "titulo": "PORTARIA N.º 282/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303123",
+      "id": "doe303790",
+      "titulo": "DECRETO N.º 56.805, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303790",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303120",
-      "titulo": "PORTARIA N.º 281/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303120",
+      "id": "doe303789",
+      "titulo": "DECRETO N.º 56.804, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303789",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303118",
-      "titulo": "PORTARIA N.º 280/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303118",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303113",
-      "titulo": "PORTARIA N.º 279/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303113",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303110",
-      "titulo": "PORTARIA N.º 277/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303110",
+      "id": "doe303788",
+      "titulo": "DECRETO N.º 56.803, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303788",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303105",
-      "titulo": "PORTARIA N.º 276/2026-GPGE",
-      "data": "2026-12-17",
-      "tipo": "P",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303105",
+      "id": "doe303785",
+      "titulo": "DECRETO N.º 56.802, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303785",
       "fonte": "DOE",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Organização e atuação da PGE"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303413",
-      "titulo": "LEI N.º 8.658, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
+      "id": "doe303783",
+      "titulo": "DECRETO N.º 56.801, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303783",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303782",
+      "titulo": "DECRETO N.º 56.800, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303782",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303780",
+      "titulo": "DECRETO N.º 56.799, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303780",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303781",
+      "titulo": "DECRETO N.º 56.798, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303781",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303779",
+      "titulo": "DECRETO N.º 56.797, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303779",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303778",
+      "titulo": "DECRETO N.º 56.796, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303778",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303776",
+      "titulo": "DECRETO N.º 56.795, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303776",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303775",
+      "titulo": "DECRETO N.º 56.794, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303775",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303774",
+      "titulo": "DECRETO N.º 56.793, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303774",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303773",
+      "titulo": "DECRETO N.º 56.792, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303773",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303770",
+      "titulo": "DECRETO N.º 56.791, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303770",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303767",
+      "titulo": "DECRETO N.º 56.790, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303767",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303768",
+      "titulo": "DECRETO N.º 56.789, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303768",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303762",
+      "titulo": "DECRETO N.º 56.788, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303762",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303746",
+      "titulo": "DECRETO N.º 56.787, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303746",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303745",
+      "titulo": "DECRETO N.º 56.786, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303745",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303744",
+      "titulo": "DECRETO N.º 56.785, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303744",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303743",
+      "titulo": "DECRETO N.º 56.784, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303743",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303742",
+      "titulo": "DECRETO N.º 56.783, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303742",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303741",
+      "titulo": "DECRETO N.º 56.782, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303741",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303740",
+      "titulo": "DECRETO N.º 56.781, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303740",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303739",
+      "titulo": "DECRETO N.º 56.780, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303739",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303738",
+      "titulo": "DECRETO N.º 56.779, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303738",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303737",
+      "titulo": "DECRETO N.º 56.778, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303737",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303736",
+      "titulo": "DECRETO N.º 56.777, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303736",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303735",
+      "titulo": "DECRETO N.º 56.776, DE 21 DE DEZEMBRO DE 2026",
+      "data": "2026-12-21",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18308/#e:18308/m:303735",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg14319",
+      "titulo": "DECRETO N.º 50.689, DE 21 DE NOVEMBRO DE 2024",
+      "data": "2024-11-21",
+      "tipo": "D",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/11/14319",
+      "fonte": "Legisla",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg14188",
+      "titulo": "LEI N.º 7.139, DE 31 DE OUTUBRO DE 2024",
+      "data": "2024-10-31",
       "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303413",
-      "fonte": "DOE",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/10/14188",
+      "fonte": "Legisla",
       "interesse_pge": false,
       "assuntos_pge": [],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303414",
-      "titulo": "LEI N.º 8.657, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
+      "id": "leg13526",
+      "titulo": "DECRETO N.º 50.159, DE 2 DE SETEMBRO DE 2024",
+      "data": "2024-09-02",
+      "tipo": "D",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/9/13526",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6730",
+      "titulo": "LEI N.º 5.758, DE 29 DE DEZEMBRO DE 2021",
+      "data": "2021-12-29",
       "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303414",
-      "fonte": "DOE",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6730",
+      "fonte": "Legisla",
       "interesse_pge": false,
       "assuntos_pge": [],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303412",
-      "titulo": "LEI N.º 8.656, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
+      "id": "leg6731",
+      "titulo": "LEI N.º 5.757, DE 28 DE DEZEMBRO DE 2021",
+      "data": "2021-12-28",
       "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303412",
-      "fonte": "DOE",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6731",
+      "fonte": "Legisla",
       "interesse_pge": false,
       "assuntos_pge": [],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303390",
-      "titulo": "LEI N.º 8.655, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
+      "id": "leg6732",
+      "titulo": "LEI N.º 5.756, DE 28 DE DEZEMBRO DE 2021",
+      "data": "2021-12-28",
       "tipo": "L",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303390",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303504",
-      "titulo": "DECRETO N.º 56.755, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303504",
-      "fonte": "DOE",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6732",
+      "fonte": "Legisla",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Orçamento e finanças"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303503",
-      "titulo": "DECRETO N.º 56.754, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303503",
-      "fonte": "DOE",
+      "id": "leg6733",
+      "titulo": "LEI N.º 5.755, DE 28 DE DEZEMBRO DE 2021",
+      "data": "2021-12-28",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6733",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6681",
+      "titulo": "LEI N.º 5.754, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6681",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6682",
+      "titulo": "LEI N.º 5.753, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6682",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6683",
+      "titulo": "LEI N.º 5.752, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6683",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6684",
+      "titulo": "LEI N.º 5.751, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6684",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6685",
+      "titulo": "LEI N.º 5.750, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6685",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6686",
+      "titulo": "LEI N.º 5.749, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6686",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6687",
+      "titulo": "LEI N.º 5.748, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6687",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6688",
+      "titulo": "LEI N.º 5.747, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6688",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6689",
+      "titulo": "LEI N.º 5.746, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6689",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6672",
+      "titulo": "LEI N.º 5.745, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6672",
+      "fonte": "Legisla",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Pessoal e regime jurídico"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303502",
-      "titulo": "DECRETO N.º 56.753, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303502",
-      "fonte": "DOE",
+      "id": "leg6705",
+      "titulo": "LEI N.º 5.744, DE 23 DE DEZEMBRO DE 2021",
+      "data": "2021-12-23",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6705",
+      "fonte": "Legisla",
       "interesse_pge": false,
       "assuntos_pge": [],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303501",
-      "titulo": "DECRETO N.º 56.752, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303501",
-      "fonte": "DOE",
+      "id": "leg6640",
+      "titulo": "LEI N.º 5.743, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6640",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6641",
+      "titulo": "LEI N.º 5.742, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6641",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6642",
+      "titulo": "LEI N.º 5.741, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6642",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6643",
+      "titulo": "LEI N.º 5.740, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6643",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6644",
+      "titulo": "LEI N.º 5.739, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6644",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6645",
+      "titulo": "LEI N.º 5.738, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6645",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6646",
+      "titulo": "LEI N.º 5.737, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6646",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6647",
+      "titulo": "LEI N.º 5.736, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6647",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6635",
+      "titulo": "LEI N.º 5.735, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6635",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6636",
+      "titulo": "LEI N.º 5.734, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6636",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6638",
+      "titulo": "LEI N.º 5.733, DE 22 DE DEZEMBRO DE 2021",
+      "data": "2021-12-22",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6638",
+      "fonte": "Legisla",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "leg6639",
+      "titulo": "LEI N.º 5.732, DE 21 DE DEZEMBRO DE 2021",
+      "data": "2021-12-21",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6639",
+      "fonte": "Legisla",
       "interesse_pge": true,
       "assuntos_pge": [
-        "Políticas públicas e direitos"
+        "Pessoal e regime jurídico"
       ],
       "status_juridico": "nao_verificada",
       "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
     },
     {
-      "id": "doe303500",
-      "titulo": "DECRETO N.º 56.751, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303500",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303499",
-      "titulo": "DECRETO N.º 56.750, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303499",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303497",
-      "titulo": "DECRETO N.º 56.749, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303497",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303496",
-      "titulo": "DECRETO N.º 56.748, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303496",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303498",
-      "titulo": "DECRETO N.º 56.747, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303498",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303495",
-      "titulo": "DECRETO N.º 56.746, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303495",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303494",
-      "titulo": "DECRETO N.º 56.745, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303494",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303491",
-      "titulo": "DECRETO N.º 56.744, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303491",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303490",
-      "titulo": "DECRETO N.º 56.743, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303490",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303489",
-      "titulo": "DECRETO N.º 56.742, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303489",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303488",
-      "titulo": "DECRETO N.º 56.741, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303488",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303487",
-      "titulo": "DECRETO N.º 56.740, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303487",
-      "fonte": "DOE",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "doe303653",
-      "titulo": "DECRETO N.º 56.739, DE 17 DE DEZEMBRO DE 2026",
-      "data": "2026-12-17",
-      "tipo": "D",
-      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18305/#e:18305/m:303653",
-      "fonte": "DOE",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4575",
-      "titulo": "DECRETO LEGISLATIVO N.º 888, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4575",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4573",
-      "titulo": "DECRETO LEGISLATIVO N.º 887, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4573",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4572",
-      "titulo": "DECRETO LEGISLATIVO N.º 886, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4572",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4571",
-      "titulo": "DECRETO LEGISLATIVO N.º 885, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4571",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4570",
-      "titulo": "DECRETO LEGISLATIVO N.º 884, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4570",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4568",
-      "titulo": "DECRETO LEGISLATIVO N.º 883, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4568",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4567",
-      "titulo": "DECRETO LEGISLATIVO N.º 882, DE 18 DE DEZEMBRO DE 2019",
-      "data": "2019-12-18",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4567",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4566",
-      "titulo": "DECRETO LEGISLATIVO N.º 881, DE 10 DE DEZEMBRO DE 2019",
-      "data": "2019-12-10",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4566",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4565",
-      "titulo": "DECRETO LEGISLATIVO N.º 880, DE 4 DE DEZEMBRO DE 2019",
-      "data": "2019-12-04",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/12/4565",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4527",
-      "titulo": "DECRETO LEGISLATIVO N.º 877, DE 13 DE NOVEMBRO DE 2019",
-      "data": "2019-11-13",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/11/4527",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4525",
-      "titulo": "DECRETO LEGISLATIVO N.º 876, DE 13 DE NOVEMBRO DE 2019",
-      "data": "2019-11-13",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/11/4525",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4518",
-      "titulo": "DECRETO LEGISLATIVO N.º 875, DE 17 DE OUTUBRO DE 2019",
-      "data": "2019-10-17",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4518",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4517",
-      "titulo": "DECRETO LEGISLATIVO N.º 874, DE 10 DE OUTUBRO DE 2019",
-      "data": "2019-10-10",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4517",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4516",
-      "titulo": "DECRETO LEGISLATIVO N.º 873, DE 10 DE OUTUBRO DE 2019",
-      "data": "2019-10-10",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4516",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4515",
-      "titulo": "DECRETO LEGISLATIVO N.º 872, DE 10 DE OUTUBRO DE 2019",
-      "data": "2019-10-10",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4515",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4514",
-      "titulo": "DECRETO LEGISLATIVO N.º 871, DE 3 DE OUTUBRO DE 2019",
-      "data": "2019-10-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4514",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4513",
-      "titulo": "DECRETO LEGISLATIVO N.º 870, DE 3 DE OUTUBRO DE 2019",
-      "data": "2019-10-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4513",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4512",
-      "titulo": "DECRETO LEGISLATIVO N.º 869, DE 3 DE OUTUBRO DE 2019",
-      "data": "2019-10-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4512",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4511",
-      "titulo": "DECRETO LEGISLATIVO N.º 868, DE 3 DE OUTUBRO DE 2019",
-      "data": "2019-10-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/10/4511",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4510",
-      "titulo": "DECRETO LEGISLATIVO N.º 867, DE 25 DE JUNHO DE 2019",
-      "data": "2019-06-25",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4510",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4509",
-      "titulo": "DECRETO LEGISLATIVO N.º 866, DE 25 DE JUNHO DE 2019",
-      "data": "2019-06-25",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4509",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4508",
-      "titulo": "DECRETO LEGISLATIVO N.º 865, DE 12 DE JUNHO DE 2019",
-      "data": "2019-06-12",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4508",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4507",
-      "titulo": "DECRETO LEGISLATIVO N.º 864, DE 29 DE MAIO DE 2019",
-      "data": "2019-05-29",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4507",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4505",
-      "titulo": "DECRETO LEGISLATIVO N.º 863, DE 23 DE MAIO DE 2019",
-      "data": "2019-05-23",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4505",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4504",
-      "titulo": "DECRETO LEGISLATIVO N.º 862, DE 23 DE MAIO DE 2019",
-      "data": "2019-05-23",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4504",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4503",
-      "titulo": "DECRETO LEGISLATIVO N.º 861, DE 23 DE MAIO DE 2019",
-      "data": "2019-05-23",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/6/4503",
-      "fonte": "Legisla",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Políticas públicas e direitos"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4481",
-      "titulo": "DECRETO LEGISLATIVO N.º 860, DE 15 DE MAIO DE 2019",
-      "data": "2019-05-15",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/5/4481",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4480",
-      "titulo": "DECRETO LEGISLATIVO N.º 859, DE 15 DE MAIO DE 2019",
-      "data": "2019-05-15",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/5/4480",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4479",
-      "titulo": "DECRETO LEGISLATIVO N.º 858, DE 15 DE ABRIL DE 2019",
-      "data": "2019-04-15",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/4/4479",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4464",
-      "titulo": "DECRETO LEGISLATIVO N.º 857, DE 3 DE ABRIL DE 2019",
-      "data": "2019-04-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/4/4464",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4463",
-      "titulo": "DECRETO LEGISLATIVO N.º 856, DE 3 DE ABRIL DE 2019",
-      "data": "2019-04-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/4/4463",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4462",
-      "titulo": "DECRETO LEGISLATIVO N.º 855, DE 3 DE ABRIL DE 2019",
-      "data": "2019-04-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/4/4462",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4461",
-      "titulo": "DECRETO LEGISLATIVO N.º 854, DE 3 DE ABRIL DE 2019",
-      "data": "2019-04-03",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/4/4461",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4459",
-      "titulo": "DECRETO LEGISLATIVO N.º 853, DE 21 DE MARÇO DE 2019",
-      "data": "2019-03-21",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/3/4459",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4460",
-      "titulo": "DECRETO LEGISLATIVO N.º 852, DE 21 DE MARÇO DE 2019",
-      "data": "2019-03-21",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/3/4460",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4458",
-      "titulo": "DECRETO LEGISLATIVO N.º 851, DE 21 DE MARÇO DE 2019",
-      "data": "2019-03-21",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/3/4458",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg4457",
-      "titulo": "DECRETO LEGISLATIVO N.º 850, DE 27 DE FEVEREIRO DE 2019",
-      "data": "2019-02-27",
-      "tipo": "DL",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41535/2019/3/4457",
+      "id": "leg6633",
+      "titulo": "LEI N.º 5.731, DE 20 DE DEZEMBRO DE 2021",
+      "data": "2021-12-20",
+      "tipo": "L",
+      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/12/2021/12/6633",
       "fonte": "Legisla",
       "interesse_pge": false,
       "assuntos_pge": [],

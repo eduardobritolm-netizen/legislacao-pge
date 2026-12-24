@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T17:54:39+00:00",
+  "gerado_em": "2026-12-24T17:49:10+00:00",
   "fuso": "UTC",
   "fontes": {
     "SAPL/ALEAM": {
@@ -12,7 +12,7 @@
     },
     "Legisla.AM": {
       "arquivo": "dados/legisla.json",
-      "registros": 4250,
+      "registros": 8240,
       "publicacao_mais_recente": "2026-07-02",
       "ids_duplicados": 0,
       "registros_incompletos": 0,
@@ -20,8 +20,8 @@
     },
     "Diário Oficial": {
       "arquivo": "dados/doe.json",
-      "registros": 13599,
-      "publicacao_mais_recente": "2026-12-18",
+      "registros": 13657,
+      "publicacao_mais_recente": "2026-12-21",
       "ids_duplicados": 0,
       "registros_incompletos": 0,
       "avisos": []
