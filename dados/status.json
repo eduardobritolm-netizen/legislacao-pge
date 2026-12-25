@@ -1,18 +1,18 @@
 {
-  "gerado_em": "2026-12-24T17:49:10+00:00",
+  "gerado_em": "2026-12-25T18:34:29+00:00",
   "fuso": "UTC",
   "fontes": {
     "SAPL/ALEAM": {
       "arquivo": "dados/sapl.json",
-      "registros": 15086,
-      "publicacao_mais_recente": "2026-12-18",
+      "registros": 0,
+      "publicacao_mais_recente": null,
       "ids_duplicados": 0,
       "registros_incompletos": 0,
       "avisos": []
     },
     "Legisla.AM": {
       "arquivo": "dados/legisla.json",
-      "registros": 8240,
+      "registros": 8102,
       "publicacao_mais_recente": "2026-07-02",
       "ids_duplicados": 0,
       "registros_incompletos": 0,
