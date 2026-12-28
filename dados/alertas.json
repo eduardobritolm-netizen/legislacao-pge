@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-27T18:16:57+00:00",
+  "gerado_em": "2026-12-28T22:04:45+00:00",
   "primeira_execucao": false,
-  "total_novas_publicacoes": 3,
-  "itens": [
-    {
-      "id": "leg14319",
-      "titulo": "DECRETO N.º 50.689, DE 21 DE NOVEMBRO DE 2024",
-      "data": "2024-11-21",
-      "tipo": "D",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/11/14319",
-      "fonte": "Legisla",
-      "interesse_pge": true,
-      "assuntos_pge": [
-        "Orçamento e finanças"
-      ],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg14188",
-      "titulo": "LEI N.º 7.139, DE 31 DE OUTUBRO DE 2024",
-      "data": "2024-10-31",
-      "tipo": "L",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/10/14188",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    },
-    {
-      "id": "leg13526",
-      "titulo": "DECRETO N.º 50.159, DE 2 DE SETEMBRO DE 2024",
-      "data": "2024-09-02",
-      "tipo": "D",
-      "url": "https://legisla.imprensaoficial.am.gov.br/diario_am/41534/2024/9/13526",
-      "fonte": "Legisla",
-      "interesse_pge": false,
-      "assuntos_pge": [],
-      "status_juridico": "nao_verificada",
-      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
-    }
-  ]
+  "total_novas_publicacoes": 0,
+  "itens": []
 }
