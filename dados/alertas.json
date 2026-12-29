@@ -1,6 +1,827 @@
 {
-  "gerado_em": "2026-12-28T22:04:45+00:00",
+  "gerado_em": "2026-12-29T19:26:36+00:00",
   "primeira_execucao": false,
-  "total_novas_publicacoes": 0,
-  "itens": []
+  "total_novas_publicacoes": 63,
+  "itens": [
+    {
+      "id": "doe303867",
+      "titulo": "PORTARIA N.º 283/2026-GPGE",
+      "data": "2026-12-23",
+      "tipo": "P",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:303867",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304033",
+      "titulo": "LEI N.º 8.678, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304033",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304032",
+      "titulo": "LEI N.º 8.677, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304032",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304031",
+      "titulo": "LEI N.º 8.676, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304031",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304030",
+      "titulo": "LEI N.º 8.675, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304030",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304029",
+      "titulo": "LEI N.º 8.674, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304029",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304028",
+      "titulo": "LEI N.º 8.673, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304028",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304057",
+      "titulo": "DECRETO N.º 56.880, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304057",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304056",
+      "titulo": "DECRETO N.º 56.879, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304056",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304055",
+      "titulo": "DECRETO N.º 56.878, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304055",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304054",
+      "titulo": "DECRETO N.º 56.877, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304054",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304053",
+      "titulo": "DECRETO N.º 56.876, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304053",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304052",
+      "titulo": "DECRETO N.º 56.875, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304052",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304051",
+      "titulo": "DECRETO N.º 56.874, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304051",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304050",
+      "titulo": "DECRETO N.º 56.873, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304050",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304049",
+      "titulo": "DECRETO N.º 56.872, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304049",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304048",
+      "titulo": "DECRETO N.º 56.871, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304048",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304047",
+      "titulo": "DECRETO N.º 56.870, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304047",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304046",
+      "titulo": "DECRETO N.º 56.869, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304046",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304045",
+      "titulo": "DECRETO N.º 56.868, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304045",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304044",
+      "titulo": "DECRETO N.º 56.867, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304044",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304043",
+      "titulo": "DECRETO N.º 56.866, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304043",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304042",
+      "titulo": "DECRETO N.º 56.865, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304042",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304041",
+      "titulo": "DECRETO N.º 56.864, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304041",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304040",
+      "titulo": "DECRETO N.º 56.863, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304040",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304039",
+      "titulo": "DECRETO N.º 56.862, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304039",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304038",
+      "titulo": "DECRETO N.º 56.861, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304038",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304037",
+      "titulo": "DECRETO N.º 56.860, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304037",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304036",
+      "titulo": "DECRETO N.º 56.859, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304036",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304035",
+      "titulo": "DECRETO N.º 56.858, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304035",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304034",
+      "titulo": "DECRETO N.º 56.857, DE 23 DE DEZEMBRO DE 2026",
+      "data": "2026-12-23",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18310/#e:18310/m:304034",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303991",
+      "titulo": "LEI N.º 8.672, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303991",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303990",
+      "titulo": "LEI N.º 8.671, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303990",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303989",
+      "titulo": "LEI N.º 8.670, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "L",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303989",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304020",
+      "titulo": "DECRETO N.º 56.856, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304020",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304019",
+      "titulo": "DECRETO N.º 56.855, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304019",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304018",
+      "titulo": "DECRETO N.º 56.854, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304018",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304017",
+      "titulo": "DECRETO N.º 56.853, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304017",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304016",
+      "titulo": "DECRETO N.º 56.852, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304016",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304015",
+      "titulo": "DECRETO N.º 56.851, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304015",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304014",
+      "titulo": "DECRETO N.º 56.850, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304014",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304013",
+      "titulo": "DECRETO N.º 56.849, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304013",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304012",
+      "titulo": "DECRETO N.º 56.848, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304012",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304011",
+      "titulo": "DECRETO N.º 56.847, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304011",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304010",
+      "titulo": "DECRETO N.º 56.846, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304010",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304009",
+      "titulo": "DECRETO N.º 56.845, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304009",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304008",
+      "titulo": "DECRETO N.º 56.844, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304008",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304007",
+      "titulo": "DECRETO N.º 56.843, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304007",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Orçamento e finanças"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304006",
+      "titulo": "DECRETO N.º 56.842, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304006",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304005",
+      "titulo": "DECRETO N.º 56.841, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304005",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304004",
+      "titulo": "DECRETO N.º 56.840, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304004",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304003",
+      "titulo": "DECRETO N.º 56.839, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304003",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304002",
+      "titulo": "DECRETO N.º 56.838, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304002",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304000",
+      "titulo": "DECRETO N.º 56.837, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304000",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303999",
+      "titulo": "DECRETO N.º 56.836, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303999",
+      "fonte": "DOE",
+      "interesse_pge": true,
+      "assuntos_pge": [
+        "Políticas públicas e direitos"
+      ],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303998",
+      "titulo": "DECRETO N.º 56.835, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303998",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303997",
+      "titulo": "DECRETO N.º 56.834, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303997",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303996",
+      "titulo": "DECRETO N.º 56.833, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303996",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303995",
+      "titulo": "DECRETO N.º 56.832, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303995",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303994",
+      "titulo": "DECRETO N.º 56.831, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303994",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303993",
+      "titulo": "DECRETO N.º 56.830, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303993",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe303992",
+      "titulo": "DECRETO N.º 56.829, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:303992",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    },
+    {
+      "id": "doe304001",
+      "titulo": "DECRETO N.º 56.828, DE 22 DE DEZEMBRO DE 2026",
+      "data": "2026-12-22",
+      "tipo": "D",
+      "url": "https://diario.imprensaoficial.am.gov.br/ver-html/18309/#e:18309/m:304001",
+      "fonte": "DOE",
+      "interesse_pge": false,
+      "assuntos_pge": [],
+      "status_juridico": "nao_verificada",
+      "observacao": "Nova publicação detectada. Conferir o ato oficial e seus efeitos jurídicos."
+    }
+  ]
 }
