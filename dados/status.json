@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T19:26:35+00:00",
+  "gerado_em": "2026-12-30T19:20:57+00:00",
   "fuso": "UTC",
   "fontes": {
     "SAPL/ALEAM": {
@@ -12,7 +12,7 @@
     },
     "Legisla.AM": {
       "arquivo": "dados/legisla.json",
-      "registros": 5905,
+      "registros": 8216,
       "publicacao_mais_recente": "2026-07-02",
       "ids_duplicados": 0,
       "registros_incompletos": 0,
